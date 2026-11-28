@@ -319,10 +319,11 @@ def person(x, base, sc=1.0, f="neutral", pose="down", kind="me", shirt=TEAL, ski
         o += [arm(L, (L[0] - r * 0.12, sh_y + r * 0.55), (L[0] - r * 0.02, sh_y + r * 0.98)), arm(Rr, (Rr[0] + r * 0.12, sh_y + r * 0.55), (Rr[0] + r * 0.02, sh_y + r * 0.98))]
     # head + hair
     hair = {"me": "#2b2420", "man2": "#4a3426", "woman": "#3b2a22", "boss": "#6b6f78", "old": "#d9dbe0", "kid": "#5a3a24",
-            "mom": "#4a3426", "girl": "#5a3a24"}.get(kind, "#2b2420")
+            "mom": "#8a5a3b", "girl": "#5a3a24"}.get(kind, "#2b2420")
     hx, hyy = x, hy
-    if kind in ("woman", "girl", "mom"):  # visible hair, no head cover
-        o.append(P(f"M{hx - r * 1.05:.1f},{hyy:.1f} A{r * 1.05:.1f},{r * 1.05:.1f} 0 0 1 {hx + r * 1.05:.1f},{hyy:.1f} L{hx + r * 1.0:.1f},{hyy + r * 1.25:.1f} Q{hx:.1f},{hyy + r * 1.45:.1f} {hx - r * 1.0:.1f},{hyy + r * 1.25:.1f} Z", hair))
+    if kind in ("woman", "girl", "mom"):  # visible hair, no head cover; mom's falls longer, past the shoulders
+        hl = 1.9 if kind == "mom" else 1.25
+        o.append(P(f"M{hx - r * 1.05:.1f},{hyy:.1f} A{r * 1.05:.1f},{r * 1.05:.1f} 0 0 1 {hx + r * 1.05:.1f},{hyy:.1f} L{hx + r * 1.0:.1f},{hyy + r * hl:.1f} Q{hx:.1f},{hyy + r * (hl + 0.2):.1f} {hx - r * 1.0:.1f},{hyy + r * hl:.1f} Z", hair))
     o.append(C(hx, hyy, r, sk))
     o.append(E(hx - r * 0.98, hyy + r * 0.08, r * 0.14, r * 0.2, sk) + E(hx + r * 0.98, hyy + r * 0.08, r * 0.14, r * 0.2, sk))
     if kind == "me":
