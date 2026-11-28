@@ -1380,3 +1380,28 @@ body:has(.topbar details[open]) .floating-home, body:has(.topbar details[open]) 
 .result-next ul { margin: 0; padding-inline-start: 20px; }
 .result-next li { margin: 4px 0; }
 .result-next a { color: var(--eucalyptus); font-weight: 600; }
+
+/* «الصفحة الرئيسية» on phones and tablets (2026-11-28): the desktop menu (with its own
+   «الصفحة الرئيسية») is hidden under 1100px (assets/nav-layout.css), so this link shows in its
+   place, beside «احجز» and ☰; hidden on the homepage itself. */
+.nav-home { display: none; }
+.nav-home svg { width: 17px; height: 17px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 1100px) {
+  .topbar .nav-home { display: inline-flex; align-items: center; gap: 6px; margin-inline-start: auto; padding: 7px 12px;
+    border: 1px solid var(--line); border-radius: 999px; color: var(--ink); font-size: 14px; font-weight: 600;
+    text-decoration: none; white-space: nowrap; }
+  .topbar .nav-home:hover { background: var(--mist); }
+  .topbar .nav-home + .nav + .nav-book { margin-inline-start: 0; }
+  .topbar-dark .nav-home { color: #fff; border-color: rgba(255,255,255,.3); }
+  .topbar-dark .nav-home:hover { background: rgba(255,255,255,.08); }
+  .topbar .nav-home[aria-current="page"] { display: none; }
+  .topbar .nav-home[aria-current="page"] + .nav + .nav-book { margin-inline-start: auto; }
+}
+/* Phones: no room in the top row, so the link takes its own slim row under the logo. */
+@media (max-width: 640px) {
+  .topbar .nav-home { order: 10; flex-basis: 100%; margin: 0; padding: 8px 2px 0; border: 0;
+    border-top: 1px solid var(--line); border-radius: 0; }
+  .topbar .nav-home:hover { background: none; text-decoration: underline; }
+  .topbar-dark .nav-home { border-top-color: rgba(255,255,255,.12); }
+  .topbar .nav-home + .nav + .nav-book { margin-inline-start: auto; }
+}

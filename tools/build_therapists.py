@@ -139,6 +139,7 @@ def page(d):
 </head>
 <body class="tp">
 {preview}
+<nav class="tp-homebar" aria-label="الرجوع للموقع"><div class="tp-wrap"><a href="/">الصفحة الرئيسية</a></div></nav>
 <header class="tp-hero">
 <div class="tp-wrap tp-hero-in" id="tp-hero">
 {avatar}
