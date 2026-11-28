@@ -9,6 +9,9 @@
   var stopBtn = box.querySelector('.listen-stop'), msg = box.querySelector('.listen-msg');
   var rateSel = box.querySelector('select');
   var chunks = [], i = 0, state = 'idle', voice = null, gen = 0, live = null, started = false, watch = 0;
+  // iPhone mutes read-aloud when the silent switch is on, and in-app browsers (Facebook, Instagram) are flaky
+  var IOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var IN_APP = /FBAN|FBAV|FB_IAB|Instagram|Messenger/i.test(navigator.userAgent);
   var NO_VOICE = 'الجهاز ده مفيهوش صوت عربي يقرا بيه. نزّل صوت عربي من الإعدادات (على الموبايل: إمكانية الوصول ← تحويل النص لكلام)، أو جرّب من موبايل تاني.';
 
   function pickVoice() {
@@ -88,6 +91,9 @@
     if (!voice) voice = pickVoice();
     start(true);
     if (!voice) msg.textContent = 'لو مسمعتش صوت عربي، نزّل صوت عربي من إعدادات الموبايل (إمكانية الوصول ← تحويل النص لكلام).';
+    else if (IOS) msg.textContent = IN_APP
+      ? 'لو مش سامع صوت: اقفل الوضع الصامت في الآيفون، وافتح المقال في Safari (من ⋯ فوق ← فتح في المتصفح).'
+      : 'لو مش سامع صوت: اقفل الوضع الصامت في الآيفون وعلّي الصوت.';
   });
   stopBtn.addEventListener('click', function () { gen++; setState('idle'); synth.cancel(); i = 0; });
   rateSel.addEventListener('change', function () {
