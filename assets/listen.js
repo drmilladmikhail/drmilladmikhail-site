@@ -8,7 +8,8 @@
   var btn = box.querySelector('.listen-btn'), label = box.querySelector('.listen-label');
   var stopBtn = box.querySelector('.listen-stop'), msg = box.querySelector('.listen-msg');
   var rateSel = box.querySelector('select');
-  var chunks = [], i = 0, state = 'idle', voice = null, gen = 0;
+  var chunks = [], i = 0, state = 'idle', voice = null, gen = 0, live = null, started = false, watch = 0;
+  var NO_VOICE = 'الجهاز ده مفيهوش صوت عربي يقرا بيه. نزّل صوت عربي من الإعدادات (على الموبايل: إمكانية الوصول ← تحويل النص لكلام)، أو جرّب من موبايل تاني.';
 
   function pickVoice() {
     var vs = synth.getVoices() || [];
@@ -45,33 +46,52 @@
     stopBtn.hidden = s === 'idle';
     box.classList.toggle('is-playing', s === 'playing');
   }
+  function stopMsg(text) { gen++; synth.cancel(); setState('idle'); i = 0; msg.textContent = text; }
   function speakNext() {
     if (state !== 'playing') return;
     if (i >= chunks.length) { setState('idle'); i = 0; msg.textContent = 'خلص المقال. شكراً إنك سمعت 🌿'; return; }
     var g = gen, u = new SpeechSynthesisUtterance(chunks[i]);
+    live = u; // keep a reference: Chrome drops unreferenced utterances and then never fires onend
     u.lang = voice ? voice.lang : 'ar-EG';
     if (voice) u.voice = voice;
     u.rate = parseFloat(rateSel.value) || 1;
+    u.onstart = function () { if (g === gen) { started = true; clearTimeout(watch); } };
     u.onend = function () { if (g !== gen) return; i++; speakNext(); };
-    u.onerror = function (e) { if (g === gen && e.error !== 'interrupted' && e.error !== 'canceled') { i++; speakNext(); } };
+    u.onerror = function (e) {
+      if (g !== gen || e.error === 'interrupted' || e.error === 'canceled') return;
+      if (!started) { stopMsg(NO_VOICE); return; } // nothing ever played: no usable voice on this device
+      i++; speakNext();
+    };
+    if (synth.paused) synth.resume(); // a pause left over from before blocks new speech in Chrome
     synth.speak(u);
   }
   function init() {
     voice = pickVoice();
     box.hidden = false;
   }
+  function start(fromStart) {
+    if (fromStart) { chunks = textChunks(); i = 0; started = false; }
+    gen++;
+    var busy = synth.speaking || synth.pending;
+    synth.cancel();
+    setState('playing');
+    // Chrome can swallow a speak() made in the same instant as cancel(); wait a moment only when something was playing
+    if (busy) setTimeout(speakNext, 120); else speakNext();
+    clearTimeout(watch);
+    if (!started) watch = setTimeout(function () { if (state === 'playing' && !started && !synth.speaking) stopMsg(NO_VOICE); }, 4000);
+  }
   btn.addEventListener('click', function () {
     msg.textContent = '';
-    if (state === 'playing') { synth.pause(); setState('paused'); return; }
-    if (state === 'paused') { setState('playing'); synth.resume(); if (!synth.speaking) speakNext(); return; }
+    // pause = stop after remembering the sentence we're on; pause()/resume() are unreliable on Android and iPhone
+    if (state === 'playing') { gen++; synth.cancel(); setState('paused'); return; }
+    if (state === 'paused') { start(false); return; }
     if (!voice) voice = pickVoice();
-    chunks = textChunks(); i = 0;
-    gen++; synth.cancel(); setState('playing'); speakNext();
+    start(true);
     if (!voice) msg.textContent = 'لو مسمعتش صوت عربي، نزّل صوت عربي من إعدادات الموبايل (إمكانية الوصول ← تحويل النص لكلام).';
   });
   stopBtn.addEventListener('click', function () { gen++; setState('idle'); synth.cancel(); i = 0; });
   rateSel.addEventListener('change', function () {
-    if (state === 'playing') { gen++; synth.cancel(); speakNext(); }
+    if (state === 'playing') start(false);
   });
   window.addEventListener('pagehide', function () { synth.cancel(); });
   if ((synth.getVoices() || []).length) init();
