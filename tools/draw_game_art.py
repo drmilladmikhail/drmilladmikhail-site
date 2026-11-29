@@ -319,12 +319,11 @@ def person(x, base, sc=1.0, f="neutral", pose="down", kind="me", shirt=TEAL, ski
         o += [arm(L, (L[0] - r * 0.12, sh_y + r * 0.55), (L[0] - r * 0.02, sh_y + r * 0.98)), arm(Rr, (Rr[0] + r * 0.12, sh_y + r * 0.55), (Rr[0] + r * 0.02, sh_y + r * 0.98))]
     # head + hair
     hair = {"me": "#2b2420", "man2": "#4a3426", "woman": "#3b2a22", "boss": "#6b6f78", "old": "#d9dbe0", "kid": "#5a3a24",
-            "hijab": "#7d6a9c", "mom": "#a35d6a", "girl": "#5a3a24"}.get(kind, "#2b2420")
+            "mom": "#8a5a3b", "girl": "#5a3a24"}.get(kind, "#2b2420")
     hx, hyy = x, hy
-    if kind in ("hijab", "mom"):
-        o.append(E(hx, hyy + r * 0.15, r * 1.12, r * 1.18, hair) + P(f"M{hx - r * 1.05:.1f},{hyy + r * 0.4:.1f} Q{hx:.1f},{hyy + r * 1.7:.1f} {hx + r * 1.05:.1f},{hyy + r * 0.4:.1f} L{hx + r * 0.9:.1f},{tt + r * 0.4:.1f} L{hx - r * 0.9:.1f},{tt + r * 0.4:.1f} Z", hair))
-    if kind == "woman" or kind == "girl":
-        o.append(P(f"M{hx - r * 1.05:.1f},{hyy:.1f} A{r * 1.05:.1f},{r * 1.05:.1f} 0 0 1 {hx + r * 1.05:.1f},{hyy:.1f} L{hx + r * 1.0:.1f},{hyy + r * 1.25:.1f} Q{hx:.1f},{hyy + r * 1.45:.1f} {hx - r * 1.0:.1f},{hyy + r * 1.25:.1f} Z", hair))
+    if kind in ("woman", "girl", "mom"):  # visible hair, no head cover; mom's falls longer, past the shoulders
+        hl = 1.9 if kind == "mom" else 1.25
+        o.append(P(f"M{hx - r * 1.05:.1f},{hyy:.1f} A{r * 1.05:.1f},{r * 1.05:.1f} 0 0 1 {hx + r * 1.05:.1f},{hyy:.1f} L{hx + r * 1.0:.1f},{hyy + r * hl:.1f} Q{hx:.1f},{hyy + r * (hl + 0.2):.1f} {hx - r * 1.0:.1f},{hyy + r * hl:.1f} Z", hair))
     o.append(C(hx, hyy, r, sk))
     o.append(E(hx - r * 0.98, hyy + r * 0.08, r * 0.14, r * 0.2, sk) + E(hx + r * 0.98, hyy + r * 0.08, r * 0.14, r * 0.2, sk))
     if kind == "me":
@@ -336,10 +335,8 @@ def person(x, base, sc=1.0, f="neutral", pose="down", kind="me", shirt=TEAL, ski
         o.append(S(f"M{hx - r * 0.55:.1f},{hyy - r * 0.35:.1f} h{r * 0.3:.1f} M{hx + r * 0.25:.1f},{hyy - r * 0.35:.1f} h{r * 0.3:.1f}", INK, r * 0.07))
     elif kind == "old":
         o.append(C(hx, hyy - r * 1.0, r * 0.35, hair) + P(f"M{hx - r * 1.0:.1f},{hyy - r * 0.05:.1f} A{r:.1f},{r:.1f} 0 0 1 {hx + r * 1.0:.1f},{hyy - r * 0.05:.1f} Q{hx:.1f},{hyy - r * 0.55:.1f} {hx - r * 1.0:.1f},{hyy - r * 0.05:.1f} Z", hair))
-    elif kind in ("woman", "girl"):
+    elif kind in ("woman", "girl", "mom"):
         o.append(P(f"M{hx - r * 1.0:.1f},{hyy - r * 0.05:.1f} A{r:.1f},{r:.1f} 0 0 1 {hx + r * 1.0:.1f},{hyy - r * 0.05:.1f} Q{hx - r * 0.2:.1f},{hyy - r * 0.75:.1f} {hx - r * 1.0:.1f},{hyy - r * 0.05:.1f} Z", hair))
-    if kind in ("hijab", "mom"):
-        o.append(P(f"M{hx - r * 1.0:.1f},{hyy - r * 0.1:.1f} A{r * 1.0:.1f},{r * 1.0:.1f} 0 0 1 {hx + r * 1.0:.1f},{hyy - r * 0.1:.1f} Q{hx:.1f},{hyy - r * 0.62:.1f} {hx - r * 1.0:.1f},{hyy - r * 0.1:.1f} Z", hair))
     o.append(face(hx, hyy, r, f, sk))
     if kind == "old":
         o.append("".join(C(hx + sx * r * 0.36, hyy - r * 0.08, r * 0.24, "none", f'stroke="{INK}" stroke-width="{r * 0.05:.1f}"') for sx in (-1, 1)))

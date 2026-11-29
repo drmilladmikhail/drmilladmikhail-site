@@ -80,6 +80,9 @@ EXPLORE = ("/explore/", "تصفّح شبكة المعرفة")
 BRAIN_EXPLORER = ("/brain-explorer/", "الدماغ تحت المجهر 3D")
 # 2026-11-24 (batch 1, his approval): «فيديوهات» moved into «مكتبتي» and «المنصة» into
 # «عن د. ميلاد» so the top bar stays short; a «احجز جلسة» button links to /sessions/.
+# 2026-11-28 (his ask «ضيف كلمه الصفحه الرئيسيه في كل الصفحات»): on phones the menu links are
+# hidden behind ☰, so a «الصفحة الرئيسية» link (.nav-home) shows in the top bar on every page
+# except the homepage itself; on desktop the «الصفحة الرئيسية» link in .nav already shows.
 PLATFORM = ("/platform/", "المنصة")
 
 
@@ -113,6 +116,7 @@ TOPBAR = f'''<a class="skip-link" href="#main">تخطّى للمحتوى</a>
       {MARK}
       <span class="brand-text"><b>{NAME}</b><small>{TITLE}</small></span>
     </a>
+    <a class="nav-home" href="/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 11 12 4l8 7M6.5 9.5V20h11V9.5"/></svg><span>الصفحة الرئيسية</span></a>
     <nav class="nav" aria-label="أقسام الموقع">
       <a href="/">الصفحة الرئيسية</a>
       <a href="/explore/">تصفّح</a>
@@ -155,6 +159,7 @@ def header_for(rel_path, dark=False):
     for t in targets:
         h = h.replace(f'<a href="{t}">', f'<a href="{t}" aria-current="page">')
         h = h.replace(f'<a class="m-home" href="{t}">', f'<a class="m-home" href="{t}" aria-current="page">')
+        h = h.replace(f'<a class="nav-home" href="{t}">', f'<a class="nav-home" href="{t}" aria-current="page">')
     return h
 
 
