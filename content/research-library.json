@@ -1578,5 +1578,70 @@
    "https://pubmed.ncbi.nlm.nih.gov/43084610/"
   ],
   "added": "2026-11-26"
+ },
+ {
+  "pmid": "43084474",
+  "doi": "10.1371/journal.pone.0359429",
+  "title": "Healthcare worker burnout and heart rate variability",
+  "title_ar": "الاحتراق المهني لدى العاملين في الرعاية الصحية وتباين معدل ضربات القلب",
+  "abstract": "Occupational burnout is a psychological state that occurs after chronic, persistent workplace stress and impacts individual employees and organizations. It is characterized by three subdomains: emotional exhaustion (EE), depersonalization (DP), and personal accomplishment (PA). It is usually assessed through self-report measures, which have limitations. Identifying physiological correlates of occupational burnout could facilitate passive screening and provide outcome measures for workplace interventions.\n\nPrior studies suggest that low heart rate variability (HRV) may be a physiological correlate of burnout, but were limited by small sample sizes and cross-sectional study designs. We used a larger sample size and longitudinal design to conduct an exploratory analysis of associations between sleep-based HRV (using a commercially available wearable device) and self-reported burnout symptoms (abbreviated Maslach Burnout Inventory) among healthcare workers (N = 823) during the COVID-19 pandemic between April and December 2020, and to assess changes in burnout severity.\n\nPopulation-aggregated EE increased in July (+3.3%) and September (+6.1%), but the absolute change in the first and last burnout subdomain scores was negligible.\n\nUsing linear mixed-effects models adjusted for sex, age, weekday/weekend type, and sleep length, greater EE was associated with lower (1) rMSSD during deep sleep (−0.417, 95% CI: −0.674, −0.160, P = 0.001), and (2) rMSSD (−0.663, 95% CI: −0.977, −0.348, P < 0.001) and HF-HRV (−1.594 × 10⁻⁴, 95% CI: −2.859 × 10⁻⁴, −3.294 × 10⁻⁵, P = 0.013) during REM sleep.\n\nLower PA was associated with lower rMSSD during deep sleep (−0.235, 95% CI: −0.440, −0.030, P = 0.024) and greater DP was associated with higher rMSSD during deep (0.538, 95% CI: 0.285, 0.792, P < 0.001) and REM sleep (0.369, 95% CI: 0.059, 0.679, P = 0.020).\n\nThe proportion of variance in HRV explained by burnout symptoms was very small, with small effect sizes despite consistent directional patterns. These exploratory findings identify patterns for future investigation but require confirmation in an independent, preregistered study with prespecified primary outcomes.",
+  "abstract_ar": "الاحتراق المهني حالة نفسية تنشأ بعد التعرض لضغط مزمن ومستمر في مكان العمل، وتؤثر في الموظفين والمؤسسات. ويتألف من ثلاثة أبعاد فرعية: الإنهاك العاطفي (EE)، والتعامل مع الآخرين بتجرّد (DP)، والإنجاز الشخصي (PA). ويُقيَّم عادةً بأدوات التقرير الذاتي، وهي أدوات لها حدودها. وقد يساعد تحديد المؤشرات الفسيولوجية المرتبطة بالاحتراق المهني على التحري عنه دون مشاركة نشطة من الموظفين، وتوفير مقاييس لنتائج التدخلات في مكان العمل.\n\nتشير دراسات سابقة إلى أن انخفاض تباين معدل ضربات القلب (HRV) قد يكون مؤشرًا فسيولوجيًا مرتبطًا بالاحتراق، غير أن صغر عيناتها وتصاميمها المقطعية حدّا من نتائجها. واستخدمنا عينة أكبر وتصميمًا طوليًا لإجراء تحليل استكشافي للارتباطات بين تباين معدل ضربات القلب أثناء النوم (باستخدام جهاز قابل للارتداء متاح تجاريًا) وأعراض الاحتراق المُبلَّغ عنها ذاتيًا (بالنسخة المختصرة من مقياس ماسلاش للاحتراق) لدى العاملين في الرعاية الصحية (العدد = 823) أثناء جائحة كوفيد-19 بين أبريل وديسمبر 2020، ولتقييم تغيّر شدة الاحتراق.\n\nارتفع الإنهاك العاطفي على مستوى العينة ككل في يوليو (+3.3%) وسبتمبر (+6.1%)، لكن التغيّر المطلق بين أول وآخر قياس لدرجات الأبعاد الفرعية للاحتراق كان ضئيلًا للغاية.\n\nوباستخدام نماذج خطية ذات تأثيرات مختلطة ضُبطت بحسب الجنس والعمر وما إذا كان اليوم يوم عمل أم عطلة نهاية الأسبوع ومدة النوم، ارتبط ارتفاع الإنهاك العاطفي بانخفاض: (1) المؤشر rMSSD خلال النوم العميق (−0.417، فاصل الثقة 95%: من −0.674 إلى −0.160، P = 0.001)، و(2) كلٍّ من المؤشر rMSSD (−0.663، فاصل الثقة 95%: من −0.977 إلى −0.348، P < 0.001) والمكوّن عالي التردد لتباين معدل ضربات القلب HF-HRV ‏(−1.594 × 10⁻⁴، فاصل الثقة 95%: من −2.859 × 10⁻⁴ إلى −3.294 × 10⁻⁵، P = 0.013) خلال نوم حركة العين السريعة (REM).\n\nوارتبط انخفاض الإنجاز الشخصي بانخفاض المؤشر rMSSD أثناء النوم العميق (−0.235، فاصل الثقة 95%: من −0.440 إلى −0.030، P = 0.024)، بينما ارتبط ازدياد التعامل مع الآخرين بتجرّد بارتفاع هذا المؤشر أثناء النوم العميق (0.538، فاصل الثقة 95%: من 0.285 إلى 0.792، P < 0.001) ونوم حركة العين السريعة (0.369، فاصل الثقة 95%: من 0.059 إلى 0.679، P = 0.020).\n\nكانت نسبة التباين في معدل ضربات القلب التي تفسّرها أعراض الاحتراق ضئيلة جدًا، وكانت أحجام الأثر صغيرة رغم اتساق اتجاهات الارتباط. وتحدد هذه النتائج الاستكشافية أنماطًا لبحثها مستقبلًا، لكنها تحتاج إلى تأكيد في دراسة مستقلة مسجّلة مسبقًا، تُحدَّد فيها النتائج الأولية سلفًا.",
+  "authors": [
+   "Leena S. Pandya",
+   "Severine Soltani",
+   "Frederick M. Hecht",
+   "Wendy Hartogensis",
+   "Wendy Berry Mendes",
+   "Elissa S. Epel",
+   "Benjamin L. Smarr",
+   "Ashley E. Mason"
+  ],
+  "journal": "PLOS One",
+  "journal_ar": "بلوس وان",
+  "volume": "21",
+  "issue": "11",
+  "issue_ar": "نوفمبر 2026",
+  "issue_en": "November 2026",
+  "pages": "e0359429",
+  "published": "2026-11-25",
+  "license": "CC BY 4.0",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Pandya et al. This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+  "source_urls": [
+   "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0359429",
+   "https://pubmed.ncbi.nlm.nih.gov/43084474/"
+  ],
+  "added": "2026-11-30"
+ },
+ {
+  "pmid": "43084510",
+  "doi": "10.1371/journal.pone.0363555",
+  "title": "Mapping nonordinary experiences in a representative German sample: Phenomenology, prevalence and links to self-transcendence",
+  "title_ar": "رصد الخبرات غير المألوفة في عينة ممثِّلة من ألمانيا: خصائصها الظاهراتية وانتشارها وصلتها بتجاوز الذات",
+  "abstract": "This study investigated the prevalence, phenomenology, and potential transformative significance of nonordinary experiences in a representative German sample. Across cultures and historical periods, such experiences have been widely reported and often culturally valued. To assess these phenomena, the study employed the Inventory of Nonordinary Experiences (INOE; Taves et al., 2023), a phenomenologically grounded instrument that focuses on subjective experiential qualities rather than explanatory frameworks. The INOE was administered alongside two validated measures: the Questionnaire on the Phenomenology of Exceptional Experiences (PExE-II), which assesses frequency and types of anomalous experiences, and the Inventory of Secular/Spiritual Wakefulness (WAKE-16), which measures positive self-transformation. Data from 440 participants revealed that nonordinary experiences are widely distributed. Exceptionally strong emotional experiences (e.g., awe, love, loss) were most frequently reported, while explicitly anomalous phenomena (e.g., telepathy, sensed presences) were less common but still notable, with prevalence rates of 10–30%. Correlational analyses showed positive associations between INOE domains and PExE-II dimensions, suggesting that experiences more common in the population also tend to occur more frequently within individuals. In structural equation modelling, the INOE emerged as a significant positive predictor of the WAKE-16, indicating an association between nonordinary experiences and self-transcendent personality development. Overall, the findings support the perspective that nonordinary experiences constitute a widespread and meaningful aspect of human experience.",
+  "abstract_ar": "بحثت هذه الدراسة مدى انتشار الخبرات غير المألوفة وخصائصها الظاهراتية وما قد تحمله من دلالة على التحوّل الشخصي، وذلك في عينة ممثِّلة من ألمانيا. وقد أُبلغ عن مثل هذه الخبرات على نطاق واسع عبر ثقافات وفترات تاريخية مختلفة، وكثيرًا ما حظيت بتقدير ثقافي. ولتقييم هذه الظواهر، استخدمت الدراسة قائمة الخبرات غير المألوفة (INOE؛ تافِس وزملاؤه، 2023)، وهي أداة تستند إلى المنهج الظاهراتي وتركّز على خصائص الخبرة كما يعيشها الفرد، لا على الأطر التي تُستخدم لتفسيرها. وطُبّقت القائمة إلى جانب أداتين جرى التحقق من صدقهما: استبيان ظاهراتية الخبرات الاستثنائية (PExE-II)، الذي يقيّم تواتر الخبرات الخارجة عن المألوف وأنواعها، وقائمة اليقظة العلمانية أو الروحية (WAKE-16)، التي تقيس التحوّل الإيجابي للذات. وأظهرت بيانات 440 مشاركًا أن الخبرات غير المألوفة شائعة. وكانت الخبرات الوجدانية الشديدة على نحو استثنائي، مثل الرهبة والحب والفقد، الأكثر ورودًا في إفادات المشاركين. أما الظواهر الخارجة عن المألوف بصورة واضحة، مثل ما يُوصف بالتخاطر أو الإحساس بوجود أحد، فكانت أقل شيوعًا، لكن أُبلغ عنها بنسب لافتة تراوحت بين 10% و30%. وأظهرت تحليلات الارتباط علاقات إيجابية بين مجالات قائمة الخبرات غير المألوفة وأبعاد استبيان الخبرات الاستثنائية، مما يشير إلى أن الخبرات الأكثر شيوعًا على مستوى السكان تميل أيضًا إلى التكرار أكثر لدى الأفراد. وفي نمذجة المعادلات البنائية، كانت درجات قائمة الخبرات غير المألوفة متنبّئًا إيجابيًا ذا دلالة إحصائية بدرجات قائمة اليقظة العلمانية أو الروحية، مما يشير إلى ارتباط الخبرات غير المألوفة بنمو الشخصية في اتجاه تجاوز الذات. وإجمالًا، تدعم النتائج الرأي القائل إن الخبرات غير المألوفة تشكّل جانبًا واسع الانتشار وذا معنى في التجربة الإنسانية.",
+  "authors": [
+   "Marc Wittmann",
+   "Julie Papastamatelou",
+   "Sepideh Ravahi",
+   "Liane Hofmann",
+   "Cecilia Bastos"
+  ],
+  "journal": "PLOS One",
+  "journal_ar": "بلوس وان",
+  "volume": "21",
+  "issue": "11",
+  "issue_ar": "نوفمبر 2026",
+  "issue_en": "November 2026",
+  "pages": "e0363555",
+  "published": "2026-11-25",
+  "license": "CC BY 4.0",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Wittmann et al. This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+  "source_urls": [
+   "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363555",
+   "https://pubmed.ncbi.nlm.nih.gov/43084510/"
+  ],
+  "added": "2026-11-30"
  }
 ]
