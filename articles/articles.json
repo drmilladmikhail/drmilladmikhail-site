@@ -1,5 +1,35 @@
 [
   {
+    "slug": "first-year-of-marriage",
+    "category": "relationships-family",
+    "title": "مشاكل أول سنة جواز: طبيعية ولا علامة خطر؟ وإزاي نعدّيها",
+    "description": "مشاكل أول سنة جواز بتحصل لناس كتير. اعرف الأبحاث بتقول إيه عن السنين الأولى، وإمتى الخلاف يبقى طبيعي وإمتى يقلق، وخطوات تعدّوا بيها السنة وانتوا أقرب.",
+    "summary": "الخلافات في أول سنة جواز طبيعية ومتوقعة، لأنكم بتبنوا حياة يومية مشتركة لأول مرة. الأبحاث لقت إن المشاكل في السنين الأولى غالبًا ما بتكبرش، لكن الرضا وإظهار الحب بيقلّوا في المتوسط؛ فالحل مش إنكم تستنوا تتحل لوحدها، لكن تتكلموا بانتظام وبهدوء وتحافظوا على الاهتمام، وتكلموا متخصص لو نفس الخلاف فضل من غير حل.",
+    "refs": [
+      {
+        "title": "Lavner, Karney & Bradbury (2014). Relationship problems over the early years of marriage: Stability or change? Journal of Family Psychology",
+        "url": "https://doi.org/10.1037/a0037752"
+      },
+      {
+        "title": "UGA Today (2014): Marital problems remain stable, even as satisfaction declines",
+        "url": "https://news.uga.edu/marital-problems-remain-stable-even-as-satisfaction-declines-1214/"
+      },
+      {
+        "title": "Lavner, J. A. (2014). Mechanisms of Stability and Change in Newlywed Marriage. UCLA dissertation, eScholarship",
+        "url": "https://escholarship.org/uc/item/2rx4k4mq"
+      },
+      {
+        "title": "Utah State University Extension — Newlywed Tips (Tasha Howard)",
+        "url": "https://extension.usu.edu/relationships/faq/newlywed-tips.php"
+      }
+    ],
+    "minutes": 5,
+    "date": "2026-12-01",
+    "reviewed_on": "2026-12-01",
+    "image": "art-first-year-of-marriage",
+    "image_alt": "رسم لجوز ومراته قاعدين على كنبة واحدة وكل واحد باصص ناحية، وفوق كل واحد فقاعة فيها صورة مختلفة: بيت وعلامة استفهام"
+  },
+  {
     "slug": "psychological-immune-system",
     "category": "research-education",
     "title": "المناعة النفسية يعني إيه؟ وإزاي أقويها بحسب الأبحاث؟",
