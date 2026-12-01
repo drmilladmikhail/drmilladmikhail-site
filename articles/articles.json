@@ -1,5 +1,113 @@
 [
   {
+    "slug": "psychological-immune-system",
+    "category": "research-education",
+    "title": "المناعة النفسية يعني إيه؟ وإزاي أقويها بحسب الأبحاث؟",
+    "description": "المناعة النفسية يعني إيه؟ شرح بسيط لأبحاث جيلبرت وويلسون عن إزاي العقل بيخفف وقع الخيبات، وخطوات عملية تقوّي بيها مناعتك، وامتى تطلب مساعدة.",
+    "summary": "المناعة النفسية هي قدرة العقل إنه يخفف وقع الخيبات والمواقف الصعبة مع الوقت، عن طريق إنه يلاقي للي حصل تفسير ومعنى يقدر يعيش بيهم. الأبحاث بتقول إننا غالبًا بنتوقع إن الزعل هيطوّل أكتر من اللي بيحصل فعلًا، لأننا بننسى إن المناعة دي موجودة. تقدر تساعدها لما توسّع الصورة، وتدي لنفسك فرصة تفهم اللي حصل، وتطلب مساعدة لو الضيق مش بيخف.",
+    "refs": [
+      {
+        "title": "Gilbert, Pinel, Wilson et al. (1998). Immune neglect: a source of durability bias in affective forecasting. Journal of Personality and Social Psychology, 75(3), 617–638",
+        "url": "https://doi.org/10.1037/0022-3514.75.3.617"
+      },
+      {
+        "title": "Carpenter, S. (2001). We don't know our own strength. Monitor on Psychology, 32(9). American Psychological Association",
+        "url": "https://www.apa.org/monitor/oct01/strength"
+      },
+      {
+        "title": "Wilson & Gilbert (2005). Affective forecasting: knowing what to want. Current Directions in Psychological Science (summary, Stanford Center on Longevity)",
+        "url": "https://longevity.stanford.edu/affective-forecasting-knowing-what-to-want/"
+      }
+    ],
+    "minutes": 5,
+    "date": "2026-12-01",
+    "reviewed_on": "2026-12-01",
+    "image": "art-psychological-immune-system",
+    "image_alt": "رسم لشاب واقف قدامه درع كبير لونه أخضر، والدرع بيصد سحابة رمادي فيها مطر، كأن عقله بيحميه من وقع الخيبة"
+  },
+  {
+    "slug": "self-criticism-harsh-inner-voice",
+    "category": "personality-behavior",
+    "title": "جلد الذات: ليه بكلم نفسي بقسوة كده وإزاي أبطّل؟",
+    "description": "ليه بكلم نفسي بقسوة مع كل غلطة؟ اعرف الفرق بين مراجعة النفس وجلد الذات، وليه القسوة مش بتحفّزك، وخطوات عملية تتكلم بيها مع نفسك زي ما بتكلم صاحبك.",
+    "summary": "جلد الذات هو صوت داخلي قاسي بيهينك مع كل غلطة بدل ما يساعدك تصلّحها، وهو عادة اتعلمناها مش طبع ثابت. القسوة ممكن تزقّك شوية على المدى القصير، لكن مع الوقت بترتبط بالتأجيل والقلق والاكتئاب. العكس مش الدلع، العكس هو التعاطف مع الذات: تلاحظ وجعك، تفتكر إن كل الناس بتغلط، وتكلم نفسك زي ما بتكلم صاحب بتحبه.",
+    "refs": [
+      {
+        "title": "Weir, K. (2011). Golden rule redux. Monitor on Psychology, 42(7). American Psychological Association",
+        "url": "https://www.apa.org/monitor/2011/07-08/golden-rule"
+      },
+      {
+        "title": "Cleveland Clinic (2023). 4 Techniques for Practicing Self-Compassion (with psychotherapist Natacha Duke, RP)",
+        "url": "https://health.clevelandclinic.org/self-compassion"
+      }
+    ],
+    "minutes": 6,
+    "date": "2026-12-01",
+    "reviewed_on": "2026-12-01",
+    "image": "art-self-criticism-harsh-inner-voice",
+    "image_alt": "رسم لشاب قاعد على مكتب ووشه زعلان، وفوقه سحابة كلام فيها خطوط حمرا قاسية، كأن صوت جواه بيلومه"
+  },
+  {
+    "slug": "overthinking-before-sleep",
+    "category": "anxiety-mental-health",
+    "title": "التفكير الزائد قبل النوم: ليه بيحصل وإزاي يهدى؟",
+    "description": "دماغك بتشتغل أول ما تحط راسك على المخدة؟ اعرف ليه التفكير الزائد قبل النوم بيحصل، وخطوات عملية تهدّيه وتساعدك تنام، وامتى تكلم متخصص.",
+    "summary": "التفكير الزائد قبل النوم بيحصل لأن الدماغ بتفتح بالليل الملفات اللي اتأجلت طول اليوم، والسرير يتحول لمكان تفكير. بيهدى لما تدي قلقك ميعاد بدري وتكتبه، وتكتب قايمة بكره قبل النوم، وتقوم من السرير لو فضلت صاحي حوالي 20 دقيقة. ولو مشكلة النوم مكملة من شهور، كلّم متخصص لأن فيه علاج نفسي للأرق.",
+    "refs": [
+      {
+        "title": "NHS — Insomnia",
+        "url": "https://www.nhs.uk/conditions/insomnia/"
+      },
+      {
+        "title": "Scullin et al. (2018). The effects of bedtime writing on difficulty falling asleep: A polysomnographic study comparing to-do lists and completed activity lists. Journal of Experimental Psychology: General, 147(1), 139",
+        "url": "https://doi.org/10.1037/xge0000374"
+      },
+      {
+        "title": "Schmidt, Harvey & Van der Linden (2011). Cognitive and affective control in insomnia. Frontiers in Psychology, 2, 349",
+        "url": "https://doi.org/10.3389/fpsyg.2011.00349"
+      },
+      {
+        "title": "NHS Shropshire, Telford and Wrekin — The Good Sleep Guide",
+        "url": "https://www.shropshiretelfordandwrekin.nhs.uk/wp-content/uploads/The-Good-Sleep-Guide.pdf"
+      }
+    ],
+    "minutes": 6,
+    "date": "2026-12-01",
+    "reviewed_on": "2026-12-01",
+    "image": "art-overthinking-before-sleep",
+    "image_alt": "رسم لشاب قاعد على طرف السرير بالليل وعينه صاحية، وفوق راسه فقاعات فيها علامات استفهام، والقمر في الشباك"
+  },
+  {
+    "slug": "logotherapy-meaning",
+    "category": "research-education",
+    "title": "العلاج بالمعنى: لما الإنسان يلاقي ليه يعيش",
+    "description": "العلاج بالمعنى أو اللوجوثيرابي يعني إيه؟ فكرة فيكتور فرانكل، و٣ طرق نلاقي بيها معنى لحياتنا، والأبحاث بتقول إيه، وتمرين بسيط تبدأ بيه.",
+    "summary": "العلاج بالمعنى مدرسة علاج نفسي أسسها فيكتور فرانكل، وفكرتها إن الإنسان محتاج يلاقي معنى لحياته، وإنه يقدر يلاقيه في اللي بيعمله، وفي اللي بيعيشه، وفي الموقف اللي بيختاره قدام اللي ما يقدرش يغيّره. الأبحاث بتقول إنه بيقوّي الإحساس بالمعنى، بس الدراسات لسه قليلة، ومش بديل عن تقييم متخصص لو فيه أعراض شديدة.",
+    "refs": [
+      {
+        "title": "Vos, Craig & Cooper (2015). Existential therapies: A meta-analysis of their effects on psychological outcomes. Journal of Consulting and Clinical Psychology, 83(1), 115–128",
+        "url": "https://doi.org/10.1037/a0037167"
+      },
+      {
+        "title": "Viktor Frankl Institut Wien — Biography of Viktor Frankl",
+        "url": "https://www.viktorfrankl.org/biography.html"
+      },
+      {
+        "title": "Barnes — Finding Meaning in Unavoidable Suffering (Viktor Frankl Institute)",
+        "url": "https://www.viktorfrankl.org/journal_vfi/jou_2/html/barn2.html"
+      },
+      {
+        "title": "Steger, Frazier, Oishi & Kaler (2006). The Meaning in Life Questionnaire. Journal of Counseling Psychology, 53(1), 80–93",
+        "url": "https://doi.org/10.1037/0022-0167.53.1.80"
+      }
+    ],
+    "minutes": 6,
+    "date": "2026-12-01",
+    "reviewed_on": "2026-12-01",
+    "image": "art-logotherapy-meaning",
+    "image_alt": "رسم لراجل واقف رافع إيده ناحية نجمة منورة في السما، وجنبه زرعة صغيرة بتكبر، كأنه لقى حاجة يعيش عشانها"
+  },
+  {
     "slug": "social-anxiety-nervous-around-people",
     "title": "القلق الاجتماعي: ليه بتوتر قدام الناس وإزاي أتعامل معاه؟",
     "description": "بتتوتر قدام الناس وبتعيد كل كلمة قلتها بعد القعدة؟ اعرف الفرق بين الخجل والقلق الاجتماعي، وأعراضه، وخطوات عملية تساعدك، وامتى تكلم متخصص.",
