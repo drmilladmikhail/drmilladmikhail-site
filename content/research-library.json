@@ -1642,6 +1642,81 @@
    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363555",
    "https://pubmed.ncbi.nlm.nih.gov/43084510/"
   ],
-  "added": "2026-11-30"
- }
+    "added": "2026-11-30"
+  },
+  {
+    "pmid": "43112207",
+    "doi": "10.1371/journal.pone.0363752",
+    "title": "Smartphone-derived daily step counts and depressive and anxiety symptom severity in Chinese university students: Associations and dose-response patterns",
+    "title_ar": "عدد الخطوات اليومية المقاس بالهواتف الذكية وشدة أعراض الاكتئاب والقلق لدى طلاب الجامعات في الصين: الارتباطات وأنماط الجرعة والاستجابة",
+    "abstract": "Background: Smartphone-derived step counts provide an objective and scalable measure of daily physical activity, but instrumental variable (IV)-based and dose–response relationships remain poorly understood.\n\nObjective: To estimate the IV-based associations between average daily step counts and depressive and anxiety symptom severity and characterize potential nonlinear dose-response patterns in Chinese university students.\n\nMethods: We analyzed data from 794 university students utilizing 14-day average daily step counts and PHQ-9 and GAD-7 scores. Dormitory-to-academic-building distance was used as an IV, supported by its strong association with step counts, balanced measured covariates across distance groups, and institutional allocation practices. Restricted cubic spline (RCS) regression and varying coefficient network (VCNet) were used to characterize potential nonlinear dose-response patterns.\n\nResults: In the IV analysis, each additional 1,000 steps/day was associated with lower PHQ-9 (β = −0.404; 95% CI, −0.502 to −0.306, P < .001) and GAD-7 scores (β = −0.708; 95% CI, −0.865 to −0.551, P < .001). These changes were statistically significant but modest. In RCS analysis, PHQ-9 scores decreased up to approximately 9,180 steps/day and increased thereafter (overall association, P = .032; nonlinearity, P = .040). No significant overall or nonlinear association was observed for GAD-7 (overall association, P = .365; nonlinearity, P = .264). VCNet showed a similar descriptive U-shaped pattern for PHQ-9.\n\nConclusions: This study illustrates a practical, low-cost approach to examining physical activity and mental health in real-world settings by integrating smartphone-derived step counts with linear IV analysis and separate observational dose-response analyses. Evidence of nonlinearity was observed only for depressive symptoms (PHQ-9), with no statistically supported nonlinear pattern for anxiety symptoms (GAD-7). Causal interpretation and generalizability remain limited by IV assumptions, the short single-university design, voluntary participation, and self-reported outcomes. These findings support further multicenter longitudinal evaluation of step-count patterns as complementary behavioral indicators of mental health.",
+    "abstract_ar": "الخلفية: يوفّر عدّ الخطوات بالهواتف الذكية مقياسًا موضوعيًا للنشاط البدني اليومي يمكن تطبيقه على نطاق واسع، لكن العلاقات المستندة إلى تحليل المتغير الأداتي (IV) وعلاقات الجرعة والاستجابة لا تزال غير مفهومة جيدًا.\n\nالهدف: تقدير الارتباطات بين متوسط عدد الخطوات اليومية وشدة أعراض الاكتئاب والقلق باستخدام المتغير الأداتي، ووصف أنماط الجرعة والاستجابة غير الخطية المحتملة لدى طلاب الجامعات في الصين.\n\nالمنهجية: حلّلنا بيانات 794 طالبًا جامعيًا، باستخدام متوسط عدد الخطوات اليومية على مدى 14 يومًا ودرجات مقياسي PHQ-9 وGAD-7. واستُخدمت المسافة من السكن الجامعي إلى مبنى الدراسة متغيرًا أداتيًا، استنادًا إلى ارتباطها القوي بعدد الخطوات، وتوازن المتغيرات المصاحبة المقاسة بين المجموعات المصنّفة حسب المسافة، وممارسات الجامعة في تخصيص السكن. واستُخدم الانحدار بالشرائح التكعيبية المقيّدة (RCS) وشبكة المعاملات المتغيّرة (VCNet) لوصف الأنماط غير الخطية المحتملة للجرعة والاستجابة.\n\nالنتائج: في تحليل المتغير الأداتي، ارتبطت كل زيادة قدرها 1,000 خطوة في اليوم بدرجات أقل على مقياس PHQ-9 (β = −0.404؛ فاصل الثقة 95%: من −0.502 إلى −0.306؛ P < .001) وعلى مقياس GAD-7 (β = −0.708؛ فاصل الثقة 95%: من −0.865 إلى −0.551؛ P < .001). وكانت هذه التغيرات دالّة إحصائيًا، لكنها محدودة المقدار. وفي تحليل الشرائح التكعيبية المقيّدة، انخفضت درجات PHQ-9 حتى نحو 9,180 خطوة يوميًا، ثم ارتفعت بعد ذلك (الارتباط الكلي: P = .032؛ اختبار اللاخطية: P = .040). ولم يظهر ارتباط كلي أو غير خطي دال إحصائيًا في درجات GAD-7 (الارتباط الكلي: P = .365؛ اختبار اللاخطية: P = .264). وأظهرت شبكة VCNet نمطًا وصفيًا مشابهًا على شكل حرف U لدرجات PHQ-9.\n\nالاستنتاجات: تعرض الدراسة نهجًا عمليًا منخفض التكلفة لدراسة النشاط البدني والصحة النفسية في ظروف الحياة اليومية، بدمج عدّ الخطوات بالهواتف الذكية مع تحليل خطي بالمتغير الأداتي، وتحليلات رصدية منفصلة للجرعة والاستجابة. ولم يظهر دليل على اللاخطية إلا لأعراض الاكتئاب (PHQ-9)، في حين لم تدعم النتائج إحصائيًا وجود نمط غير خطي لأعراض القلق (GAD-7). وتظل إمكانية التفسير السببي وتعميم النتائج محدودة بسبب افتراضات المتغير الأداتي، وقِصر مدة الدراسة وإجرائها في جامعة واحدة، والمشاركة الطوعية، والاعتماد على مقاييس قائمة على التقرير الذاتي. وتدعم هذه النتائج إجراء دراسات طولية إضافية متعددة المراكز لتقييم أنماط عدّ الخطوات بوصفها مؤشرات سلوكية مكمّلة للصحة النفسية.",
+    "authors": [
+      "Linxin Zou",
+      "Xianghong Zhao",
+      "Jian Tan",
+      "Zhike Liu",
+      "Liyu Cao",
+      "Xingxing Li",
+      "Hui Li",
+      "Juan Liu",
+      "Bin Lian",
+      "Weiming Cai",
+      "Lang Wang",
+      "Pan Pan",
+      "Jiahao Li",
+      "Shuhao Lv",
+      "Tao Yu",
+      "Zihan Fei",
+      "Yuezhou Zhang"
+    ],
+    "journal": "PLOS One",
+    "journal_ar": "بلوس وان",
+    "volume": "21",
+    "issue": "11",
+    "issue_ar": "نوفمبر 2026",
+    "issue_en": "November 2026",
+    "pages": "e0363752",
+    "published": "2026-11-30",
+    "license": "CC BY 4.0",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "copyright": "© 2026 Zou et al. This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+    "source_urls": [
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363752",
+      "https://pubmed.ncbi.nlm.nih.gov/43112207/"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "pmid": "43112217",
+    "doi": "10.1371/journal.pone.0363696",
+    "title": "Resilience as a predictor of the tendency for interpersonal victimhood and self-criticism among undergraduate nursing students: A cross-sectional study",
+    "title_ar": "المرونة النفسية بوصفها مؤشرًا تنبؤيًا للميل إلى الشعور بالوقوع ضحية في العلاقات ونقد الذات لدى طلاب التمريض الجامعيين: دراسة مقطعية",
+    "abstract": "Nursing students are exposed to sustained academic and clinical stressors during their education and may be prone to a tendency for interpersonal victimhood and to self-criticism, both of which have been associated with poorer psychological well-being and professional development. Resilience has been proposed as a personal resource associated with lower levels of these negative psychological states. This study aimed to examine the associations between resilience and the tendency toward interpersonal victimhood and self-criticism among undergraduate nursing students and to identify predictors of these variables. A descriptive correlational, cross-sectional design was used, following the STROBE checklist. Data were collected between October and November 2024 from 1154 undergraduate nursing students at the Faculty of Nursing, Menoufia University, Egypt, selected by proportionate stratified random sampling, using standardized instruments: the Resilience Scale, the Tendency for Interpersonal Victimhood Scale, and the Forms of Self-Criticising/Attacking and Self-Reassuring Scale. The mean scores were 53.09 ± 14.47 for resilience, 88.92 ± 24.15 for the tendency for interpersonal victimhood, and 35.07 ± 11.87 for self-criticism. Resilience was moderately and negatively correlated with the tendency for interpersonal victimhood (r = −0.37, p < 0.001) and with self-criticism (r = −0.40, p < 0.001). In simple linear regression, resilience accounted for 13.3% of the variance in the tendency for interpersonal victimhood (β = −0.37, p < 0.001) and 15.6% of the variance in self-criticism (β = −0.40, p < 0.001). Higher resilience was associated with a lower tendency for interpersonal victimhood and with lower self-criticism among undergraduate nursing students. The findings support the integration of resilience-building approaches into nursing curricula, alongside strategies that promote self-compassion and psychological support for students’ emotional well-being.",
+    "abstract_ar": "يتعرّض طلاب التمريض لضغوط أكاديمية وسريرية مستمرة خلال دراستهم، وقد يكونون عرضةً للميل إلى الشعور بالوقوع ضحية في العلاقات مع الآخرين وإلى نقد الذات. وقد ارتبط كلا الميلين بانخفاض الرفاه النفسي وضعف التطوّر المهني. وطُرحت المرونة النفسية بوصفها موردًا شخصيًا يرتبط بمستويات أقل من هذه الحالات النفسية السلبية.\n\nهدفت الدراسة إلى فحص ارتباط المرونة النفسية بكلٍّ من الميل إلى الشعور بالوقوع ضحية في العلاقات ونقد الذات لدى طلاب التمريض الجامعيين، وتحديد المتغيرات المنبئة بهما. واستُخدم تصميم وصفي ارتباطي مقطعي وفق قائمة التحقّق STROBE. وجُمعت البيانات بين أكتوبر ونوفمبر 2024 من 1,154 طالبًا في مرحلة البكالوريوس بكلية التمريض بجامعة المنوفية في مصر. واختير المشاركون بعينة عشوائية طبقية تناسبية، واستُخدمت أدوات قياس موحّدة هي: مقياس المرونة النفسية، ومقياس الميل إلى الشعور بالوقوع ضحية في العلاقات، ومقياس أشكال نقد الذات ومهاجمتها وطمأنتها.\n\nبلغ متوسط الدرجات 53.09 ± 14.47 للمرونة النفسية، و88.92 ± 24.15 للميل إلى الشعور بالوقوع ضحية في العلاقات، و35.07 ± 11.87 لنقد الذات. وارتبطت المرونة النفسية ارتباطًا سالبًا متوسط القوة بكلٍّ من الميل إلى الشعور بالوقوع ضحية في العلاقات (r = −0.37، ‏p < 0.001) ونقد الذات (r = −0.40، ‏p < 0.001).\n\nوفي تحليل الانحدار الخطي البسيط، فسّرت المرونة النفسية 13.3% من التباين في الميل إلى الشعور بالوقوع ضحية في العلاقات (β = −0.37، ‏p < 0.001)، و15.6% من التباين في نقد الذات (β = −0.40، ‏p < 0.001). وارتبط ارتفاع المرونة النفسية بانخفاض هذا الميل وانخفاض نقد الذات لدى طلاب التمريض الجامعيين. وتدعم النتائج دمج أساليب تنمية المرونة النفسية في مناهج التمريض، إلى جانب استراتيجيات تعزّز التعاطف مع الذات وتوفّر دعمًا نفسيًا للرفاه الانفعالي للطلاب.",
+    "authors": [
+      "Mahitab Mohamed Abdelrahman",
+      "Doaa Fawzi El-boudy",
+      "Heba Mostafa Ali",
+      "Lareen Magdi El-Sayed Abo-Seif",
+      "Ali Albzia",
+      "Mohamed Gamal Elsehrawy"
+    ],
+    "journal": "PLOS One",
+    "journal_ar": "بلوس وان",
+    "volume": "21",
+    "issue": "11",
+    "issue_ar": "نوفمبر 2026",
+    "issue_en": "November 2026",
+    "pages": "e0363696",
+    "published": "2026-11-30",
+    "license": "CC BY 4.0",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "copyright": "© 2026 Abdelrahman et al. This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+    "source_urls": [
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363696",
+      "https://pubmed.ncbi.nlm.nih.gov/43112217/"
+    ],
+    "added": "2026-12-01"
+  }
 ]
