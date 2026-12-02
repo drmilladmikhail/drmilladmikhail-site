@@ -6,64 +6,66 @@ this file before choosing a topic and prefer what ranks higher here — but only
 inside their own rules (articles still come from the book, tests only from
 validated scales in tests/ROADMAP.md, etc.).
 
-**Updated:** 2026-11-16
-**Data basis:** Cloudflare Web Analytics 2026-11-01 → 2026-11-16 (first full report; tracking only started ~2026-11-05, so there is no previous period to compare yet) + Google Search Console / Bing emails of the last 16 days.
-**Caution:** traffic is still small and sampled — treat these as early signals, not firm conclusions.
+**Updated:** 2026-12-01
+**Data basis:** Cloudflare Web Analytics 2026-11-16 → 2026-12-01, compared with 2026-11-01 → 2026-11-16, + Google Search Console / Bing emails of the last 16 days.
+**Caution:** traffic is small and sampled (Cloudflare rounds to tens), and the previous period had a Facebook spike — treat these as signals, not firm conclusions.
 
 ## What visitors do (rankings only)
 
-- Most visitors arrive from **Facebook** (mostly the mobile app) and land on the **home page**; direct/WhatsApp-style visits are second, Google search is still a small but growing share.
-- **Mobile is the large majority** — every new page must be checked on a phone first.
-- After the home page, the most visited pages are: the **tests hub** (/tests/), the **«شريكي محيّرني» partner series** (/partner/), the about pages (people check who the author is), /questions/, and the English home (/en/).
-- Most-read single article: **«تكرار العلاقات المؤذية: ليه بتختار نفس الشخص كل مرة؟»**, then «الفرق بين الحزن والاكتئاب».
-- Most-used tests: **PHQ-8 (depression)**, **attachment style (ECR-RS)**, GAD-7.
-- Topic groups by interest: (1) toxic/difficult partners & repeating patterns, (2) attachment styles, (3) depression vs sadness, (4) anxiety. Videos, glossary and worksheets get little direct traffic so far.
+- Traffic is **lower than the previous period** (the mid-November Facebook spike faded). Facebook (mostly the mobile app) is still the **#1 source**, direct/WhatsApp-style visits #2; Google and Bing now both send a small, steady share.
+- **Mobile is still the majority**; check every new page on a phone first.
+- Most visited after the home page: the **«شريكي محيّرني» partner series** (/partner/), the **researchers' library**, the **glossary hub**, the **3D brain explorer**, therapist profile pages, /questions/, /explore/.
+- Most-read single article: **«الحزن بعد وفاة حد بحبه»** (grief), then «الرضا عن الحياة» and «ليه صعب أسيب علاقة مؤذية؟».
+- Most-used tests: **TIPI (personality)**, then the stingy-partner check and GAD-7.
+- Interactive pages (brain explorer, explore map, game, calm, cinema/Shutter Island) get repeat interest — people like doing something, not only reading.
+- Topic groups by interest: (1) relationships / difficult partners (still the core), (2) grief & loss (new), (3) personality & self-understanding, (4) anxiety, (5) wellbeing / life satisfaction.
 
 ## Next article topics (from the book «ليه بنحب اللي بيوجعنا؟»)
 
-1. **Ch. 5 — ليه صعب أمشي؟** (trauma bond / intermittent reinforcement: why we stay even when it hurts). Directly continues the most-read article and the partner series.
-2. **Ch. 4 — العلامات الحمرا بدري** (spotting red flags in the first weeks, before attachment grows). Pairs with /relationship-check/.
-3. **Ch. 6 — خطة الشفاء ٢١ يوم / أول أيام بعد الانفصال** (already in the calendar for 2026-11-25 — keep it, or bring it forward).
-4. **Ch. 3 — جذورك** (how the family home and first heartbreak shape who we choose).
-5. **Ch. 7 — اختيار صح** (why a stable, secure partner can feel "boring" at first; green flags).
-6. **Conclusion — عهد مع نفسي** (self-worth and a personal promise in love).
-Each new relationship article should link to /partner/, the attachment test and «ليه بتختار نفس الشخص كل مرة؟».
+Ch. 4, 5 and 6 are now published (red flags, why it's hard to leave, first days after a breakup). Next:
+1. **Ch. 3 — جذورك**: how the family home and first heartbreak shape who we choose (links to /partner/ and the attachment test).
+2. **Ch. 7 — اختيار صح**: why a stable, secure partner can feel "boring" at first; green flags.
+3. **Conclusion — عهد مع نفسي**: self-worth and a personal promise in love.
+4. **Ch. 6 follow-up — الفقد في الحب**: grieving a relationship that ended (bridges the most-read grief article and the breakup article; keep it about relationship loss).
+5. **Ch. 1 / Ch. 2 follow-ups** that deepen the repeating-pattern and attachment ideas.
+Every new relationship article should link to /partner/, «ليه بتختار نفس الشخص كل مرة؟» and «ليه صعب أسيب علاقة مؤذية؟».
 
 ## Next self-tests (only from tests/ROADMAP.md, validated + free-use verified)
 
-1. **Relationship Assessment Scale — RAS** (relationship content is what people read most). Use the ROADMAP order if the tests task does not allow re-ordering.
-2. **K10 psychological distress** (strong interest in PHQ-8 / depression; safety: true).
-3. **Three-Item Loneliness Scale.**
-4. TIPI (Big Five) — lower priority; Mini-IPIP already exists.
+1. **Relationship Assessment Scale — RAS** (relationships remain the main interest).
+2. **Mini-SPIN (social anxiety, 3 items)** — pairs with the new social-anxiety article; safety: true.
+3. **Three-Item Loneliness Scale** — fits the grief/loss interest.
+4. **ASRS v1.1 Part A** — keep ROADMAP order if the tests task does not allow re-ordering.
+5. PC-PTSD-5 — pairs with the trauma article; gentle framing.
 
 ## Glossary terms (add only if not already in /glossary/)
 
-1. الارتباط الصادم (trauma bonding)
-2. التعزيز المتقطع (intermittent reinforcement)
-3. الإغراق بالحب (love bombing)
-4. الاعتمادية في العلاقات (codependency)
-5. فقدان الاستمتاع (anhedonia) — supports the depression pages
+1. الارتباط الصادم (trauma bonding) — the "hard to leave" article needs it
+2. القصف بالحب (love bombing) — the red-flags article needs it
+3. التعزيز المتقطع (intermittent reinforcement)
+4. فقدان الاستمتاع (anhedonia)
+5. الروابط المستمرة مع اللي فقدناه (continuing bonds) — supports the grief article
+6. الاعتمادية في العلاقات (codependency) — check it isn't already covered first
 
 ## Worksheet topics
 
 1. خريطة علاقاتي اللي فاتت (map of past relationships, book ch. 1)
-2. علامات حمرا وخضرا في أول التعارف (early red/green flags checklist, ch. 4)
-3. متابعة خطة الشفاء ٢١ يوم (21-day healing tracker, ch. 6)
-4. رسايل البيت عن الحب (family messages about love, ch. 3)
+2. متابعة خطة الشفاء ٢١ يوم (21-day healing tracker, ch. 6)
+3. رسايل البيت عن الحب (family messages about love, ch. 3)
+4. رسالة لحد فقدته (a gentle grief-writing sheet; supports the grief article)
 
 ## English translations — order
 
-1. anxious-avoidant-attraction (completes the attachment pair already in English)
-2. sadness-vs-depression
-3. dealing-with-narcissistic-partner
+1. sadness-vs-depression
+2. grief-after-losing-loved-one (most-read article this period)
+3. why-is-it-hard-to-leave
 4. emotionally-abusive-partner
 
 ## Videos on the home page
 
-No change: the /videos/ page has almost no visits yet, so the data does not support re-ordering `featured` in assets/videos.json. Revisit next report.
+No change: /videos/ still gets almost no direct visits, so the data does not support re-ordering `featured` in assets/videos.json.
 
 ## Small site changes made from this report
 
-- /partner/ now links to the most-read article («ليه بتختار نفس الشخص كل مرة؟»).
-- Short link /tests/attachment now redirects to /tests/attachment-style/ (people were landing on it).
-- Video structured data (/videos/): author is now a full Person object (Search Console warning of 2026-11-09).
+- Glossary «الحِداد والحزن بعد الفقد» now points readers to the grief article; «الحزن» points to «الفرق بين الحزن والاكتئاب».
+- Search Console reported "Blocked by robots.txt" (2026-11-26): only /gifts/ is blocked, on purpose (private gift files). Nothing in the sitemap or in internal links is blocked — no fix needed.

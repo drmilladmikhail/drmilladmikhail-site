@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "items": [
     {
       "slug": "sadness",
@@ -15,7 +15,7 @@
       "help": "اطلب دعمًا متخصصًا لو مش قادر تتعامل مع إحساسك، أو محاولاتك مش بتساعد، أو المزاج المنخفض استمر أكتر من أسبوعين. مش لازم تستنى المدة دي لو حالتك صعبة.",
       "question": "إيه اللي محتاجه دلوقتي: حد يسمعني، راحة، ولا مساعدة أقدر أطلبها؟",
       "related": ["depression", "self-compassion"],
-      "reading": ["/articles/", "اقرا مقالات لفهم مشاعرك"],
+      "reading": ["/articles/sadness-vs-depression/", "اقرا: الفرق بين الحزن والاكتئاب"],
       "source": {"name": "NHS: انخفاض المزاج والحزن والاكتئاب", "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/low-mood-sadness-depression/"}
     },
     {
