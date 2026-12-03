@@ -3,7 +3,9 @@ import tempfile
 import unittest
 from datetime import date
 from pathlib import Path
-from daily_research import process, eligible, validate_generated, FIELDS
+import io
+from urllib.error import HTTPError
+from daily_research import process, eligible, validate_generated, request_json, FIELDS
 
 TODAY = date(2026, 11, 8)
 SOURCE = {'source': 'MED', 'id': '999', 'doi': '10.1234/synthetic-test', 'title': 'Synthetic research fixture', 'firstPublicationDate': '2026-11-01', 'abstractText': 'Synthetic abstract with 100 participants.', 'pubTypeList': {'pubType': ['Journal Article']}}
@@ -60,6 +62,34 @@ class DailyResearchTests(unittest.TestCase):
         self.assertEqual(row['status'], 'draft')
         self.assertEqual(row['basis'], 'abstract_only')
         self.assertFalse((self.root / 'research').exists())
+
+    def test_free_search_retries_a_server_error(self):
+        calls = []
+        def opener(req, timeout):
+            calls.append(req)
+            if len(calls) == 1:
+                raise HTTPError(req.full_url, 500, 'Internal Server Error', {}, None)
+            return io.BytesIO(b'{"ok": true}')
+        self.assertEqual(request_json('https://example.test/search', opener=opener, sleep=lambda s: None), {'ok': True})
+        self.assertEqual(len(calls), 2)
+
+    def test_paid_call_is_never_retried(self):
+        calls = []
+        def opener(req, timeout):
+            calls.append(req)
+            raise HTTPError(req.full_url, 500, 'Internal Server Error', {}, None)
+        with self.assertRaises(HTTPError):
+            request_json('https://example.test/paid', {'x': 1}, opener=opener, sleep=lambda s: None)
+        self.assertEqual(len(calls), 1)
+
+    def test_client_error_is_not_retried(self):
+        calls = []
+        def opener(req, timeout):
+            calls.append(req)
+            raise HTTPError(req.full_url, 400, 'Bad Request', {}, None)
+        with self.assertRaises(HTTPError):
+            request_json('https://example.test/search', opener=opener, sleep=lambda s: None)
+        self.assertEqual(len(calls), 1)
 
 if __name__ == '__main__':
     unittest.main()

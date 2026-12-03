@@ -30,11 +30,13 @@ jobs:
           import sys
           from pathlib import Path
           sys.path.insert(0, 'tools')
-          from build_research import build
+          from build_research import build, build_library
           from site_header import header_for
-          paths = [Path(p) for p in ['research/index.html', 'index.html', 'sitemap.xml']]
+          paths = [Path(p) for p in ['research/index.html', 'index.html', 'sitemap.xml',
+                                     'research/library/index.html', 'assets/research-library-data.js']]
           before = {p: p.read_bytes() for p in paths}
           page = build()
+          build_library()
           assert all(p.read_bytes() == data for p, data in before.items())
           assert header_for('research/index.html') in page
           assert page.count('<h1>') == 1
@@ -51,9 +53,11 @@ jobs:
         run: |
           git config user.name 'research-page-bot'
           git config user.email 'actions@users.noreply.github.com'
-          git add -- research/index.html index.html sitemap.xml
+          # build_research.py also writes the researchers library page and its data file,
+          # so save them too; otherwise the pull below stops on "unstaged changes".
+          git add -- research/index.html index.html sitemap.xml research/library/index.html assets/research-library-data.js
           if ! git diff --cached --quiet; then
             git commit -m 'Build reviewed research page'
-            git pull --rebase origin main
+            git pull --rebase --autostash origin main
             git push origin HEAD:main
           fi

@@ -6,6 +6,8 @@ import re
 from datetime import date, datetime, timezone, timedelta
 from html import unescape
 from pathlib import Path
+import time
+from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
@@ -14,11 +16,24 @@ TOPICS = [('CBT', '"cognitive behavioral therapy" OR "cognitive behavioural ther
 FIELDS = ('title_ar', 'academic_en', 'academic_ar', 'simple_en', 'simple_ar', 'limitations_ar', 'implications_ar')
 
 
-def request_json(url, payload=None, headers=None):
+def request_json(url, payload=None, headers=None, attempts=3, wait=20, opener=urlopen, sleep=time.sleep):
+    """GET requests (the free Europe PMC search) are retried on a server error or a
+    dropped connection, because a one-off 500 there failed the whole daily run.
+    POST requests (the paid drafting call) are never retried, so nothing is paid twice."""
     data = None if payload is None else json.dumps(payload).encode('utf-8')
-    req = Request(url, data=data, headers=headers or {'User-Agent': 'PsychologyResearchMonitor/1.0'})
-    with urlopen(req, timeout=90) as response:
-        return json.load(response)
+    tries = attempts if data is None else 1
+    for attempt in range(1, tries + 1):
+        req = Request(url, data=data, headers=headers or {'User-Agent': 'PsychologyResearchMonitor/1.0'})
+        try:
+            with opener(req, timeout=90) as response:
+                return json.load(response)
+        except HTTPError as error:
+            if attempt == tries or error.code < 500:
+                raise
+        except URLError:
+            if attempt == tries:
+                raise
+        sleep(wait * attempt)
 
 
 def eligible(r, today, ids, dois):
