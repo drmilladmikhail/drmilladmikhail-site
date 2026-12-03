@@ -7,7 +7,7 @@
     var s = sec % 60;
     return arNum(Math.floor(sec / 60)) + ':' + arNum(s < 10 ? '0' + s : s);
   }
-  var ICONS = '<svg class="i-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16.5 5.2v13.6a.8.8 0 0 1-1.2.7L5 12.7a.8.8 0 0 1 0-1.4l10.3-6.8a.8.8 0 0 1 1.2.7z"/></svg>' +
+  var ICONS = '<svg class="i-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.5 5.2v13.6a.8.8 0 0 0 1.2.7L19 12.7a.8.8 0 0 0 0-1.4L8.7 4.5a.8.8 0 0 0-1.2.7z"/></svg>' +
               '<svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6" y="5" width="4" height="14" rx="1.2"/><rect x="14" y="5" width="4" height="14" rx="1.2"/></svg>';
 
   var lists = Array.prototype.slice.call(document.querySelectorAll('.calm-list'));
@@ -28,13 +28,13 @@
     btn.setAttribute('aria-label', 'شغّل ' + title);
     li.insertBefore(btn, li.firstChild);
 
-    var dur = li.querySelector('.calm-track-dur');
-    if (dur) {
+    var meta = li.querySelector('.calm-track-meta');
+    if (meta) {
       var eq = document.createElement('span');
       eq.className = 'calm-eq';
       eq.setAttribute('aria-hidden', 'true');
       eq.innerHTML = '<i></i><i></i><i></i>';
-      dur.insertBefore(eq, dur.firstChild);
+      meta.appendChild(eq);
     }
 
     var bar = document.createElement('div');
