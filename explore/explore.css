@@ -5,14 +5,14 @@
   font-style: normal;
   font-display: swap;
   font-weight: 400 700;
-  src: url(/assets/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format('woff2');
+  src: url(/drmilladmikhail/drmilladmikhail-site/preview/calm-music/assets/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format('woff2');
 }
 @font-face {
   font-family: 'Noto Naskh Arabic';
   font-style: normal;
   font-display: swap;
   font-weight: 700;
-  src: url(/assets/fonts/noto-naskh-arabic-arabic-700-normal.woff2) format('woff2');
+  src: url(/drmilladmikhail/drmilladmikhail-site/preview/calm-music/assets/fonts/noto-naskh-arabic-arabic-700-normal.woff2) format('woff2');
 }
 
 :root {
