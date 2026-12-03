@@ -418,21 +418,23 @@ def person_back(img, cx, base, s, rim='#f6c77e'):
     img = blend(img, rim, np.clip(soften(phones, 1.2) - phones * 0.6, 0, 1) * 0.0)
     return img
 
-def hero(w, h, seed=7, cx_frac=0.62):
+def hero(w, h, seed=7, cx_frac=0.62, sun_frac=0.2, pier_left=False):
+    # on wide screens the title sits on the right (Arabic), so she sits on the left: pier_left=True
     rng = np.random.default_rng(seed); W, H = w * SS, h * SS
     pal = ['#071b33', '#22385e', '#e0965a', '#ffd79a']
     hz = 0.6
     img = vgrad(W, H, [(0, '#071b33'), (0.25, '#1b3156'), (0.42, '#6c5a6e'), (0.52, '#d98d58'), (0.6, '#ffd49a'), (1, '#ffd49a')])
     img = clouds(img, rng, 6, 0.08, 0.36, '#f1b98a', 0.22, 1.3)
-    sx = W * 0.2
+    sx = W * sun_frac
     img = add_sun(img, sx, H * (hz - 0.085), W * 0.03, glow=8)
     img = mountains(img, rng, pal, 3, hz - 0.1, hz - 0.015, '#f3b985')
     img = water(img, rng, hz, pal, 1.6, sx)
     img = mist_band(img, H * hz, H * 0.03, '#f6d9a8', 0.35, rng)
     # wooden pier from the right edge
-    pier = shape_mask(W, H, lambda d: d.polygon([(W * 0.48, H * 0.83), (W * 1.0, H * 0.79), (W * 1.0, H * 0.86), (W * 0.48, H * 0.86)], fill=255), blur=1)
+    fx = (lambda x: 1 - x) if pier_left else (lambda x: x)
+    pier = shape_mask(W, H, lambda d: d.polygon([(W * fx(0.48), H * 0.83), (W * fx(1.0), H * 0.79), (W * fx(1.0), H * 0.86), (W * fx(0.48), H * 0.86)], fill=255), blur=1)
     img = blend(img, '#0d1524', pier)
-    legs = shape_mask(W, H, lambda d: [d.rectangle([W * x, H * 0.85, W * x + W * 0.008, H], fill=255) for x in (0.52, 0.66, 0.8, 0.94)], blur=1)
+    legs = shape_mask(W, H, lambda d: [d.rectangle([W * fx(x) - (W * 0.008 if pier_left else 0), H * 0.85, W * fx(x) + (0 if pier_left else W * 0.008), H], fill=255) for x in (0.52, 0.66, 0.8, 0.94)], blur=1)
     img = blend(img, '#0a111d', legs)
     img = person_back(img, W * cx_frac, H * 0.83, H * 0.26)
     img = vignette(img, 0.45); img = grade(img, rng)
@@ -440,7 +442,7 @@ def hero(w, h, seed=7, cx_frac=0.62):
 
 def main():
     os.makedirs(OUT, exist_ok=True)
-    big = hero(1600, 900)
+    big = hero(1600, 900, cx_frac=0.3, sun_frac=0.6, pier_left=True)
     big.save(os.path.join(OUT, 'hero-1600.webp'), quality=72, method=6)
     big.resize((960, 540), Image.LANCZOS).save(os.path.join(OUT, 'hero-960.webp'), quality=72, method=6)
     tall = hero(760, 960, cx_frac=0.62)
