@@ -1,5 +1,31 @@
 [
   {
+    "slug": "does-therapy-work",
+    "category": "research-education",
+    "title": "العلاج النفسي بيفيد فعلًا ولا كلام وخلاص؟ الأبحاث بتقول إيه",
+    "description": "العلاج النفسي بيفيد فعلًا؟ الأبحاث بتقول إن أثره كبير وبيدوم، وبيتقارن بالأدوية في حالات كتير. اعرف ليه بيشتغل، بياخد وقت قد إيه، وتعمل إيه لو مفيش فرق.",
+    "summary": "أيوه، الأبحاث بتقول إن العلاج النفسي بيفيد: متوسط أثره كبير، وفي حالات كتير بيساوي أو أكبر من أثر علاجات دوائية لنفس المشكلة، ونتايجه بتدوم أطول. بس مش سحر ولا فوري؛ بياخد من أسابيع لسنة أو أكتر حسب المشكلة، وبيشتغل أحسن لما تكون مرتاح مع المعالج ومتفقين على أهداف واضحة.",
+    "refs": [
+      {
+        "title": "American Psychological Association (2012). Recognition of Psychotherapy Effectiveness — APA Resolution",
+        "url": "https://www.apa.org/about/policy/resolution-psychotherapy"
+      },
+      {
+        "title": "American Psychological Association (2012). Research Shows Psychotherapy Is Effective But Underutilized (press release)",
+        "url": "https://www.apa.org/news/press/releases/2012/08/psychotherapy-effective"
+      },
+      {
+        "title": "Mayo Clinic (بالعربي): العلاج النفسي",
+        "url": "https://www.mayoclinic.org/ar/tests-procedures/psychotherapy/about/pac-20384616"
+      }
+    ],
+    "minutes": 5,
+    "date": "2026-12-03",
+    "reviewed_on": "2026-12-03",
+    "image": "art-does-therapy-work",
+    "image_alt": "رسم لجلسة علاج نفسي: شاب قاعد على كرسي بيتكلم، وقدامه معالجة مبتسمة ماسكة ورقة، وبينهم فقاعة كلام فيها قلب"
+  },
+  {
     "slug": "first-year-of-marriage",
     "category": "relationships-family",
     "title": "مشاكل أول سنة جواز: طبيعية ولا علامة خطر؟ وإزاي نعدّيها",
