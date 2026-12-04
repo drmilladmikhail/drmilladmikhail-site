@@ -1,5 +1,80 @@
 [
   {
+    "slug": "build-resilience",
+    "category": "resilience-recovery",
+    "title": "المرونة النفسية: إزاي أبنيها وأقوم بعد الضربات؟",
+    "description": "المرونة النفسية مش صفة بتتولد بيها؛ دي مهارات تتبني. اعرف يعني إيه مرونة نفسية، وخطوات عملية من الأبحاث تساعدك تقوم من جديد بعد الأزمات.",
+    "summary": "المرونة النفسية هي قدرتك على التكيّف والتعافي بعد الأزمات والضغوط، وهي مش صفة بيتولد بيها ناس معينة؛ دي سلوكيات وأفكار أي حد يقدر يتعلمها مع الوقت. والمرونة مش معناها إنك مش هتزعل، معناها إنك تزعل وتلاقي طريقك تكمّل، من خلال علاقات بتسندك، واهتمام بجسمك، وتفكير متوازن، وخطوات صغيرة ناحية هدف له معنى.",
+    "refs": [
+      {
+        "title": "American Psychological Association (2020). Building your resilience",
+        "url": "https://www.apa.org/topics/resilience/building-your-resilience"
+      },
+      {
+        "title": "Mayo Clinic (2026). المرونة: اكتساب مهارات للتأقلم مع المواقف الصعبة",
+        "url": "https://www.mayoclinic.org/ar/tests-procedures/resilience-training/in-depth/resilience/art-20046311"
+      },
+      {
+        "title": "Cleveland Clinic (2022). How To Build Mental Strength and Toughness",
+        "url": "https://health.clevelandclinic.org/mental-strength"
+      }
+    ],
+    "minutes": 6,
+    "date": "2026-12-03",
+    "reviewed_on": "2026-12-03",
+    "image": "art-build-resilience",
+    "image_alt": "رسم لشاب واقع على ركبته بيقوم، وصاحبه مادد إيده يسنده، والشمس طالعة ونبتة صغيرة جنبهم"
+  },
+  {
+    "slug": "sexual-health-and-desire",
+    "category": "relationships-family",
+    "title": "الرغبة الجنسية: ليه بتقل وإزاي نتكلم فيها من غير خناقة؟",
+    "description": "الرغبة الجنسية بتقل ليه؟ أهم الأسباب النفسية والجسدية، ومثال من حياتنا، وإزاي تتكلموا في الموضوع من غير لوم، ومتى تطلبوا مساعدة متخصص.",
+    "summary": "الرغبة الجنسية مش ثابتة، وبتتأثر بالضغط والقلق والتعب والعلاقة نفسها. الكلام الهادي عن اللي بيحصل، والحاجات الصغيرة اللي تقلل الضغط، بيفرقوا كتير. ولو الموضوع مستمر أو فيه ألم أو زعل واضح، الكشف عند دكتور أو استشارة متخصصة خطوة طبيعية.",
+    "refs": [
+      {
+        "title": "World Health Organization — Defining sexual health",
+        "url": "https://www.who.int/publications/m/item/defining-sexual-health"
+      },
+      {
+        "title": "Mayo Clinic — Low sex drive in women",
+        "url": "https://www.mayoclinic.org/health/low-sex-drive-in-women/DS01043"
+      }
+    ],
+    "minutes": 5,
+    "discuss": "إيه أصعب حاجة في إنك تتكلم مع شريكك عن الجنس؟",
+    "date": "2026-12-03",
+    "reviewed_on": "2026-12-03",
+    "image": "art-sexual-health-and-desire",
+    "image_alt": "رسم لجوز ومراته قاعدين على كنبة بالليل، تعبانين وكل واحد باصص لتحت، وبينهم قلب باهت والقمر في الشباك"
+  },
+  {
+    "slug": "does-therapy-work",
+    "category": "research-education",
+    "title": "العلاج النفسي بيفيد فعلًا ولا كلام وخلاص؟ الأبحاث بتقول إيه",
+    "description": "العلاج النفسي بيفيد فعلًا؟ الأبحاث بتقول إن أثره كبير وبيدوم، وبيتقارن بالأدوية في حالات كتير. اعرف ليه بيشتغل، بياخد وقت قد إيه، وتعمل إيه لو مفيش فرق.",
+    "summary": "أيوه، الأبحاث بتقول إن العلاج النفسي بيفيد: متوسط أثره كبير، وفي حالات كتير بيساوي أو أكبر من أثر علاجات دوائية لنفس المشكلة، ونتايجه بتدوم أطول. بس مش سحر ولا فوري؛ بياخد من أسابيع لسنة أو أكتر حسب المشكلة، وبيشتغل أحسن لما تكون مرتاح مع المعالج ومتفقين على أهداف واضحة.",
+    "refs": [
+      {
+        "title": "American Psychological Association (2012). Recognition of Psychotherapy Effectiveness — APA Resolution",
+        "url": "https://www.apa.org/about/policy/resolution-psychotherapy"
+      },
+      {
+        "title": "American Psychological Association (2012). Research Shows Psychotherapy Is Effective But Underutilized (press release)",
+        "url": "https://www.apa.org/news/press/releases/2012/08/psychotherapy-effective"
+      },
+      {
+        "title": "Mayo Clinic (بالعربي): العلاج النفسي",
+        "url": "https://www.mayoclinic.org/ar/tests-procedures/psychotherapy/about/pac-20384616"
+      }
+    ],
+    "minutes": 5,
+    "date": "2026-12-03",
+    "reviewed_on": "2026-12-03",
+    "image": "art-does-therapy-work",
+    "image_alt": "رسم لجلسة علاج نفسي: شاب قاعد على كرسي بيتكلم، وقدامه معالجة مبتسمة ماسكة ورقة، وبينهم فقاعة كلام فيها قلب"
+  },
+  {
     "slug": "first-year-of-marriage",
     "category": "relationships-family",
     "title": "مشاكل أول سنة جواز: طبيعية ولا علامة خطر؟ وإزاي نعدّيها",
