@@ -80,6 +80,7 @@ Key facts:
 - [اختبار الرضا عن الحياة (SWLS): انت راضي عن حياتك قد إيه؟](https://drmilladmikhail.com/tests/life-satisfaction-swls/)
 - [اختبار الشخصية السريع (TIPI): 10 أسئلة عن شخصيتك](https://drmilladmikhail.com/tests/personality-tipi/)
 - [اختبار الضغط النفسي (K10): حالتك النفسية في آخر شهر](https://drmilladmikhail.com/tests/distress-k10/)
+- [اختبار الوحدة (3 أسئلة): قد إيه بتحس إنك لوحدك؟](https://drmilladmikhail.com/tests/loneliness-3item/)
 
 ## Books
 - [ليه بنحب اللي بيوجعنا؟ (Arabic, Amazon)](https://www.amazon.com/dp/B0HPNCYWWS)
