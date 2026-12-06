@@ -34,8 +34,10 @@ class SiteRepairsTests(unittest.TestCase):
 
     def test_journey_is_in_authoritative_content_and_survives_build(self):
         records = json.loads((ROOT / "content/challenges.json").read_text())
-        self.assertEqual(len(records), 8)
-        self.assertEqual(len({item["id"] for item in records}), 8)
+        # The monthly challenge task adds one challenge per month, so only require
+        # the original 8 to still be there and every id to stay unique.
+        self.assertGreaterEqual(len(records), 8)
+        self.assertEqual(len({item["id"] for item in records}), len(records))
         journey = next(item for item in records if item["id"] == "seven-day-journey")
         self.assertEqual(len(journey["tasks"]), 7)
         source = (ROOT / "tools/build_pages.py").read_text()
