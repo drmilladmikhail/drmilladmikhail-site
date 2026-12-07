@@ -1,5 +1,31 @@
 [
   {
+    "slug": "quick-temper-anger",
+    "category": "personality-behavior",
+    "title": "العصبية الزيادة: ليه بتعصّب من أقل حاجة وإزاي أهدى؟",
+    "description": "العصبية الزيادة مش عيب في شخصيتك: اعرف ليه بتتعصّب من أقل حاجة، وإيه اللي بيحصل في جسمك، و٨ خطوات عملية تهدّي بيها قبل ما تندم.",
+    "summary": "الغضب شعور طبيعي، لكن العصبية من أقل حاجة غالبًا وراها ضغط متراكم، وإحساس بالظلم، وطريقة تفكير بتكبّر الموقف. تقدر تتحكم فيه لما تاخد بالك من علامات جسمك بدري، وتستنى قبل ما تتكلم، وتاخد وقت مستقطع، وتتكلم بـ«أنا». ولو الغضب خارج عن السيطرة أو بيأذي حد، كلّم متخصص.",
+    "refs": [
+      {
+        "title": "American Psychological Association (2023). Control anger before it controls you",
+        "url": "https://www.apa.org/topics/anger/control"
+      },
+      {
+        "title": "Mayo Clinic (2024). Anger management: 10 tips to tame your temper",
+        "url": "https://www.mayoclinic.org/healthy-lifestyle/adult-health/in-depth/anger-management/art-20045434"
+      },
+      {
+        "title": "NHS (2026). Get help with anger",
+        "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anger/"
+      }
+    ],
+    "minutes": 5,
+    "date": "2026-12-07",
+    "reviewed_on": "2026-12-07",
+    "image": "art-quick-temper-anger",
+    "image_alt": "رسم لراجل راجع البيت تعبان وفوق راسه خطوط حمرا متلخبطة، ولعب أطفال متبعترة على الأرض"
+  },
+  {
     "slug": "build-resilience",
     "category": "resilience-recovery",
     "title": "المرونة النفسية: إزاي أبنيها وأقوم بعد الضربات؟",
