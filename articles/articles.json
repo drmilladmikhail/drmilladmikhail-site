@@ -1,5 +1,35 @@
 [
   {
+    "slug": "online-therapy-vs-in-person",
+    "category": "research-education",
+    "title": "العلاج النفسي أونلاين: بيفيد زي الجلسة وش لوش؟",
+    "description": "العلاج النفسي أونلاين بيفيد زي الجلسة وش لوش؟ الأبحاث بتقول إن أثره متقارب في مشاكل كتير. اعرف الفرق الحقيقي، إزاي تستفيد منه، وامتى الأحسن تروح بنفسك.",
+    "summary": "أيوه، في مشاكل نفسية شائعة كتير الأبحاث بتقول إن العلاج أونلاين بإشراف معالج بيجيب نتايج قريبة جدًا من الجلسة وش لوش، والعلاقة مع المعالج بتبقى شبهها. بس لسه مااتدرسش كفاية في الحالات الشديدة والمعقدة، ونجاحه بيعتمد على حاجات عملية زي مكان خاص ونت ثابت ومعالج مرخّص.",
+    "refs": [
+      {
+        "title": "Carlbring et al. (2018). Internet-based vs. face-to-face cognitive behavior therapy for psychiatric and somatic disorders: an updated systematic review and meta-analysis. Cognitive Behaviour Therapy 47(1):1–18. DOI 10.1080/16506073.2017.1401115",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29215315/"
+      },
+      {
+        "title": "Thomas et al. (2021). Review of the current empirical literature on using videoconferencing to deliver individual psychotherapies to adults with mental health problems. Psychology and Psychotherapy 94(3):854–883. DOI 10.1111/papt.12332",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8451850/"
+      },
+      {
+        "title": "American Psychological Association (2015). What you need to know before choosing online therapy",
+        "url": "https://www.apa.org/topics/psychotherapy/online-therapy"
+      },
+      {
+        "title": "BACP (2020). Online counselling: how to make the most out of a session with your therapist",
+        "url": "https://bacp.co.uk/news/news-from-bacp/2020/9-june-online-counselling-how-to-make-the-most-out-of-a-session-with-your-therapist"
+      }
+    ],
+    "minutes": 5,
+    "date": "2026-12-08",
+    "reviewed_on": "2026-12-08",
+    "image": "art-online-therapy-vs-in-person",
+    "image_alt": "رسم لست قاعدة في أوضة مقفولة لابسة سماعة وبتتكلم بالفيديو مع معالج على شاشة اللابتوب، وجنبها زرعة وفوقها فقاعة فيها قلب"
+  },
+  {
     "slug": "exam-anxiety-thanaweya",
     "category": "anxiety-mental-health",
     "title": "قلق الامتحانات والثانوية العامة: أعمل إيه لما أتوتر قبل الامتحان؟",
