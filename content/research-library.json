@@ -1718,5 +1718,70 @@
       "https://pubmed.ncbi.nlm.nih.gov/43112217/"
     ],
     "added": "2026-12-01"
+  },
+  {
+    "pmid": "43138384",
+    "doi": "10.1371/journal.pone.0364373",
+    "title": "Depression and associated factors among caregivers of children and adolescents with mental and neurodevelopmental disorders in Africa: A systematic review and meta-analysis",
+    "title_ar": "الاكتئاب والعوامل المرتبطة به لدى مقدّمي الرعاية للأطفال والمراهقين ذوي الاضطرابات النفسية واضطرابات النمو العصبي في أفريقيا: مراجعة منهجية وتحليل تلوي",
+    "abstract": "Introduction: Caring for children and adolescents with mental and neurodevelopmental disorders places substantial emotional and psychological distress on caregivers, increasing their risk of depression. In Africa, numerous primary studies have examined the burden of depression among this caregiver population; however, the reported prevalence and associated factors vary widely across settings. Consequently, this systematic review and meta-analysis aimed to estimate the pooled prevalence of depression and its associated factors among caregivers of children and adolescents with mental and neurodevelopmental disorders in Africa.\n\nMethods: A systematic search was conducted across Scopus, PubMed, Web of Science, Google Scholar, and AJOL for studies published. The quality of the included studies was evaluated using the Joanna Briggs Institute (JBI) critical appraisal tool for observational research. Data were extracted into Excel and analyzed in Stata 17. Pooled effect sizes were estimated using a random-effects model. Heterogeneity was assessed with I2 statistics, while publication bias was evaluated using funnel plots and Egger’s test, with statistical significance set at p < 0.05.\n\nResults: A total of 18 studies involving 3,203 caregivers of children and adolescents with mental and neurodevelopmental disorders were included. The pooled prevalence of depression was 42.01% (95% CI: 31.8, 52.22). Factors, being female (AOR = 2.70; 95% CI: 1.26, 5.81), being a parent (AOR = 3.17; 95% CI: 1.89, 5.31), and providing care over a long duration (AOR = 2.76; 95% CI: 1.11, 6.83), were significantly associated with depression at p < 0.05. Subgroup analyses indicated variations in prevalence by sample size, type of cases, and depression assessment tools.\n\nConclusion: The polled prevalence of depression is highly prevalent among caregivers of children and adolescents with mental and neurodevelopmental disorders in Africa, particularly among women, parents, and long-term caregivers. Targeted interventions addressing these identified risk factors are recommended within pediatric and mental health care settings.\n\nPROSPERO registration number: The protocol was registered with the Prospero database (PROSPERO, 2025: CRD420251271642)",
+    "abstract_ar": "المقدمة: تفرض رعاية الأطفال والمراهقين ذوي الاضطرابات النفسية واضطرابات النمو العصبي على مقدّمي الرعاية ضيقًا انفعاليًا ونفسيًا كبيرًا، مما يزيد خطر إصابتهم بالاكتئاب. وقد تناولت دراسات أولية عديدة في أفريقيا عبء الاكتئاب لدى هذه الفئة، إلا أن تقديرات الانتشار والعوامل المرتبطة به تباينت تباينًا واسعًا بين البيئات المختلفة. لذلك هدفت هذه المراجعة المنهجية والتحليل التلوي إلى تقدير الانتشار المجمّع للاكتئاب والعوامل المرتبطة به بين مقدّمي الرعاية لهؤلاء الأطفال والمراهقين في أفريقيا.\n\nالمنهجية: أُجري بحث منهجي عن الدراسات المنشورة في Scopus وPubMed وWeb of Science وGoogle Scholar وAJOL. وقُيّمت جودة الدراسات المشمولة باستخدام أداة التقييم النقدي للدراسات الرصدية التابعة لمعهد جوانا بريغز (JBI). واستُخرجت البيانات إلى Excel وحُلّلت باستخدام Stata 17. وقُدّرت أحجام الأثر المجمّعة بنموذج التأثيرات العشوائية. وقُيّم عدم التجانس بإحصائية I²، وتحيّز النشر بمخططات القُمع واختبار إيغر، مع تحديد مستوى الدلالة الإحصائية عند p < 0.05.\n\nالنتائج: شمل التحليل 18 دراسة ضمّت 3,203 من مقدّمي الرعاية للأطفال والمراهقين ذوي الاضطرابات النفسية واضطرابات النمو العصبي. وبلغ الانتشار المجمّع للاكتئاب 42.01% (فاصل الثقة 95%: من 31.8 إلى 52.22). وارتبطت العوامل الآتية بالاكتئاب ارتباطًا دالًا إحصائيًا عند p < 0.05: أن تكون مقدّمة الرعاية امرأة (نسبة الأرجحية المعدّلة = 2.70؛ فاصل الثقة 95%: من 1.26 إلى 5.81)، وأن يكون مقدّم الرعاية أحد الوالدين (نسبة الأرجحية المعدّلة = 3.17؛ فاصل الثقة 95%: من 1.89 إلى 5.31)، وأن تُقدَّم الرعاية لفترة طويلة (نسبة الأرجحية المعدّلة = 2.76؛ فاصل الثقة 95%: من 1.11 إلى 6.83). وأظهرت تحليلات المجموعات الفرعية اختلافات في الانتشار بحسب حجم العينة ونوع الحالات وأدوات تقييم الاكتئاب.\n\nالخلاصة: كان الانتشار المجمّع للاكتئاب مرتفعًا لدى مقدّمي الرعاية للأطفال والمراهقين ذوي الاضطرابات النفسية واضطرابات النمو العصبي في أفريقيا، خصوصًا بين النساء والوالدين ومقدّمي الرعاية لفترات طويلة. وتوصي الدراسة بتدخّلات موجّهة تراعي عوامل الخطر التي حُدّدت في خدمات طب الأطفال والرعاية النفسية.\n\nرقم التسجيل في PROSPERO: سُجّل بروتوكول الدراسة في قاعدة بيانات PROSPERO عام 2025 برقم CRD420251271642.",
+    "authors": [
+      "Assasahegn Tedla",
+      "Tigabu Munye Aytenew",
+      "Sintayehu Asnakew",
+      "Getasew Legas",
+      "Getnet Mihretie Beyene",
+      "Kirubel Shiferaw",
+      "Amsalu Belete",
+      "Gashaw Mehiret Wubet",
+      "Agmas Wasie Abate",
+      "Birhanu Mengist Munie"
+    ],
+    "journal": "PLOS One",
+    "journal_ar": "بلوس وان",
+    "volume": "21",
+    "issue": "12",
+    "issue_ar": "ديسمبر 2026",
+    "issue_en": "December 2026",
+    "pages": "e0364373",
+    "published": "2026-12-04",
+    "license": "CC BY 4.0",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "copyright": "© 2026 Tedla et al. This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+    "source_urls": [
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364373",
+      "https://pubmed.ncbi.nlm.nih.gov/43138384/"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "doi": "10.1371/journal.pone.0364148",
+    "title": "Association between the COVID-19 pandemic and suicide risk in patients with newly diagnosed cancer: A nationwide cohort study",
+    "title_ar": "ارتباط جائحة كوفيد-19 بخطر الانتحار لدى المرضى حديثي التشخيص بالسرطان: دراسة أترابية على المستوى الوطني",
+    "abstract": "Background: Patients with cancer are at increased risk of suicide, particularly following diagnosis. The COVID-19 pandemic has been associated with adverse mental health outcomes; however, its impact on suicide-related outcomes among patients with newly diagnosed cancer remains uncertain. This study aimed to evaluate whether the pandemic was associated with changes in suicide risk in this population.\n\nMethods: This retrospective cohort study utilized data from the Taiwan Cancer Registry, National Health Insurance Research Database, and national mortality records. Patients newly diagnosed with cancer in 2017 (pre-pandemic) and 2020–2021 (pandemic period) were included and followed for up to 2 years. Propensity score matching was used to balance demographic, socioeconomic, and clinical characteristics between groups. Suicide attempts and suicide mortality were identified using ICD-10 codes. Outcomes were analyzed using Gray’s test and stratified Cox proportional hazards models with competing risk adjustment.\n\nResults: A total of 251,407 patients were included. After matching, baseline characteristics were well balanced between groups. No statistically significant differences were observed in the incidence or adjusted risks of suicide attempts or suicide mortality between the pre-pandemic and pandemic cohorts. In multivariable competing risk models, the pandemic period was not independently associated with either outcome. Factors significantly associated with increased suicide risk included pre-existing mental disorders, cancer stage, and specific cancer types.\n\nConclusions: In this nationwide cohort study, no statistically significant differences in suicide attempts or suicide mortality were observed between patients diagnosed before and during the COVID-19 pandemic. Suicide risk in this population appears to be primarily related to individual and clinical characteristics. These findings support the need for risk-stratified suicide prevention strategies and integration of mental health assessment into routine cancer care.",
+    "abstract_ar": "الخلفية: يواجه مرضى السرطان خطرًا أعلى للانتحار، ولا سيما بعد التشخيص. وارتبطت جائحة كوفيد-19 بنتائج سلبية على الصحة النفسية، لكن أثرها في النتائج المرتبطة بالانتحار لدى المرضى حديثي التشخيص بالسرطان لا يزال غير واضح. وهدفت هذه الدراسة إلى تقييم ما إذا كانت الجائحة قد ارتبطت بتغيّرات في خطر الانتحار لدى هذه الفئة.\n\nالمنهجية: استخدمت هذه الدراسة الأترابية الاستعادية بيانات سجل السرطان في تايوان، وقاعدة البيانات البحثية للتأمين الصحي الوطني، والسجلات الوطنية للوفيات. وشملت المرضى الذين شُخّصوا حديثًا بالسرطان في عام 2017 (قبل الجائحة) وفي عامي 2020 و2021 (خلال الجائحة)، وتابعتهم لمدة تصل إلى عامين. واستُخدمت المطابقة بدرجات الميل لتحقيق التوازن بين المجموعتين في الخصائص الديموغرافية والاجتماعية والاقتصادية والسريرية. وحُدّدت محاولات الانتحار والوفيات الناجمة عنه باستخدام رموز التصنيف الدولي للأمراض (ICD-10). وحُلّلت النتائج باستخدام اختبار غراي ونماذج كوكس الطبقية للمخاطر النسبية، مع ضبط المخاطر المتنافسة.\n\nالنتائج: شملت الدراسة 251,407 مرضى. وبعد المطابقة، كانت الخصائص الأساسية متوازنةً جيدًا بين المجموعتين. ولم تُرصد فروق دالّة إحصائيًا بين مجموعة ما قبل الجائحة ومجموعة فترة الجائحة في معدّلات الحدوث أو المخاطر المعدّلة لمحاولات الانتحار أو الوفيات الناجمة عنه. وفي نماذج المخاطر المتنافسة متعدّدة المتغيرات، لم ترتبط فترة الجائحة ارتباطًا مستقلًا بأيٍّ من النتيجتين. وشملت العوامل التي ارتبطت ارتباطًا دالًا بارتفاع خطر الانتحار وجود اضطرابات نفسية سابقة، ومرحلة السرطان، وأنواعًا محدّدة من السرطان.\n\nالاستنتاجات: لم تُرصد في هذه الدراسة الأترابية الوطنية فروق دالّة إحصائيًا في محاولات الانتحار أو الوفيات الناجمة عنه بين المرضى الذين شُخّصوا قبل جائحة كوفيد-19 والذين شُخّصوا خلالها. ويبدو أن خطر الانتحار لدى هذه الفئة يرتبط أساسًا بالخصائص الفردية والسريرية. وتدعم هذه النتائج الحاجة إلى استراتيجيات للوقاية من الانتحار تراعي مستويات الخطر، وإلى دمج تقييم الصحة النفسية في الرعاية الروتينية لمرضى السرطان.",
+    "authors": [
+      "Hsiu-Ling Huang",
+      "Chuan-Yu Kung",
+      "Pei-Tseng Kung",
+      "Chang-Hung Tsai",
+      "Wen-Chen Tsai"
+    ],
+    "journal": "PLOS One",
+    "journal_ar": "بلوس وان",
+    "volume": "21",
+    "issue": "12",
+    "issue_ar": "ديسمبر 2026",
+    "issue_en": "December 2026",
+    "pages": "e0364148",
+    "published": "2026-12-07",
+    "license": "CC BY 4.0",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "copyright": "© 2026 Huang et al.. This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+    "source_urls": [
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364148"
+    ],
+    "added": "2026-12-08"
   }
 ]

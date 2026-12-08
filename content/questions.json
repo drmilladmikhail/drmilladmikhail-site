@@ -351,6 +351,48 @@
         "Mayo Clinic — Erectile dysfunction — https://www.mayoclinic.org/diseases-conditions/erectile-dysfunction/symptoms-causes/syc-20355776"
       ],
       "added": "2026-11-29"
+    },
+    {
+      "id": "guilt-laughing-after-loss",
+      "section": "feelings",
+      "q": "مات حد غالي عليا… ولما بضحك أو بنسى شوية بحس بذنب، كأني خنته",
+      "a": [
+        "ده إحساس شائع جدًا عند اللي فقدوا حد بيحبوه، ومش معناه إنك نسيته ولا إن حبك قلّ. الذنب ده جزء طبيعي من الحزن، زيه زي الوحشة والزعل.",
+        "علماء النفس اللي درسوا الحزن بيوصفوا إن الإنسان بيتنقّل رايح جاي: ساعات يعيش الفقد ويعيّط ويفتكر، وساعات يرجع لحياته ويضحك ويرتاح شوية. التنقّل ده صحي ومش خيانة؛ الاستراحة من الحزن بتديك طاقة تكمّل بيها. والضحك مش عكس الحب — ممكن تحزن عليه وتضحك في نفس اليوم.",
+        "جرّب: لما الذنب ييجي، قول لنفسك «أنا بفرح وأنا لسه بحبه». اعمل حاجة صغيرة تفضل تربطك بيه: تكتبله جواب، تزور مكان كان بيحبه، أو تعمل خير باسمه. احكي لحد قريب ذكرى حلوة ضحكتوا فيها سوا. واسأل نفسك: هو كان هيتمنالك إيه؟"
+      ],
+      "when": "لو بعد شهور طويلة الحزن والذنب لسه مالين يومك، ومش قادر ترجع لشغلك أو لناسك أو لحاجاتك، كلّم متخصص — فيه علاج نفسي بيساعد في الحزن اللي طوّل.",
+      "link": [
+        "/articles/grief-after-losing-loved-one/",
+        "الحزن بعد وفاة حد بحبه: إزاي أعيش مع الفقد؟"
+      ],
+      "sources": [
+        "NHS — Grief after bereavement or loss — https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/grief-bereavement-loss/",
+        "Stroebe M & Schut H (2010). The dual process model of coping with bereavement: a decade on. Omega 61(4):273–289 — https://pubmed.ncbi.nlm.nih.gov/21058610/",
+        "Sue Ryder — Feeling guilty for being okay after someone dies — https://www.sueryder.org/grief-support/about-bereavement-and-grief/feeling-guilty-for-being-okay-after-someone-dies/"
+      ],
+      "added": "2026-12-06"
+    },
+    {
+      "id": "good-partner-feels-boring",
+      "section": "relationships",
+      "q": "الشخص الكويس اللي بيحبني ومريّحني بحس إنه ممل… وبنجذب للي بيتعبني",
+      "a": [
+        "ده بيحصل لناس كتير، ومش معناه إنك «بتحب النكد» أو إن فيك عيب. غالبًا معناه إن قلبك متعوّد على نوع معيّن من الحب.",
+        "لو اتعلّمت تحب في جو فيه قلق — اهتمام ييجي ويروح، ومستني رسالة مش عارف هتيجي ولا لأ — المخ بيربط التوتر ده بـ«الحب» و«الكيميا». فلما تقابل حد ثابت وواضح، الهدوء بيبان كأنه فتور، مع إنه في الحقيقة أمان. وأبحاث أنماط التعلّق بتقول إن الأمان ده من أهم الحاجات اللي بتخلّي العلاقة تعيش وتريّح.",
+        "جرّب: قبل ما تحكم إنه «ممل»، اسأل نفسك: أنا زهقان منه هو، ولا مفتقد إحساس القلق والانتظار؟ اكتب اللي بتحسه معاه: أمان؟ احترام؟ ضحك؟ ادّي الهدوء وقت، وجرّبوا حاجات جديدة سوا بدل ما تدوّر على الإثارة في الدراما. ولو بعد وقت كافي فعلًا مفيش أي انجذاب، ده كمان قرار من حقك."
+      ],
+      "when": "لو لاحظت إنك بتكرر نفس النوع من العلاقات المتعبة، أو بتهرب من كل حد كويس يقرب منك، كلّم متخصص يساعدك تفهم النمط ده وتغيّره.",
+      "link": [
+        "/articles/why-we-choose-the-same-person/",
+        "تكرار العلاقات المؤذية: ليه بتختار نفس الشخص كل مرة؟"
+      ],
+      "sources": [
+        "Cleveland Clinic — Anxious attachment style — https://health.clevelandclinic.org/anxious-attachment-style",
+        "Cleveland Clinic — Attachment styles — https://my.clevelandclinic.org/health/articles/25170-attachment-styles",
+        "Psychology Today — 3 reasons you feel bored by a healthy relationship (2022) — https://www.psychologytoday.com/us/blog/mindful-dating/202212/3-reasons-you-feel-bored-by-a-healthy-relationship"
+      ],
+      "added": "2026-12-06"
     }
   ]
 }

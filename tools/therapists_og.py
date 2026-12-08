@@ -69,7 +69,7 @@ def make(data, out, photo=None):
         d.text((right, 340), line, font=fit(d, line, "plexar-400.ttf", (34, 30, 28, 26), width), fill=SOFT, anchor="rs", **RTL)
 
     d.rounded_rectangle((70, 430, right, 432), radius=1, fill=(60, 96, 96))
-    d.text((right, 500), "جلسات نفسية أونلاين · احجز من الصفحة", font=font("plexar-400.ttf", 30), fill=SOFT, anchor="rs", **RTL)
+    d.text((right, 500), "جلسات نفسية أونلاين · التفاصيل في الصفحة", font=font("plexar-400.ttf", 30), fill=SOFT, anchor="rs", **RTL)
     d.rectangle((0, H - 12, W, H), fill=GOLD)
     os.makedirs(os.path.dirname(out), exist_ok=True)
     im.save(out, "JPEG", quality=84, optimize=True, progressive=True)

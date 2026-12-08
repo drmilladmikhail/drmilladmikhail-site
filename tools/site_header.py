@@ -139,6 +139,7 @@ TOPBAR = f'''<a class="skip-link" href="#main">تخطّى للمحتوى</a>
   </div>
 </header>'''
 
+BOOK_LINE = '\n    <a class="nav-book" href="/sessions/">احجز<span class="nb-more"> جلسة</span></a>'
 HEADER_RE = re.compile(r'<a class="skip-link"[^>]*>[^<]*</a>\s*<header class="topbar( topbar-dark)?">.*?</header>', re.S)
 NAV_JS = '<script src="/assets/nav.js" defer></script>'
 SKIP_DIRS = {".git", ".github", "tools", "node_modules", "content", "en", "gifts"}
@@ -160,6 +161,10 @@ def header_for(rel_path, dark=False):
         h = h.replace(f'<a href="{t}">', f'<a href="{t}" aria-current="page">')
         h = h.replace(f'<a class="m-home" href="{t}">', f'<a class="m-home" href="{t}" aria-current="page">')
         h = h.replace(f'<a class="nav-home" href="{t}">', f'<a class="nav-home" href="{t}" aria-current="page">')
+    # 2026-12-08 (his ask «امسح كلمه احجز من الصفحات خليها في الصفحه الرئيسيه بس»): the «احجز جلسة»
+    # button shows on the homepage only.
+    if url != "/":
+        h = h.replace(BOOK_LINE, "")
     return h
 
 
