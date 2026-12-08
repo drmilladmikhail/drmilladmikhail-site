@@ -25,7 +25,7 @@
       tags.childNodes.length ? tags : null,
       price ? el('p', { class: 'tl-price' }, [el('span', { text: 'الجلسة' }), el('b', { text: (price.length ? price.length + ' · ' : '') + price.price })]) : null,
       el('div', { class: 'tl-actions' }, [
-        wa ? el('a', { class: 'tl-btn tl-primary', href: 'https://wa.me/' + wa + '?text=' + encodeURIComponent(msg), target: '_blank', rel: 'noopener', text: 'احجز على واتساب' }) : null,
+        wa ? el('a', { class: 'tl-btn tl-primary', href: 'https://wa.me/' + wa + '?text=' + encodeURIComponent(msg), target: '_blank', rel: 'noopener', text: 'تواصل على واتساب' }) : null,
         el('a', { class: 'tl-btn', href: profile, text: 'البروفايل' })
       ])
     ]);

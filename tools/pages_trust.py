@@ -50,7 +50,7 @@ OWNER_CARD = '''<article class="tl-card">
         <a class="tl-head" href="/therapists/millad-mikhail/"><img class="tl-photo" src="/assets/millad.jpg" alt="" width="72" height="72" loading="lazy"><span class="tl-id"><b class="tl-name">د. ميلاد ميخائيل</b><span class="tl-title">استشاري العلاج النفسي والأسري</span></span></a>
         <ul class="tl-tags"><li>العلاقات والتعلّق</li><li>القلق والضغوط</li><li>الفراغ وفقدان المعنى</li><li>تقدير الذات</li></ul>
         <p class="tl-price"><span>الجلسة</span><b>ساعة كاملة · 1000 جنيه مصري</b></p>
-        <div class="tl-actions"><a class="tl-btn tl-primary" href="{book}" target="_blank" rel="noopener">احجز على واتساب</a><a class="tl-btn" href="/therapists/millad-mikhail/">البروفايل</a></div>
+        <div class="tl-actions"><a class="tl-btn tl-primary" href="{book}" target="_blank" rel="noopener">تواصل على واتساب</a><a class="tl-btn" href="/therapists/millad-mikhail/">البروفايل</a></div>
       </article>'''
 
 
@@ -107,7 +107,7 @@ def sessions_page(ba, page, write, SITE):
   <section class="section">
     <div class="wrap narrow">
       <h2 class="sec-h" id="choose">اختار المعالج</h2>
-      <p class="tl-intro">كل المعالجين هنا متراجعة بياناتهم. اختار الأقرب للي انت محتاجه، واحجز معاه مباشرة على واتساب.</p>
+      <p class="tl-intro">كل المعالجين هنا متراجعة بياناتهم. اختار الأقرب للي انت محتاجه، وتواصل معاه مباشرة على واتساب.</p>
       <link rel="stylesheet" href="/therapists/list.css">
       <div id="tp-list" class="tl-grid" aria-live="polite">{OWNER_CARD.format(book=book)}</div>
 
@@ -158,7 +158,7 @@ def sessions_page(ba, page, write, SITE):
          "areaServed": ["Egypt", "Arab world"]},
         _faq_ld(faq, url)]}
     write("sessions", page("sessions", "جلسات نفسية أونلاين",
-                           "جلسات نفسية أونلاين لأهلنا في مصر والوطن العربي مع معالجين نفسيين متراجعة بياناتهم: فيديو أو صوت، سرية، واحجز مع المعالج اللي تختاره على واتساب.", body, ld))
+                           "جلسات نفسية أونلاين لأهلنا في مصر والوطن العربي مع معالجين نفسيين متراجعة بياناتهم: فيديو أو صوت، سرية، وتواصل مع المعالج اللي تختاره على واتساب.", body, ld))
 
 
 # ------------------------------------------------------------------ contact
