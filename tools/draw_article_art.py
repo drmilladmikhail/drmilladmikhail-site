@@ -212,6 +212,10 @@ A['art-sexual-health-and-desire-2']=bg(sun(1020,150,56))+ground()+sofa(330,650,5
 A['art-quick-temper-anger']=bg()+ground()+door(860,LB,'')+person(520,700,340,shirt=T,hair=N,skin=S2,face='sad',la=[(-30,60),(-40,120)],ra=[(40,40),(70,90)])+bag(600,560)+scribble(445,250,150)+''.join(f'<rect x="{x}" y="{y}" width="46" height="46" rx="8" fill="{c}"/>' for x,y,c in ((200,640,G),(260,660,R),(320,636,LB),(700,662,G)))+END
 # quick temper 2: the same man calmer, one hand on his chest breathing, a clock showing a short pause, a cup and a plant beside him
 A['art-quick-temper-anger-2']=bg(sun(1020,150,56))+ground()+clock(860,250,80)+person(480,700,340,shirt=T,hair=N,skin=S2,face='calm',la=[(30,30),(70,20)],ra=[(40,40),(60,100)])+table(700,560,180)+cup(790,546)+plant(170,650,.9)+heart(480,240,1.8,R)+END
+# exam anxiety 1: a worried student at her desk at night with a pile of books, a clock and a tangled red scribble above her
+A['art-exam-anxiety-thanaweya']=bg(window_night(880,110))+ground()+clock(640,200,64)+table(560,520,300)+papers(640,340)+chair(350,566,200)+person(430,700,320,shirt=T,hair='#6b4430',skin=S1,pose='sit',face='sad',dir=1,hairstyle='loose',la=[(40,30),(110,20)],ra=[(40,30),(110,20)])+scribble(360,250,150)+END
+# exam anxiety 2: the same student calm by day, a study calendar with ticks, her mother smiling and bringing a cup
+A['art-exam-anxiety-thanaweya-2']=bg(sun(1040,140,52))+ground()+calendar(820,170)+table(500,520,280)+papers(580,340)+chair(320,566,200)+person(400,700,320,shirt=T,hair='#6b4430',skin=S1,pose='sit',face='smile',dir=1,hairstyle='loose',la=[(40,30),(110,20)],ra=[(40,30),(110,20)])+person(930,700,340,shirt=R,hair=N,skin=S2,face='smile',hairstyle='loose',la=[(-50,30),(-110,10)])+cup(775,506,GD)+plant(160,650,.8)+END
 for k,v in A.items():
     open(k+'.svg','w').write(v); subprocess.run(['rsvg-convert','-w','1200',k+'.svg','-o',k+'.png'],check=True)
 from PIL import Image

@@ -1,5 +1,27 @@
 [
   {
+    "slug": "exam-anxiety-thanaweya",
+    "category": "anxiety-mental-health",
+    "title": "قلق الامتحانات والثانوية العامة: أعمل إيه لما أتوتر قبل الامتحان؟",
+    "description": "قلق الامتحانات والثانوية العامة: إزاي تعرف إن التوتر زاد عن حده، وخطوات عملية للطالب والأهل قبل الامتحان ويومه، وامتى تكلم متخصص.",
+    "summary": "التوتر قبل الامتحان رد فعل طبيعي، وشوية منه ممكن يساعدك تركّز. المشكلة لما يزيد لدرجة إنه يمنعك تذاكر أو تنام أو تفتكر اللي ذاكرته. النوم الكافي، المذاكرة بجدول مع راحات، التنفس البطيء، وبيت ما يزوّدش الضغط بيفرقوا كتير؛ ولو القلق شديد ومستمر ومأثر على الحياة اليومية، كلّم متخصص.",
+    "refs": [
+      {
+        "title": "NHS (2023). Help your child beat exam stress",
+        "url": "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/help-your-child-beat-exam-stress/"
+      },
+      {
+        "title": "Cleveland Clinic (2023). How To Help Your Child Overcome Test Anxiety",
+        "url": "https://health.clevelandclinic.org/9-ways-to-help-your-child-overcome-test-anxiety"
+      }
+    ],
+    "minutes": 5,
+    "date": "2026-12-08",
+    "reviewed_on": "2026-12-08",
+    "image": "art-exam-anxiety-thanaweya",
+    "image_alt": "رسم لطالبة قاعدة على مكتب بالليل قدام ورق المذاكرة، قلقانة، وفوق راسها خطوط حمرا متلخبطة وساعة على الحيطة"
+  },
+  {
     "slug": "quick-temper-anger",
     "category": "personality-behavior",
     "title": "العصبية الزيادة: ليه بتعصّب من أقل حاجة وإزاي أهدى؟",
