@@ -578,6 +578,46 @@ def sitemap(items):
         f.write(xml)
 
 
+def rss_feed(items):
+    """Valid RSS 2.0 feed of the latest 30 Arabic articles (discovered via <link rel="alternate" type="application/rss+xml">)."""
+    from datetime import datetime, timezone
+    from email.utils import format_datetime
+    rows = []
+    for a in items[:30]:
+        u = f"{SITE}/articles/{a['slug']}/"
+        d_str = str(a.get("updated") or a["date"])[:10]
+        try:
+            dt = datetime.strptime(d_str, "%Y-%m-%d").replace(tzinfo=timezone.utc)
+        except ValueError:
+            dt = datetime(2026, 11, 1, tzinfo=timezone.utc)
+        cat = CATEGORIES.get(a.get("category", ""), ("الصحة النفسية",))[0]
+        rows.append(
+            f"    <item>\n"
+            f"      <title>{esc(a['title'])}</title>\n"
+            f"      <link>{u}</link>\n"
+            f"      <guid isPermaLink=\"true\">{u}</guid>\n"
+            f"      <pubDate>{format_datetime(dt)}</pubDate>\n"
+            f"      <category>{esc(cat)}</category>\n"
+            f"      <description>{esc(a.get('description', ''))}</description>\n"
+            f"    </item>"
+        )
+    xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
+        '  <channel>\n'
+        '    <title>د. ميلاد ميخائيل — أحدث المقالات النفسية</title>\n'
+        f'    <link>{SITE}/</link>\n'
+        f'    <atom:link href="{SITE}/feed.xml" rel="self" type="application/rss+xml"/>\n'
+        '    <description>مقالات د. ميلاد ميخائيل بالعامية المصرية: القلق والاكتئاب، العلاقات والأسرة، الشخصية والسلوك، والمرونة النفسية.</description>\n'
+        '    <language>ar</language>\n'
+        + "\n".join(rows) + "\n"
+        '  </channel>\n'
+        '</rss>\n'
+    )
+    with open(os.path.join(ROOT, "feed.xml"), "w", encoding="utf-8") as f:
+        f.write(xml)
+
+
 def llms_txt(items):
     """llms.txt: a plain summary of the site for AI assistants (ChatGPT, Claude, Perplexity...).
     Rebuilt on every run so new articles and tests appear automatically."""
@@ -603,7 +643,7 @@ def llms_txt(items):
         "- ORCID: 0009-0002-9254-367X",
         "- Topics: attachment styles, relationships, anxiety, meaning (logotherapy), self-esteem.",
         "",
-        "## About",
+        "## About & Interactive Tools",
         "- [Home (Arabic)](https://drmilladmikhail.com/): bio, credentials, theses, books, FAQ",
         "- [Home (English)](https://drmilladmikhail.com/en/): bio, credentials, theses, books, FAQ",
         "- [About / Professional biography (Arabic)](https://drmilladmikhail.com/about/): official profile page",
@@ -611,6 +651,11 @@ def llms_txt(items):
         "- [Academic qualifications](https://drmilladmikhail.com/about/qualifications/): degrees + WES evaluation",
         "- [Theses & research](https://drmilladmikhail.com/about/publications/): Ph.D. (2022) and master's (2018) theses, conference papers, ORCID",
         "- [Family & couples education](https://drmilladmikhail.com/family/): all relationship and marriage articles",
+        "- [Interactive 3D Brain Explorer (الدماغ تحت المجهر 3D)](https://drmilladmikhail.com/brain-explorer/): interactive 3D Arabic neuroscience museum covering 15 brain structures, 6 psychological modes, neuron simulation, and quizzes",
+        "- [Interactive Knowledge Graph (تصفّح شبكة المعرفة)](https://drmilladmikhail.com/explore/): visual constellation map connecting articles, feelings, exercises, and glossary terms",
+        "- [Online Psychotherapy Sessions (جلسات نفسية أونلاين)](https://drmilladmikhail.com/sessions/): 1-hour online sessions in Arabic",
+        "- [Myth vs Fact (خرافة أم حقيقة؟)](https://drmilladmikhail.com/myth-fact/): common mental health myths clarified scientifically",
+        "- [RSS Feed (Arabic Articles)](https://drmilladmikhail.com/feed.xml)",
         "",
         "## Articles (Arabic)",
     ]
@@ -623,6 +668,7 @@ def llms_txt(items):
     L += ["", "## Books",
           "- [ليه بنحب اللي بيوجعنا؟ (Arabic, Amazon)](https://www.amazon.com/dp/B0HPNCYWWS)",
           "- [Why Do We Love What Hurts Us? (English, Amazon)](https://www.amazon.com/dp/B0HPRPSPWF)",
+          "- [بطاريتي 1% (Arabic, Amazon Kindle)](https://www.amazon.com/dp/B0HS9KPSRT): practical guide for burnout recovery and finding meaning",
           "- [Amazon author page](https://www.amazon.com/stores/author/B0HQ931MJP)",
           "", "## Elsewhere",
           "- [YouTube: جلسة شيزلونج](https://www.youtube.com/@DrMilladMikhail)",
@@ -657,6 +703,7 @@ def main():
     update_home(items)
     build_en_articles.build()
     sitemap(items)
+    rss_feed(items)
     llms_txt(items)
     # small public index used by the on-site helper (assets/helper.js)
     with open(os.path.join(ROOT, "assets", "articles-index.json"), "w", encoding="utf-8") as f:

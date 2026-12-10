@@ -63,19 +63,38 @@ def home_html(text):
     text = re.sub(r'<title>.*?</title>', lambda _: '<title>' + title + '</title>', text, count=1, flags=re.S)
     for key in ('og:title', 'twitter:title'):
         text = re.sub(r'(<meta (?:property|name)="' + key + r'" content=")[^"]*(")', lambda m: m[1] + title + m[2], text, count=1)
-    desc = ('دكتور ميلاد ميخائيل (د. ميلاد ميخائيل، Dr. Millad Mikhail)، استشاري العلاج النفسي والأسري، '
-            'حاصل على الدكتوراه في الصحة النفسية من جامعة قناة السويس، عضو الجمعية الأمريكية لعلم النفس (APA)، '
-            'مؤلف كتاب «ليه بنحب اللي بيوجعنا؟» وصاحب قناة «جلسة شيزلونج». يُعرف أيضاً باسم د. ميلاد منير.')
+    desc = ('د. ميلاد ميخائيل (د. ميلاد منير)، استشاري العلاج النفسي والأسري، '
+            'دكتوراه الصحة النفسية وعضو APA: مقالات واختبارات نفسية مجانية وجلسات أونلاين.')
     text = re.sub(r'(<meta name="description" content=")[^"]*(")', lambda m: m[1] + desc + m[2], text, count=1)
     text = text.replace('11 اختبار نفسي علمي', 'استكشف الاختبارات النفسية')
-    # 2026-11-11 SEO brief: WebSite entity (one per site, on the homepage)
-    if 'id="website-ld"' not in text:
-        import json as _json
-        website = {"@context": "https://schema.org", "@type": "WebSite", "@id": "https://drmilladmikhail.com/#website",
-                   "url": "https://drmilladmikhail.com/", "name": "د. ميلاد ميخائيل",
-                   "alternateName": ["Dr. Millad Mikhail", "drmilladmikhail.com"], "inLanguage": ["ar", "en"],
-                   "publisher": {"@id": "https://drmilladmikhail.com/#person"}}
-        text = text.replace('</head>', '<script type="application/ld+json" id="website-ld">' + _json.dumps(website, ensure_ascii=False) + '</script>\n</head>', 1)
+    # 2026-11-11 SEO brief: WebSite entity (one per site, on the homepage) with SearchAction
+    import json as _json
+    website = {"@context": "https://schema.org", "@type": "WebSite", "@id": "https://drmilladmikhail.com/#website",
+               "url": "https://drmilladmikhail.com/", "name": "د. ميلاد ميخائيل",
+               "alternateName": ["Dr. Millad Mikhail", "د. ميلاد منير", "drmilladmikhail.com"], "inLanguage": ["ar", "en"],
+               "publisher": {"@id": "https://drmilladmikhail.com/#person"},
+               "potentialAction": {"@type": "SearchAction",
+                                   "target": {"@type": "EntryPoint",
+                                              "urlTemplate": "https://drmilladmikhail.com/articles/?q={search_term_string}"},
+                                   "query-input": "required name=search_term_string"}}
+    website_tag = '<script type="application/ld+json" id="website-ld">' + _json.dumps(website, ensure_ascii=False) + '</script>'
+    if 'id="website-ld"' in text:
+        text = re.sub(r'<script type="application/ld\+json" id="website-ld">.*?</script>', lambda _: website_tag, text, count=1, flags=re.S)
+    else:
+        text = text.replace('</head>', website_tag + '\n</head>', 1)
+    video_ld = {"@context": "https://schema.org", "@type": "VideoObject",
+                "name": "جولة سريعة في موقع د. ميلاد ميخائيل",
+                "description": "فيديو تعريفي مدته دقيقة واحدة يستعرض المقالات النفسية المبسطّة، الاختبارات العلمية المجانية، والتمارين العملية على موقع د. ميلاد ميخائيل.",
+                "thumbnailUrl": ["https://drmilladmikhail.com/assets/home/site-reel-poster.jpg"],
+                "contentUrl": "https://drmilladmikhail.com/assets/home/site-reel.mp4",
+                "embedUrl": "https://drmilladmikhail.com/",
+                "uploadDate": "2026-11-20T00:00:00+02:00",
+                "duration": "PT1M",
+                "inLanguage": "ar",
+                "publisher": {"@id": "https://drmilladmikhail.com/#person"}}
+    video_tag = '<script type="application/ld+json" id="home-video-ld">' + _json.dumps(video_ld, ensure_ascii=False) + '</script>\n'
+    text = re.sub(r'<script type="application/ld\+json" id="home-video-ld">.*?</script>\n?', '', text, flags=re.S)
+    text = text.replace('</head>', video_tag + '</head>', 1)
     text = text.replace('<a class="btn" href="/contact/">تعرّف عليّ وتواصل</a>', '<a class="btn" href="/about/">السيرة الكاملة</a> <a class="btn" href="/contact/">تواصل</a>')
     text = re.sub(r'<section class="section myth-promo"[^>]*>.*?</section>', '', text, count=1, flags=re.S)
     if '<!-- GROWTH-GUIDE:BEGIN -->' not in text:
