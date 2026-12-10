@@ -61,7 +61,8 @@ def process(path, sec, root):
                              f'<a href="{url}">{m.group(1)}</a>{m.group(2)}</nav>',
                    t, count=1, flags=re.S)
     t = re.sub(r'<script type="application/ld\+json" id="breadcrumb-ld">.*?</script>\n?', "", t, flags=re.S)
-    t = t.replace("</head>", jsonld(items) + "</head>", 1)
+    if "BreadcrumbList" not in t:
+        t = t.replace("</head>", jsonld(items) + "</head>", 1)
     if t != old:
         with open(path, "w", encoding="utf-8") as f:
             f.write(t)

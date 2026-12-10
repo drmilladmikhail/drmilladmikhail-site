@@ -223,9 +223,14 @@ def book_page():
            "author": {"@id": f"{SITE}/#person", "@type": "Person", "name": "Dr. Millad Mikhail"},
            "image": f"{SITE}/assets/love-cover-ar.jpg", "url": f"{SITE}/book/",
            "sameAs": [ba.BOOK_AR, ba.BOOK_EN], "datePublished": "2026"},
+          {"@context": "https://schema.org", "@type": "Book", "name": "بطاريتي 1%",
+           "inLanguage": "ar",
+           "author": {"@id": f"{SITE}/#person", "@type": "Person", "name": "Dr. Millad Mikhail"},
+           "image": f"{SITE}/assets/battery-cover.jpg", "url": f"{SITE}/battery/",
+           "sameAs": ["https://www.amazon.com/dp/B0HS9KPSRT"], "datePublished": "2026"},
           {"@context": "https://schema.org", "@type": "FAQPage",
            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}]
-    write("book", page("book", "الكتب", "كتب د. ميلاد ميخائيل بالعامية: «ليه بنحب اللي بيوجعنا؟» عن نمط التعلق واختيار شريك الحياة، و«بطاريتي 1%» عن الإرهاق النفسي والرجوع لمعنى الحياة.", body, ld))
+    write("book", page("book", "كتب «ليه بنحب اللي بيوجعنا؟» و«بطاريتي 1%»", "كتب د. ميلاد ميخائيل بالعامية: «ليه بنحب اللي بيوجعنا؟» عن نمط التعلق واختيار شريك الحياة، و«بطاريتي 1%» عن الإرهاق النفسي والرجوع لمعنى الحياة.", body, ld))
 
 
 # ------------------------------------------------------------------ battery
