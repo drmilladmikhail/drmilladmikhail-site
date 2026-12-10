@@ -1,5 +1,31 @@
 [
   {
+    "slug": "postpartum-depression",
+    "category": "anxiety-mental-health",
+    "title": "اكتئاب ما بعد الولادة: أعرف منين إنه مش مجرد تعب وزعل؟",
+    "description": "اكتئاب ما بعد الولادة مش دلع ولا قلة إيمان: الفرق بينه وبين كآبة أول أيام، علاماته، إزاي الزوج والأهل يساعدوا، وامتى تطلبي مساعدة متخصص فورًا.",
+    "summary": "الزعل والقلق في أول أيام بعد الولادة شائعين وغالبًا بيروحوا خلال أسبوعين. لكن لو المزاج الواطي وفقدان الاستمتاع والإحساس بالذنب استمروا أكتر من كده، أو بدأوا في أي وقت لحد سنة بعد الولادة، ده ممكن يكون اكتئاب ما بعد الولادة: حالة شائعة بتتعالج، ومش ضعف ولا تقصير. ولو فيه أفكار عن إيذاء النفس أو البيبي، المساعدة لازم تبقى فورًا.",
+    "refs": [
+      {
+        "title": "NHS — Postnatal depression (آخر مراجعة 18 مارس 2026)",
+        "url": "https://www.nhs.uk/mental-health/conditions/postnatal-depression/"
+      },
+      {
+        "title": "Mayo Clinic بالعربي — اكتئاب ما بعد الولادة: الأعراض والأسباب (7 أكتوبر 2026)",
+        "url": "https://www.mayoclinic.org/ar/diseases-conditions/postpartum-depression/symptoms-causes/syc-20376617"
+      },
+      {
+        "title": "اليونيسف — ما هو اكتئاب ما بعد الولادة؟ (مقابلة مع د. أليسون ستيوبي)",
+        "url": "https://www.unicef.org/parenting/ar/%D9%85%D8%A7-%D9%87%D9%88-%D8%A7%D9%83%D8%AA%D8%A6%D8%A7%D8%A8-%D9%85%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9%D8%9F/%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D9%84%D9%8A%D8%A9"
+      }
+    ],
+    "minutes": 6,
+    "date": "2026-12-10",
+    "reviewed_on": "2026-12-10",
+    "image": "art-postpartum-depression",
+    "image_alt": "رسم لأم شابة تعبانة قاعدة على الكنبة بالليل شايلة البيبي، وفوقها سحابة رمادي بتمطر، والقمر باين من الشباك"
+  },
+  {
     "slug": "online-therapy-vs-in-person",
     "category": "research-education",
     "title": "العلاج النفسي أونلاين: بيفيد زي الجلسة وش لوش؟",
