@@ -1,5 +1,35 @@
 [
   {
+    "slug": "stubborn-teenager-talk-without-fighting",
+    "category": "relationships-family",
+    "title": "ابني المراهق عنيد: إزاي أتكلم معاه من غير خناق؟",
+    "description": "ابنك المراهق عنيد وكل كلمة بينكم بتقلب خناقة؟ اعرف ليه ده بيحصل في السن ده، و٦ خطوات عملية تتكلم بيها معاه من غير خناق، وامتى تطلب مساعدة متخصص.",
+    "summary": "العناد والخناق في سن المراهقة كتير بيبقوا جزء من احتياج المراهق إنه يستقل ويثبت إنه كبر، ومن إن جزء التحكم في النفس في مخه لسه بيكمّل نضجه. أكتر حاجة بتفرق إنك تسمع أكتر ما تحاضر، تختار معاركك، وتتفقوا على قواعد وعواقب واضحة في وقت هادي. ولو فيه عنف، أو انعزال طويل، أو علامات اكتئاب أو تعاطي، اطلب مساعدة متخصص.",
+    "refs": [
+      {
+        "title": "UNICEF مصر — تربية المراهقين من سن 13-18 سنة",
+        "url": "https://www.unicef.org/egypt/ar/raising-teenagers"
+      },
+      {
+        "title": "NHS — Teen aggression and arguments",
+        "url": "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/teen-aggression-and-arguments/"
+      },
+      {
+        "title": "NHS — Talk to your teenager",
+        "url": "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/talk-to-your-teenager/"
+      },
+      {
+        "title": "American Academy of Pediatrics (HealthyChildren.org) — How to Communicate With and Listen to Your Teen: 3 Key Tips (2024)",
+        "url": "https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/how-to-communicate-with-a-teenager.aspx"
+      }
+    ],
+    "minutes": 5,
+    "date": "2026-12-11",
+    "reviewed_on": "2026-12-11",
+    "image": "art-stubborn-teenager-talk-without-fighting",
+    "image_alt": "رسم لأم بشعرها الطويل واقفة على باب أوضة ابنها المراهق بالليل متضايقة، وهو قاعد على السرير ماسك الموبايل، وبينهم فقاعة فيها خطوط متلخبطة، والقمر باين من الشباك"
+  },
+  {
     "slug": "postpartum-depression",
     "category": "anxiety-mental-health",
     "title": "اكتئاب ما بعد الولادة: أعرف منين إنه مش مجرد تعب وزعل؟",
