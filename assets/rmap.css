@@ -2180,3 +2180,8 @@
   background: #eef1f4;
   color: #3c4858;
 }
+
+/* Fixes after review (2026-12-12): headings get focus only so screen readers announce each new screen,
+   so they must not show a focus ring; and leave room under the last answer for the site's floating buttons on phones. */
+.rmap h1[tabindex="-1"]:focus, .rmap h2[tabindex="-1"]:focus, .rmap h1[tabindex="-1"]:focus-visible, .rmap h2[tabindex="-1"]:focus-visible { outline: none; }
+@media (max-width: 720px) { #rmap { padding-bottom: 96px; } }
