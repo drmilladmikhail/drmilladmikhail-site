@@ -170,7 +170,7 @@ def version_assets(root):
     import hashlib
     vers = {}
     names = ("site.css", "nav.js", "home-clarity.css", "home-redesign.css",
-             "extras.js", "challenges.js", "my-space.js", "helper.js", "partner-check.js", "relcheck.js",
+             "extras.js", "challenges.js", "my-space.js", "helper.js", "partner-check.js", "relcheck.js", "rmap.js", "rmap.css", "rmap-admin.js",
              "share.js", "quiz.js", "library-search.js", "ga4.js", "depth3d.css", "depth3d.js", "nav-layout.css", "fonts.css")
     for name in names:
         path = os.path.join(root, "assets", name)
