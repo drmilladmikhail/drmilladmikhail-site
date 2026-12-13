@@ -185,6 +185,18 @@ def contact_page(ba, page, write, SITE):
       <ul class="contact-cards">
 {cl}
       </ul>
+      <h2 class="sec-h">أو ابعتلي رسالة من هنا</h2>
+      <form class="contact-form" action="https://formsubmit.co/4a0e7fcd2d8f19c0bc8d73ab3b124ba8" method="POST">
+        <input type="hidden" name="_subject" value="رسالة جديدة من صفحة تواصل (الموقع)">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" class="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label>اسمك<input type="text" name="name" required autocomplete="name" placeholder="اسمك"></label>
+        <label>إيميلك (عشان أقدر أرد عليك)<input type="email" name="email" required dir="ltr" autocomplete="email" placeholder="you@example.com"></label>
+        <label>رسالتك<textarea name="message" required rows="6" placeholder="اكتب رسالتك هنا"></textarea></label>
+        <button class="btn primary" type="submit">ابعت الرسالة</button>
+        <p class="form-note">الرسالة بتوصلني على الإيميل مباشرة. متكتبش فيها بيانات حساسة، وللحجز السريع استخدم واتساب.</p>
+      </form>
       <h2 class="sec-h">تابعني</h2>
       <ul class="plain-links">
 {sl}
