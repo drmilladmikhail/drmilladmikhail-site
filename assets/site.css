@@ -1424,3 +1424,4 @@ body:has(.topbar details[open]) .floating-home, body:has(.topbar details[open]) 
 .contact-form button { justify-self: start; }
 .contact-form .form-note { margin: 0; color: var(--muted); font-size: 14.5px; }
 ._honey { display: none; }
+.soon + .soon { margin-top: 18px; padding-top: 18px; }
