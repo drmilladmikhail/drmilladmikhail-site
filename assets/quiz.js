@@ -156,7 +156,16 @@
     if (qpN) qpN.textContent = done;
     if (qpBar) qpBar.style.width = Math.round(done / all * 100) + '%';
   }
+  // Optional screening gate (PC-PTSD-5): "no" = score 0 and the items stay hidden.
+  var gateEl = form.querySelector('.gate'), gateRest = form.querySelector('.gate-rest');
+  function gateVal() { var c = gateEl && gateEl.querySelector('input:checked'); return c ? c.value : null; }
   form.addEventListener('change', function (e) {
+    if (gateEl && e.target.name === 'gate') {
+      gateEl.classList.add('done'); gateEl.classList.remove('missing');
+      if (gateRest) gateRest.hidden = gateVal() !== '1';
+      if (err) err.hidden = true;
+      return;
+    }
     var fs = e.target.closest('.q');
     if (fs) {
       fs.classList.add('done'); fs.classList.remove('missing');
@@ -170,11 +179,31 @@
     progress();
   });
   form.addEventListener('reset', function () {
-    setTimeout(function () { form.querySelectorAll('.q').forEach(function (q) { q.classList.remove('done', 'missing'); }); progress(); }, 0);
+    setTimeout(function () {
+      form.querySelectorAll('.q').forEach(function (q) { q.classList.remove('done', 'missing'); });
+      if (gateEl) { gateEl.classList.remove('done', 'missing'); if (gateRest) gateRest.hidden = true; }
+      progress();
+    }, 0);
   });
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();
+    if (gateEl) {
+      var gv = gateVal();
+      gateEl.classList.toggle('missing', gv === null);
+      if (gv === null) {
+        if (err) err.hidden = false;
+        gateEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        return;
+      }
+      if (gv === '0' && cfg.gate) {
+        render('<p class="result-kicker">نتيجتك</p><h2>' + cfg.gate.no_title + '</h2>' +
+          bar('درجتك', 0, 0, cfg.max, '0 من ' + cfg.max) +
+          '<p>' + cfg.gate.no_text + '</p>' +
+          '<p class="result-note">النتيجة دي مؤشر مش تشخيص. لو قلقان من حاجة، أحسن خطوة إنك تتكلم مع متخصص نفسي.</p>');
+        return;
+      }
+    }
     var qs = form.querySelectorAll('.q');
     var missing = null;
     qs.forEach(function (q) {
