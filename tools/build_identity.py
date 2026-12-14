@@ -31,6 +31,7 @@ LINKEDIN = "https://www.linkedin.com/in/dr-millad-mikhail-a57b0b215"
 BLOG = "https://blog.drmilladmikhail.com/"
 BOOK_AR = "https://www.amazon.com/dp/B0HPNCYWWS"
 BOOK_EN = "https://www.amazon.com/dp/B0HPRPSPWF"
+ABOUT_UPDATED = "2026-12-14"  # profile pages: all six books added
 
 SCU = {"@type": "CollegeOrUniversity", "name": "Suez Canal University", "alternateName": "جامعة قناة السويس"}
 TANTA = {"@type": "CollegeOrUniversity", "name": "Tanta University", "alternateName": "جامعة طنطا"}
@@ -103,7 +104,8 @@ def about_page(ba, page, write):
     url = f"{SITE}/about/"
     nav, cld = crumbs([("الرئيسية", "/"), ("عن د. ميلاد ميخائيل", None)])
     desc = ("د. ميلاد ميخائيل (Dr. Millad Mikhail)، استشاري العلاج النفسي والأسري، حاصل على الدكتوراه في الصحة النفسية "
-            "من جامعة قناة السويس، عضو الجمعية الأمريكية لعلم النفس (APA)، ومؤلف كتاب «ليه بنحب اللي بيوجعنا؟».")
+            "من جامعة قناة السويس، عضو الجمعية الأمريكية لعلم النفس (APA)، ومؤلف كتب «ليه بنحب اللي بيوجعنا؟» ونسخته الإنجليزي، "
+            "و«بطاريتي 1%»، وكتابي التلوين Calm Mind وCalm Mind 2، وأجندة The Balanced Mind Planner 2027.")
     body = f'''  <section class="page-hero">
     <div class="wrap narrow">
       {nav}
@@ -123,7 +125,7 @@ def about_page(ba, page, write):
             <li>دكتوراه في الصحة النفسية، جامعة قناة السويس (2022)</li>
             <li>عضو الجمعية الأمريكية لعلم النفس (APA)</li>
             <li>مؤهلات مقيّمة أمريكيًا من WES</li>
-            <li>مؤلف كتاب «ليه بنحب اللي بيوجعنا؟»</li>
+            <li>مؤلف 6 كتب منشورة على أمازون (<a href="#books">أسماءها تحت</a>)</li>
           </ul>
         </div>
       </div>
@@ -132,6 +134,18 @@ def about_page(ba, page, write):
       <p>د. ميلاد ميخائيل حاصل على الدكتوراه في الصحة النفسية من قسم الصحة النفسية بكلية التربية بالإسماعيلية، جامعة قناة السويس، سنة 2022. رسالته كانت عن «فعالية الإرشاد بالمعنى في خفض مستوى القلق الوجودي وتحسين مستوى المناعة النفسية لدى طلاب الجامعة»، وده اللي خلّى المعنى والمناعة النفسية من أهم المواضيع اللي بيشتغل عليها.</p>
       <p>قبل الدكتوراه حصل على ماجستير التربية تخصص الصحة النفسية من جامعة قناة السويس (2018)، والدبلوم المتخصص في الإرشاد وعلم النفس الإكلينيكي من جامعة طنطا (2021). ومؤهلاته مقيّمة ومعادلة أمريكيًا من <span lang="en" dir="ltr">World Education Services (WES)</span>. وبيدرس حاليًا مقررات دراسات عليا في علم النفس كطالب زائر في <span lang="en" dir="ltr">JFK School of Psychology</span> بجامعة <span lang="en" dir="ltr">National University</span> في أمريكا.</p>
       <p>بيقدّم جلسات نفسية أونلاين بالعربي لأهلنا في مصر والوطن العربي، وبيكتب محتوى توعوي مجاني عن التعلّق والعلاقات والقلق والمعنى: مقالات واختبارات وتمارين على الموقع ده، وفيديوهات على قناة «جلسة شيزلونج».</p>
+
+      <h2 id="books">الكتب</h2>
+      <p>د. ميلاد ميخائيل مؤلف الكتب دي، وكلها منشورة على أمازون:</p>
+      <ul class="id-list">
+        <li><a href="https://www.amazon.com/dp/B0HPNCYWWS" target="_blank" rel="noopener">«ليه بنحب اللي بيوجعنا؟»</a>: عن نمط التعلّق واختيار شريك الحياة (Kindle، بالعربي).</li>
+        <li><a href="https://www.amazon.com/dp/B0HPRPSPWF" target="_blank" rel="noopener" lang="en" dir="ltr">Why Do We Love What Hurts Us?</a>: النسخة الإنجليزي من نفس الكتاب (Kindle و<a href="https://www.amazon.com/dp/B0HPSQM1CV" target="_blank" rel="noopener">ورقي</a>).</li>
+        <li><a href="https://www.amazon.com/dp/B0HS9KPSRT" target="_blank" rel="noopener">«بطاريتي 1%»</a>: إزاي تشحن نفسك من جديد وتلاقي معنى لحياتك (Kindle، بالعربي).</li>
+        <li><a href="https://www.amazon.com/dp/B0HVXD2SD6" target="_blank" rel="noopener" lang="en" dir="ltr">Calm Mind</a>: كتاب تلوين للكبار (ورقي، بالإنجليزي).</li>
+        <li><a href="https://www.amazon.com/dp/B0HW1MLRRJ" target="_blank" rel="noopener" lang="en" dir="ltr">Calm Mind 2: A Peaceful Day</a>: الكتاب التاني في سلسلة Calm Mind (ورقي، بالإنجليزي).</li>
+        <li><a href="https://www.amazon.com/dp/B0HVZVMG1M" target="_blank" rel="noopener" lang="en" dir="ltr">The Balanced Mind Planner 2027</a>: أجندة 2027 للتوازن النفسي (ورقي، بالإنجليزي).</li>
+      </ul>
+      <p>كل الكتب مع تفاصيلها في <a href="/book/">صفحة الكتب</a>، وعلى <a href="https://www.amazon.com/stores/author/B0HQ931MJP" target="_blank" rel="noopener">صفحة المؤلف في أمازون</a>.</p>
 
       <h2>مجالات الاهتمام</h2>
       <ul class="id-list">
@@ -145,7 +159,7 @@ def about_page(ba, page, write):
       <ul class="link-grid">
         <li><a href="/about/qualifications/"><b>المؤهلات العلمية</b><span>الدرجات العلمية والتقييم الأمريكي (WES).</span></a></li>
         <li><a href="/about/publications/"><b>الرسائل العلمية والأبحاث</b><span>رسالة الدكتوراه والماجستير وأبحاث المؤتمرات.</span></a></li>
-        <li><a href="/book/"><b>الكتب</b><span>«ليه بنحب اللي بيوجعنا؟» و«بطاريتي 1%».</span></a></li>
+        <li><a href="/book/"><b>الكتب</b><span>«ليه بنحب اللي بيوجعنا؟» و«بطاريتي 1%» وCalm Mind وأجندة 2027.</span></a></li>
         <li><a href="/articles/"><b>المقالات</b><span>مقالات مبسّطة بمراجع علمية.</span></a></li>
         <li><a href="/family/"><b>التوعية الأسرية والزوجية</b><span>كل محتوى العلاقات والزواج في مكان واحد.</span></a></li>
         <li><a href="/contact/"><b>تواصل</b><span>للجلسات أو التعاون أو الأسئلة.</span></a></li>
@@ -159,13 +173,16 @@ def about_page(ba, page, write):
         <li><a href="{BLOG}" rel="me noopener" target="_blank">مدونة «راحة البال»</a></li>
         <li><a href="/en/about/" hreflang="en" lang="en">About Dr. Millad Mikhail (English)</a></li>
       </ul>
-      <p class="id-updated">آخر تحديث للصفحة: <time datetime="{UPDATED}">11 نوفمبر 2026</time></p>
+      <p class="id-updated">آخر تحديث للصفحة: <time datetime="{ABOUT_UPDATED}">14 ديسمبر 2026</time></p>
     </div>
   </section>'''
     ld = page_ld("ProfilePage", url, "عن د. ميلاد ميخائيل", desc, cld, {
-        "mainEntity": person_core({"description": desc, "knowsLanguage": ["ar", "en"],
+        "dateModified": ABOUT_UPDATED,
+        "mainEntity": person_core({"jobTitle": "Mental Health Educator and Author", "description": desc, "knowsLanguage": ["ar", "en"],
                                    "alumniOf": [SCU, TANTA],
                                    "memberOf": {"@type": "Organization", "name": "American Psychological Association", "alternateName": "APA"}})})
+    import books_ld
+    ld["@graph"] += books_ld.books({"@id": PERSON_ID})
     html_ = page("about", "نبذة وسيرة مهنية · " + TITLE_AR, desc, body, ld)
     html_ = html_.replace('<link rel="canonical"', f'<link rel="alternate" hreflang="ar" href="{url}">\n<link rel="alternate" hreflang="en" href="{SITE}/en/about/">\n<link rel="canonical"', 1)
     write("about", html_)
@@ -292,14 +309,18 @@ def en_about_page():
     footer = re.sub(r'href="#(?!main")([^"]+)"', r'href="/en/#\1"', footer)
     url = f"{SITE}/en/about/"
     desc = ("Dr. Millad Mikhail, PhD — mental health educator and author. Ph.D. in Mental Health (Suez Canal University, 2022), "
-            "member of the American Psychological Association (APA), author of “Why Do We Love What Hurts Us?”.")
+            "member of the American Psychological Association (APA), author of six books: “Why Do We Love What Hurts Us?” "
+            "(Arabic and English editions), «بطاريتي 1%», Calm Mind, Calm Mind 2 and The Balanced Mind Planner 2027.")
     cld = {"@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE}/en/"},
         {"@type": "ListItem", "position": 2, "name": "About"}]}
     ld = page_ld("ProfilePage", url, "About Dr. Millad Mikhail", desc, cld, {
+        "dateModified": ABOUT_UPDATED,
         "mainEntity": person_core({"jobTitle": "Mental Health Educator and Author", "description": desc,
                                    "alumniOf": [SCU, TANTA], "knowsLanguage": ["ar", "en"],
                                    "memberOf": {"@type": "Organization", "name": "American Psychological Association", "alternateName": "APA"}})}, lang="en")
+    import books_ld
+    ld["@graph"] += books_ld.books({"@id": PERSON_ID})
     rows = "\n".join(f'<li><span class="q-year">{y}</span><div><b>{esc(en)}</b><span>{esc(org["name"])}</span></div></li>'
                      for y, t, en, where, grade, wes, org, cat in QUALS)
     page_ = f'''<!doctype html>
@@ -349,7 +370,18 @@ def en_about_page():
       <h2>Biography</h2>
       <p>Dr. Millad Mikhail holds a Ph.D. in Mental Health from the Department of Mental Health, Faculty of Education in Ismailia, Suez Canal University (Egypt, 2022). His doctoral research studied the effectiveness of logo counselling (meaning-centred counselling) in reducing existential anxiety and improving psychological immunity among university students.</p>
       <p>His qualifications have been evaluated by World Education Services (WES), and he is a member of the American Psychological Association (APA). He is currently taking graduate psychology courses as a visiting student at the JFK School of Psychology, National University (USA).</p>
-      <p>He is the author of <a href="{BOOK_EN}" target="_blank" rel="noopener">Why Do We Love What Hurts Us?</a> (also in Arabic), and he hosts the Arabic YouTube channel «جلسة شيزلونج» (Glset Shezlong). On this website he publishes free Arabic articles, self-tests and worksheets.</p>
+      <p>He hosts the Arabic YouTube channel «جلسة شيزلونج» (Glset Shezlong). On this website he publishes free Arabic articles, self-tests and worksheets.</p>
+      <h2 id="books">Books</h2>
+      <p>Dr. Millad Mikhail is the author of these six books, all published on Amazon:</p>
+      <ul class="id-list">
+        <li><a href="https://www.amazon.com/dp/B0HPNCYWWS" target="_blank" rel="noopener" lang="ar" dir="rtl">«ليه بنحب اللي بيوجعنا؟»</a>: on attachment and choosing a life partner (Arabic, Kindle).</li>
+        <li><a href="{BOOK_EN}" target="_blank" rel="noopener">Why Do We Love What Hurts Us?</a>: the English edition of the same book (Kindle and <a href="https://www.amazon.com/dp/B0HPSQM1CV" target="_blank" rel="noopener">paperback</a>).</li>
+        <li><a href="https://www.amazon.com/dp/B0HS9KPSRT" target="_blank" rel="noopener" lang="ar" dir="rtl">«بطاريتي 1%»</a>: on burnout and finding meaning (Arabic, Kindle).</li>
+        <li><a href="https://www.amazon.com/dp/B0HVXD2SD6" target="_blank" rel="noopener">Calm Mind</a>: a coloring book for adults (paperback).</li>
+        <li><a href="https://www.amazon.com/dp/B0HW1MLRRJ" target="_blank" rel="noopener">Calm Mind 2: A Peaceful Day</a>: the second Calm Mind coloring book (paperback).</li>
+        <li><a href="https://www.amazon.com/dp/B0HVZVMG1M" target="_blank" rel="noopener">The Balanced Mind Planner 2027</a>: a weekly and monthly planner for mental well-being (paperback).</li>
+      </ul>
+      <p>See them all on the <a href="https://www.amazon.com/stores/author/B0HQ931MJP" target="_blank" rel="noopener">Amazon author page</a> or the <a href="/book/" hreflang="ar">books page</a> (Arabic).</p>
       <h2>Education</h2>
       <ol class="q-timeline">
 {rows}
@@ -363,7 +395,7 @@ def en_about_page():
         <li><a href="{WES}" rel="me noopener" target="_blank">WES credential badge</a></li>
         <li><a href="/about/" hreflang="ar" lang="ar">عن د. ميلاد ميخائيل (العربية)</a></li>
       </ul>
-      <p class="id-updated">Last updated: <time datetime="{UPDATED}">November 11, 2026</time></p>
+      <p class="id-updated">Last updated: <time datetime="{ABOUT_UPDATED}">December 14, 2026</time></p>
     </div>
   </section>
 </main>
