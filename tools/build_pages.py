@@ -168,7 +168,7 @@ def book_page():
     <div class="wrap">
       <p class="kicker-g">الكتب</p>
       <h1>كتب د. ميلاد ميخائيل</h1>
-      <p class="lead">كتب عملية بالعامية المصرية، فيها قصص ورسومات وتمارين، عن الحب والتعلّق والبحث عن المعنى.</p>
+      <p class="lead">كتب عملية بالعامية المصرية وبالإنجليزي، فيها قصص ورسومات وتمارين، عن الحب والتعلّق والبحث عن المعنى والهدوء والتوازن النفسي.</p>
     </div>
   </section>
   <section class="section">
@@ -190,6 +190,7 @@ def book_page():
           <div class="actions">
             <a class="btn primary" href="{ba.BOOK_AR}" target="_blank" rel="noopener">النسخة العربي (Kindle)</a>
             <a class="btn" href="{ba.BOOK_EN}" target="_blank" rel="noopener" lang="en">English edition</a>
+            <a class="btn" href="https://www.amazon.com/dp/B0HPSQM1CV" target="_blank" rel="noopener" lang="en">English paperback</a>
           </div>
         </div>
       </article>
@@ -215,7 +216,66 @@ def book_page():
           </div>
         </div>
       </article>
-      {ba.share_block(SITE + "/book/", "كتب د. ميلاد ميخائيل: ليه بنحب اللي بيوجعنا؟ وبطاريتي 1%", "شارك الصفحة")}
+      <article class="book-row book-soon" id="calm-mind">
+        <picture class="book-cover">
+          <source srcset="/assets/calm-mind-cover.webp" type="image/webp">
+          <img src="/assets/calm-mind-cover.jpg" width="480" height="627" alt="غلاف كتاب التلوين Calm Mind" loading="lazy">
+        </picture>
+        <div>
+          <p class="badge-soon">جديد</p>
+          <h2 lang="en">Calm Mind</h2>
+          <p class="sub">كتاب تلوين للكبار (بالإنجليزي) · الكتاب الأول في سلسلة Calm Mind</p>
+          <p>60 رسمة بالأبيض والأسود: ورد وحيوانات وماندالا ومناظر هادية. وكل صفحة عليها جملة قصيرة تفكّرك تاخد نفس وتهدى. ينفع لتخفيف التوتر، وقبل النوم، ولوقت بعيد عن الشاشات.</p>
+          <ul class="ticks">
+            <li>60 صفحة تلوين، كل رسمة على وش واحد عشان اللون ميطبعش على اللي بعدها</li>
+            <li>كتاب ورقي، وينفع هدية</li>
+          </ul>
+          <div class="actions">
+            <a class="btn primary" href="https://www.amazon.com/dp/B0HVXD2SD6" target="_blank" rel="noopener">اشتري الكتاب (ورقي)</a>
+          </div>
+        </div>
+      </article>
+      <article class="book-row book-soon" id="calm-mind-2">
+        <picture class="book-cover">
+          <source srcset="/assets/calm-mind-2-cover.webp" type="image/webp">
+          <img src="/assets/calm-mind-2-cover.jpg" width="480" height="621" alt="غلاف كتاب التلوين Calm Mind 2: A Peaceful Day" loading="lazy">
+        </picture>
+        <div>
+          <p class="badge-soon">جديد</p>
+          <h2 lang="en">Calm Mind 2: A Peaceful Day</h2>
+          <p class="sub">كتاب تلوين للكبار (بالإنجليزي) · الكتاب التاني في سلسلة Calm Mind</p>
+          <p>يوم كامل هادي في 60 رسمة: من الصبح للضهر للمغرب لحد الليل. وتحت كل رسمة جملة قصيرة تساعدك تبطّأ وتاخد نفس. رسوماته جديدة خالص عن الكتاب الأول، فينفع لوحده أو مع Calm Mind.</p>
+          <ul class="ticks">
+            <li>60 صفحة تلوين، كل رسمة على وش واحد وضهرها فاضي</li>
+            <li>مقاس كبير 8.5 × 11 بوصة، وورق كريمي</li>
+            <li>كتاب ورقي، وينفع هدية</li>
+          </ul>
+          <div class="actions">
+            <a class="btn primary" href="https://www.amazon.com/dp/B0HW1MLRRJ" target="_blank" rel="noopener">اشتري الكتاب (ورقي)</a>
+          </div>
+        </div>
+      </article>
+      <article class="book-row book-soon" id="planner-2027">
+        <picture class="book-cover">
+          <source srcset="/assets/planner-2027-cover.webp" type="image/webp">
+          <img src="/assets/planner-2027-cover.jpg" width="480" height="720" alt="غلاف أجندة The Balanced Mind Planner 2027" loading="lazy">
+        </picture>
+        <div>
+          <p class="badge-soon">جديد</p>
+          <h2 lang="en">The Balanced Mind Planner 2027</h2>
+          <p class="sub">أجندة 2027 للتوازن النفسي (بالإنجليزي)</p>
+          <p>أجندة أسبوعية وشهرية بتساعدك تنظّم سنتك وانت مهتم بصحتك النفسية: كل يوم تسجّل مزاجك ونومك، وكل أسبوع امتنان وتمرين قصير من العلاج بالمعنى والعلاج المعرفي السلوكي واليقظة الذهنية.</p>
+          <ul class="ticks">
+            <li>53 أسبوع، من 28 ديسمبر 2026 لـ 2 يناير 2028</li>
+            <li>تقويم لكل شهر، ومتابعة للمزاج والعادات، ومراجعة آخر الشهر</li>
+            <li>عجلة الحياة، والقيم، والأهداف، وخطة دعم للأيام الصعبة</li>
+          </ul>
+          <div class="actions">
+            <a class="btn primary" href="https://www.amazon.com/dp/B0HVZVMG1M" target="_blank" rel="noopener">اشتري الأجندة (ورقي)</a>
+          </div>
+        </div>
+      </article>
+      {ba.share_block(SITE + "/book/", "كتب د. ميلاد ميخائيل: ليه بنحب اللي بيوجعنا؟ وبطاريتي 1% وCalm Mind وأجندة 2027", "شارك الصفحة")}
     </div>
   </section>'''
     ld = [{"@context": "https://schema.org", "@type": "Book", "name": "ليه بنحب اللي بيوجعنا؟",
@@ -223,9 +283,21 @@ def book_page():
            "author": {"@id": f"{SITE}/#person", "@type": "Person", "name": "Dr. Millad Mikhail"},
            "image": f"{SITE}/assets/love-cover-ar.jpg", "url": f"{SITE}/book/",
            "sameAs": [ba.BOOK_AR, ba.BOOK_EN], "datePublished": "2026"},
+          {"@context": "https://schema.org", "@type": "Book", "name": "Calm Mind: Coloring Book for Adults", "inLanguage": "en",
+           "author": {"@id": f"{SITE}/#person", "@type": "Person", "name": "Dr. Millad Mikhail"}, "bookFormat": "https://schema.org/Paperback",
+           "image": f"{SITE}/assets/calm-mind-cover.jpg", "url": f"{SITE}/book/#calm-mind",
+           "sameAs": ["https://www.amazon.com/dp/B0HVXD2SD6"], "datePublished": "2026-12-10"},
+          {"@context": "https://schema.org", "@type": "Book", "name": "Calm Mind 2: A Peaceful Day: Coloring Book for Adults", "inLanguage": "en",
+           "author": {"@id": f"{SITE}/#person", "@type": "Person", "name": "Dr. Millad Mikhail"}, "bookFormat": "https://schema.org/Paperback",
+           "image": f"{SITE}/assets/calm-mind-2-cover.jpg", "url": f"{SITE}/book/#calm-mind-2",
+           "sameAs": ["https://www.amazon.com/dp/B0HW1MLRRJ"], "datePublished": "2026-12-14"},
+          {"@context": "https://schema.org", "@type": "Book", "name": "The Balanced Mind Planner 2027", "inLanguage": "en", "isbn": "9798152065466",
+           "author": {"@id": f"{SITE}/#person", "@type": "Person", "name": "Dr. Millad Mikhail"}, "bookFormat": "https://schema.org/Paperback",
+           "image": f"{SITE}/assets/planner-2027-cover.jpg", "url": f"{SITE}/book/#planner-2027",
+           "sameAs": ["https://www.amazon.com/dp/B0HVZVMG1M"], "datePublished": "2026-12-14"},
           {"@context": "https://schema.org", "@type": "FAQPage",
            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}]
-    write("book", page("book", "الكتب", "كتب د. ميلاد ميخائيل بالعامية: «ليه بنحب اللي بيوجعنا؟» عن نمط التعلق واختيار شريك الحياة، و«بطاريتي 1%» عن الإرهاق النفسي والرجوع لمعنى الحياة.", body, ld))
+    write("book", page("book", "الكتب", "كتب د. ميلاد ميخائيل: «ليه بنحب اللي بيوجعنا؟» عن نمط التعلق واختيار شريك الحياة، و«بطاريتي 1%» عن الإرهاق النفسي والمعنى، وكتب التلوين Calm Mind، وأجندة 2027 للتوازن النفسي.", body, ld))
 
 
 # ------------------------------------------------------------------ battery
