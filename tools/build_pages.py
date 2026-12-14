@@ -297,23 +297,9 @@ def book_page():
       {ba.share_block(SITE + "/book/", "كتب د. ميلاد ميخائيل: ليه بنحب اللي بيوجعنا؟ وبطاريتي 1% وCalm Mind وأجندة 2027", "شارك الصفحة")}
     </div>
   </section>'''
-    ld = [{"@context": "https://schema.org", "@type": "Book", "name": "ليه بنحب اللي بيوجعنا؟",
-           "alternateName": "Why Do We Love What Hurts Us?", "inLanguage": ["ar", "en"],
-           "author": {"@id": f"{SITE}/#person", "@type": "Person", "name": "Dr. Millad Mikhail"},
-           "image": f"{SITE}/assets/love-cover-ar.jpg", "url": f"{SITE}/book/",
-           "sameAs": [ba.BOOK_AR, ba.BOOK_EN], "datePublished": "2026"},
-          {"@context": "https://schema.org", "@type": "Book", "name": "Calm Mind: Coloring Book for Adults", "inLanguage": "en",
-           "author": {"@id": f"{SITE}/#person", "@type": "Person", "name": "Dr. Millad Mikhail"}, "bookFormat": "https://schema.org/Paperback",
-           "image": f"{SITE}/assets/calm-mind-cover.jpg", "url": f"{SITE}/book/#calm-mind",
-           "sameAs": ["https://www.amazon.com/dp/B0HVXD2SD6"], "datePublished": "2026-12-10"},
-          {"@context": "https://schema.org", "@type": "Book", "name": "Calm Mind 2: A Peaceful Day: Coloring Book for Adults", "inLanguage": "en",
-           "author": {"@id": f"{SITE}/#person", "@type": "Person", "name": "Dr. Millad Mikhail"}, "bookFormat": "https://schema.org/Paperback",
-           "image": f"{SITE}/assets/calm-mind-2-cover.jpg", "url": f"{SITE}/book/#calm-mind-2",
-           "sameAs": ["https://www.amazon.com/dp/B0HW1MLRRJ"], "datePublished": "2026-12-14"},
-          {"@context": "https://schema.org", "@type": "Book", "name": "The Balanced Mind Planner 2027", "inLanguage": "en", "isbn": "9798152065466",
-           "author": {"@id": f"{SITE}/#person", "@type": "Person", "name": "Dr. Millad Mikhail"}, "bookFormat": "https://schema.org/Paperback",
-           "image": f"{SITE}/assets/planner-2027-cover.jpg", "url": f"{SITE}/book/#planner-2027",
-           "sameAs": ["https://www.amazon.com/dp/B0HVZVMG1M"], "datePublished": "2026-12-14"},
+    import books_ld  # all six books, same list as the profile pages (2026-12-14)
+    ld = [{"@context": "https://schema.org", **b} for b in books_ld.books(
+              {"@id": f"{SITE}/#person", "@type": "Person", "name": "Dr. Millad Mikhail"})] + [
           {"@context": "https://schema.org", "@type": "FAQPage",
            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}]
     write("book", page("book", "الكتب", "كتب د. ميلاد ميخائيل: «ليه بنحب اللي بيوجعنا؟» عن نمط التعلق واختيار شريك الحياة، و«بطاريتي 1%» عن الإرهاق النفسي والمعنى، وكتب التلوين Calm Mind، وأجندة 2027 للتوازن النفسي.", body, ld))
