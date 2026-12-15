@@ -1,5 +1,65 @@
 [
   {
+    "slug": "trust-again-after-toxic-relationship",
+    "category": "resilience-recovery",
+    "title": "بعد علاقة مؤذية: إزاي أرجع أثق في الناس تاني؟",
+    "description": "خرجت من علاقة مؤذية ومبقتش قادر تثق في حد؟ ده رد فعل طبيعي ومفهوم. اعرف ليه بيحصل، وإزاي ترجع تثق في الناس وفي نفسك خطوة بخطوة، وامتى تطلب مساعدة.",
+    "summary": "إنك تبقى حذر ومش قادر تثق في الناس بعد علاقة مؤذية رد فعل طبيعي ومفهوم، وبحث اتنشر سنة 2025 لقى إن الحساسية للخيانة بتفضل أعلى عند الستات اللي عدّوا بعنف من شريك. الثقة بترجع بالتدريج: تبدأ بثقتك في إحساسك، وتدّي الناس ثقة صغيرة على قد اللي بيثبتوه، وتحط حدود واضحة، ولو الخوف معطّل حياتك المتخصص يقدر يساعدك.",
+    "refs": [
+      {
+        "title": "Cleveland Clinic — How To Work Through Your Trust Issues (2024)",
+        "url": "https://health.clevelandclinic.org/trust-issues"
+      },
+      {
+        "title": "The National Domestic Violence Hotline — Ways in Which Abuse and Domestic Violence Changes You",
+        "url": "https://www.thehotline.org/resources/ways-in-which-abuse-and-domestic-violence-changes-you/"
+      },
+      {
+        "title": "Simply Psychology (2025) — Survivors of Partner Violence Face Heightened Sensitivity to Betrayal (summary of Melin & Salkovskis 2025, Psychology and Psychotherapy: Theory, Research and Practice)",
+        "url": "https://www.simplypsychology.org/survivors-of-partner-violence-face-heightened-sensitivity-to-betrayal.html"
+      },
+      {
+        "title": "RAINN — Redefining Resilience, Lesson 6: Creating and Maintaining Trust in Relationships (2025)",
+        "url": "https://rainn.org/2025/05/19/redefining-resilience-lesson-6-creating-and-maintaining-trust-in-relationships/"
+      }
+    ],
+    "minutes": 6,
+    "date": "2026-12-14",
+    "reviewed_on": "2026-12-14",
+    "image": "art-trust-again-after-toxic-relationship",
+    "image_alt": "رسم لست واقفة لوحدها ورا حيطة طوب صغيرة ودراعاتها متكتفة، وفوقها علامة استفهام، وفي الناحية التانية اتنين قاعدين على ترابيزة بيشاوروا لها"
+  },
+  {
+    "slug": "comparing-yourself-to-others",
+    "category": "personality-behavior",
+    "title": "بقارن نفسي بالناس طول الوقت: ليه بعمل كده وإزاي أبطّل؟",
+    "description": "مقارنة نفسك بالناس طبيعية، بس لما تبقى طول الوقت بتسرق راحتك. اعرف ليه بنقارن، وإزاي السوشيال ميديا بتكبّرها، و8 خطوات عملية تخففها بيها.",
+    "summary": "مقارنة نفسك بالناس حاجة طبيعية عند كل البشر، وممكن تفيدك لو خلتك تتعلم. بتبقى مؤذية لما تقارن حياتك كلها بأحلى لقطات غيرك وتقول لنفسك كلام قاسي بعدها، والسوشيال ميديا بتزوّدها. تقدر تخففها لما تعرف إمتى بتحصل، وتنضّف الفيد، وتقارن نفسك بنفسك، وتتمرّن على الامتنان والعلاقات الحقيقية.",
+    "refs": [
+      {
+        "title": "Mental Health America — Why do I compare myself to others online?",
+        "url": "https://mhanational.org/resources/why-do-i-compare-myself-to-others-online/"
+      },
+      {
+        "title": "Australian Psychological Society — APS in Financial Review on how to stop comparing yourself with others (2025)",
+        "url": "https://psychology.org.au/Insights/APS-in-Financial-Review-on-how-to-stop-comparing-y"
+      },
+      {
+        "title": "McComb, Vanman & Tobin (2023). A meta-analysis of the effects of social media exposure to upward comparison targets on self-evaluations and emotions. Media Psychology",
+        "url": "https://doi.org/10.1080/15213269.2023.2180647"
+      },
+      {
+        "title": "Gerber, Wheeler & Suls (2018). A social comparison theory meta-analysis 60+ years on. Psychological Bulletin 144(2)",
+        "url": "https://researchers.mq.edu.au/en/publications/a-social-comparison-theory-meta-analysis-60-years-on/"
+      }
+    ],
+    "minutes": 6,
+    "date": "2026-12-14",
+    "reviewed_on": "2026-12-14",
+    "image": "art-comparing-yourself-to-others",
+    "image_alt": "رسم لبنت بشعرها الطويل قاعدة على السرير بالليل ماسكة الموبايل وزعلانة، وفوقها فقاعات فيها كاس وقلب ونجمة من حياة الناس، والقمر باين من الشباك"
+  },
+  {
     "slug": "stubborn-teenager-talk-without-fighting",
     "category": "relationships-family",
     "title": "ابني المراهق عنيد: إزاي أتكلم معاه من غير خناق؟",
