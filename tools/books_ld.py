@@ -1,0 +1,37 @@
+#!/usr/bin/env python3
+"""All of Dr. Millad Mikhail's books as schema.org Book entities (2026-12-14).
+
+One list, used by the books page (/book/) and the profile pages (/about/, /en/about/),
+so search engines and AI assistants see the same six books, each with its own Amazon
+link and the author pointing to https://drmilladmikhail.com/#person.
+Titles and links match the visible books page.
+"""
+SITE = "https://drmilladmikhail.com"
+BOOK = SITE + "/book/"
+AMZ = "https://www.amazon.com/dp/"
+
+
+def books(author):
+    """author: the Person reference to put in each Book."""
+    return [
+        {"@type": "Book", "@id": BOOK + "#love-ar", "name": "ليه بنحب اللي بيوجعنا؟", "inLanguage": "ar",
+         "bookFormat": "https://schema.org/EBook", "author": author, "image": SITE + "/assets/love-cover-ar.jpg",
+         "url": BOOK, "sameAs": [AMZ + "B0HPNCYWWS"], "datePublished": "2026"},
+        {"@type": "Book", "@id": BOOK + "#love-en", "name": "Why Do We Love What Hurts Us?", "inLanguage": "en",
+         "author": author, "translationOfWork": {"@id": BOOK + "#love-ar"}, "image": SITE + "/assets/love-cover-en.jpg",
+         "url": BOOK, "sameAs": [AMZ + "B0HPRPSPWF", AMZ + "B0HPSQM1CV"], "datePublished": "2026"},
+        {"@type": "Book", "@id": BOOK + "#battery", "name": "بطاريتي 1%", "inLanguage": "ar",
+         "bookFormat": "https://schema.org/EBook", "author": author, "image": SITE + "/assets/battery-cover.jpg",
+         "url": BOOK + "#battery", "sameAs": [AMZ + "B0HS9KPSRT"]},
+        {"@type": "Book", "@id": BOOK + "#calm-mind", "name": "Calm Mind: Coloring Book for Adults", "inLanguage": "en",
+         "bookFormat": "https://schema.org/Paperback", "author": author, "image": SITE + "/assets/calm-mind-cover.jpg",
+         "url": BOOK + "#calm-mind", "sameAs": [AMZ + "B0HVXD2SD6"], "datePublished": "2026-12-10"},
+        {"@type": "Book", "@id": BOOK + "#calm-mind-2", "name": "Calm Mind 2: A Peaceful Day: Coloring Book for Adults",
+         "inLanguage": "en", "bookFormat": "https://schema.org/Paperback", "author": author,
+         "image": SITE + "/assets/calm-mind-2-cover.jpg", "url": BOOK + "#calm-mind-2", "sameAs": [AMZ + "B0HW1MLRRJ"],
+         "datePublished": "2026-12-14"},
+        {"@type": "Book", "@id": BOOK + "#planner-2027", "name": "The Balanced Mind Planner 2027", "inLanguage": "en",
+         "isbn": "9798152065466", "bookFormat": "https://schema.org/Paperback", "author": author,
+         "image": SITE + "/assets/planner-2027-cover.jpg", "url": BOOK + "#planner-2027", "sameAs": [AMZ + "B0HVZVMG1M"],
+         "datePublished": "2026-12-14"},
+    ]

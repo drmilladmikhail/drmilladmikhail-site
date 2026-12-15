@@ -144,6 +144,24 @@ CHAPTERS = [
     ("الفصل السابع", "اختيار صح", "الفرق بين الكيميا والتوافق، والهدوء اللي هو أمان مش ملل."),
     ("الخاتمة", "عهد مع نفسي", ""),
 ]
+BATTERY_CHAPTERS = [
+    ("الفصل الأول", "ليه بطاريتك فضيت؟", "ليه حياتك ممكن تبقى «تمام» من بره وانت فاضي من جوه."),
+    ("الفصل التاني", "ليه الشحن السريع مش بيكفي؟", "الفرق بين الشحن السريع والشاحن الأصلي، وانت بتهرب لفين."),
+    ("الفصل التالت", "لما الحياة نفسها تسحب الشحن", "إزاي تشيل الألم والذنب والفقد من غير ما يكسروك."),
+    ("الفصل الرابع", "الشاحن الأول: اللي بتدّيه للدنيا", "اللي محدش يقدر يدّيه للدنيا غيرك، والعطاء اللي بيشحنك مش اللي بيفضّيك."),
+    ("الفصل الخامس", "الشاحن التاني: اللي بتعيشه وتحبه", "المعنى ساعات بيكون في لحظة بتعيشها أو حد بتحبه."),
+    ("الفصل السادس", "الشاحن التالت: موقفك من اللي مش في إيدك", "إزاي تختار موقفك لما الظرف نفسه مش في إيدك."),
+    ("الفصل السابع", "إزاي تحمي بطاريتك", "تلات أدوات من فرانكل للأفكار اللي بتسحبك من جوه دماغك."),
+    ("الفصل التامن", "خطة الطوارئ: لما البطارية تفضى تاني", "علامات الإنذار بتاعتك، وخطة ترجعلها في أي وقت."),
+    ("الخاتمة", "عهد مع نفسي", ""),
+]
+
+
+def chapters_html(chapters):
+    return "\n".join(f'<li><span class="ch-n">{esc(n)}</span><b>{esc(t)}</b>{f"<span>{esc(d)}</span>" if d else ""}</li>'
+                     for n, t, d in chapters)
+
+
 FAQ = [
     ("هل الكتاب بديل عن العلاج النفسي؟",
      "لأ. الكتاب للتوعية وفهم النفس، والاختبارات اللي فيه أدوات للتأمل مش مقاييس طبية. لو بتعاني بشكل كبير، كلّم متخصص."),
@@ -157,8 +175,7 @@ FAQ = [
 
 
 def book_page():
-    ch = "\n".join(f'<li><span class="ch-n">{esc(n)}</span><b>{esc(t)}</b>{f"<span>{esc(d)}</span>" if d else ""}</li>'
-                   for n, t, d in CHAPTERS)
+    ch = chapters_html(CHAPTERS)
     faq = "\n".join(f'<details class="faq"><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in FAQ)
     pics = [("love-p09", "بنت قاعدة قدامها تلات شباب ليهم نفس الضل"),
             ("love-p18", "طفلة بتجري ناحية مامتها اللي فاتحة إيديها"),
@@ -168,7 +185,7 @@ def book_page():
     <div class="wrap">
       <p class="kicker-g">الكتب</p>
       <h1>كتب د. ميلاد ميخائيل</h1>
-      <p class="lead">كتب عملية بالعامية المصرية، فيها قصص ورسومات وتمارين، عن الحب والتعلّق والبحث عن المعنى.</p>
+      <p class="lead">كتب عملية بالعامية المصرية وبالإنجليزي، فيها قصص ورسومات وتمارين، عن الحب والتعلّق والبحث عن المعنى والهدوء والتوازن النفسي.</p>
     </div>
   </section>
   <section class="section">
@@ -190,6 +207,7 @@ def book_page():
           <div class="actions">
             <a class="btn primary" href="{ba.BOOK_AR}" target="_blank" rel="noopener">النسخة العربي (Kindle)</a>
             <a class="btn" href="{ba.BOOK_EN}" target="_blank" rel="noopener" lang="en">English edition</a>
+            <a class="btn" href="https://www.amazon.com/dp/B0HPSQM1CV" target="_blank" rel="noopener" lang="en">English paperback</a>
           </div>
         </div>
       </article>
@@ -215,22 +233,76 @@ def book_page():
           </div>
         </div>
       </article>
-      {ba.share_block(SITE + "/book/", "كتب د. ميلاد ميخائيل: ليه بنحب اللي بيوجعنا؟ وبطاريتي 1%", "شارك الصفحة")}
+      <h3 class="sec-h">جوه الكتاب</h3>
+      <ol class="chapters">{chapters_html(BATTERY_CHAPTERS)}</ol>
+      <article class="book-row book-soon" id="calm-mind">
+        <picture class="book-cover">
+          <source srcset="/assets/calm-mind-cover.webp" type="image/webp">
+          <img src="/assets/calm-mind-cover.jpg" width="480" height="627" alt="غلاف كتاب التلوين Calm Mind" loading="lazy">
+        </picture>
+        <div>
+          <p class="badge-soon">جديد</p>
+          <h2 lang="en">Calm Mind</h2>
+          <p class="sub">كتاب تلوين للكبار (بالإنجليزي) · الكتاب الأول في سلسلة Calm Mind</p>
+          <p>60 رسمة بالأبيض والأسود: ورد وحيوانات وماندالا ومناظر هادية. وكل صفحة عليها جملة قصيرة تفكّرك تاخد نفس وتهدى. ينفع لتخفيف التوتر، وقبل النوم، ولوقت بعيد عن الشاشات.</p>
+          <ul class="ticks">
+            <li>60 صفحة تلوين، كل رسمة على وش واحد عشان اللون ميطبعش على اللي بعدها</li>
+            <li>كتاب ورقي، وينفع هدية</li>
+          </ul>
+          <div class="actions">
+            <a class="btn primary" href="https://www.amazon.com/dp/B0HVXD2SD6" target="_blank" rel="noopener">اشتري الكتاب (ورقي)</a>
+          </div>
+        </div>
+      </article>
+      <article class="book-row book-soon" id="calm-mind-2">
+        <picture class="book-cover">
+          <source srcset="/assets/calm-mind-2-cover.webp" type="image/webp">
+          <img src="/assets/calm-mind-2-cover.jpg" width="480" height="621" alt="غلاف كتاب التلوين Calm Mind 2: A Peaceful Day" loading="lazy">
+        </picture>
+        <div>
+          <p class="badge-soon">جديد</p>
+          <h2 lang="en">Calm Mind 2: A Peaceful Day</h2>
+          <p class="sub">كتاب تلوين للكبار (بالإنجليزي) · الكتاب التاني في سلسلة Calm Mind</p>
+          <p>يوم كامل هادي في 60 رسمة: من الصبح للضهر للمغرب لحد الليل. وتحت كل رسمة جملة قصيرة تساعدك تبطّأ وتاخد نفس. رسوماته جديدة خالص عن الكتاب الأول، فينفع لوحده أو مع Calm Mind.</p>
+          <ul class="ticks">
+            <li>60 صفحة تلوين، كل رسمة على وش واحد وضهرها فاضي</li>
+            <li>مقاس كبير 8.5 × 11 بوصة، وورق كريمي</li>
+            <li>كتاب ورقي، وينفع هدية</li>
+          </ul>
+          <div class="actions">
+            <a class="btn primary" href="https://www.amazon.com/dp/B0HW1MLRRJ" target="_blank" rel="noopener">اشتري الكتاب (ورقي)</a>
+          </div>
+        </div>
+      </article>
+      <article class="book-row book-soon" id="planner-2027">
+        <picture class="book-cover">
+          <source srcset="/assets/planner-2027-cover.webp" type="image/webp">
+          <img src="/assets/planner-2027-cover.jpg" width="480" height="720" alt="غلاف أجندة The Balanced Mind Planner 2027" loading="lazy">
+        </picture>
+        <div>
+          <p class="badge-soon">جديد</p>
+          <h2 lang="en">The Balanced Mind Planner 2027</h2>
+          <p class="sub">أجندة 2027 للتوازن النفسي (بالإنجليزي)</p>
+          <p>أجندة أسبوعية وشهرية بتساعدك تنظّم سنتك وانت مهتم بصحتك النفسية: كل يوم تسجّل مزاجك ونومك، وكل أسبوع امتنان وتمرين قصير من العلاج بالمعنى والعلاج المعرفي السلوكي واليقظة الذهنية.</p>
+          <ul class="ticks">
+            <li>53 أسبوع، من 28 ديسمبر 2026 لـ 2 يناير 2028</li>
+            <li>تقويم لكل شهر، ومتابعة للمزاج والعادات، ومراجعة آخر الشهر</li>
+            <li>عجلة الحياة، والقيم، والأهداف، وخطة دعم للأيام الصعبة</li>
+          </ul>
+          <div class="actions">
+            <a class="btn primary" href="https://www.amazon.com/dp/B0HVZVMG1M" target="_blank" rel="noopener">اشتري الأجندة (ورقي)</a>
+          </div>
+        </div>
+      </article>
+      {ba.share_block(SITE + "/book/", "كتب د. ميلاد ميخائيل: ليه بنحب اللي بيوجعنا؟ وبطاريتي 1% وCalm Mind وأجندة 2027", "شارك الصفحة")}
     </div>
   </section>'''
-    ld = [{"@context": "https://schema.org", "@type": "Book", "name": "ليه بنحب اللي بيوجعنا؟",
-           "alternateName": "Why Do We Love What Hurts Us?", "inLanguage": ["ar", "en"],
-           "author": {"@id": f"{SITE}/#person", "@type": "Person", "name": "Dr. Millad Mikhail"},
-           "image": f"{SITE}/assets/love-cover-ar.jpg", "url": f"{SITE}/book/",
-           "sameAs": [ba.BOOK_AR, ba.BOOK_EN], "datePublished": "2026"},
-          {"@context": "https://schema.org", "@type": "Book", "name": "بطاريتي 1%",
-           "inLanguage": "ar",
-           "author": {"@id": f"{SITE}/#person", "@type": "Person", "name": "Dr. Millad Mikhail"},
-           "image": f"{SITE}/assets/battery-cover.jpg", "url": f"{SITE}/battery/",
-           "sameAs": ["https://www.amazon.com/dp/B0HS9KPSRT"], "datePublished": "2026"},
+    import books_ld  # all six books, same list as the profile pages (2026-12-14)
+    ld = [{"@context": "https://schema.org", **b} for b in books_ld.books(
+              {"@id": f"{SITE}/#person", "@type": "Person", "name": "Dr. Millad Mikhail"})] + [
           {"@context": "https://schema.org", "@type": "FAQPage",
            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}]
-    write("book", page("book", "كتب «ليه بنحب اللي بيوجعنا؟» و«بطاريتي 1%»", "كتب د. ميلاد ميخائيل بالعامية: «ليه بنحب اللي بيوجعنا؟» عن نمط التعلق واختيار شريك الحياة، و«بطاريتي 1%» عن الإرهاق النفسي والرجوع لمعنى الحياة.", body, ld))
+    write("book", page("book", "الكتب", "كتب د. ميلاد ميخائيل: «ليه بنحب اللي بيوجعنا؟» عن نمط التعلق واختيار شريك الحياة، و«بطاريتي 1%» عن الإرهاق النفسي والمعنى، وكتب التلوين Calm Mind، وأجندة 2027 للتوازن النفسي.", body, ld))
 
 
 # ------------------------------------------------------------------ battery
@@ -256,6 +328,8 @@ def battery_page():
           </div>
         </div>
       </article>
+      <h2 class="sec-h">جوه الكتاب</h2>
+      <ol class="chapters">{chapters_html(BATTERY_CHAPTERS)}</ol>
       <h2 class="sec-h">وكمان جرّب دول</h2>
       <ul class="link-grid">
         <li><a href="/game/"><b>لعبة «بطاريتي <span dir="ltr">1%</span>»</b><span>عيش يوم كامل وشوف إيه اللي بيشحنك وإيه اللي بيسحب منك.</span></a></li>

@@ -631,8 +631,10 @@ def llms_txt(items):
         "",
         "> Dr. Millad Mikhail (Arabic: د. ميلاد ميخائيل; also known as Dr. Milad Mounir / د. ميلاد منير) "
         "is a mental health educator and author. He holds a Ph.D. in Mental Health from Suez Canal University, Egypt (2022), "
-        "and is a member of the American Psychological Association (APA). He is the author of the book "
-        "«ليه بنحب اللي بيوجعنا؟» (Why Do We Love What Hurts Us?) and runs the Arabic YouTube channel "
+        "and is a member of the American Psychological Association (APA). He is the author of six books on Amazon: "
+        "«ليه بنحب اللي بيوجعنا؟» and its English edition Why Do We Love What Hurts Us?, «بطاريتي 1%», "
+        "the adult coloring books Calm Mind and Calm Mind 2: A Peaceful Day, and The Balanced Mind Planner 2027. "
+        "He also runs the Arabic YouTube channel "
         "جلسة شيزلونج (Glset Shezlong). This site publishes his articles and free psychological self-tests in simple Arabic.",
         "",
         "Key facts:",
@@ -668,7 +670,11 @@ def llms_txt(items):
     L += ["", "## Books",
           "- [ليه بنحب اللي بيوجعنا؟ (Arabic, Amazon)](https://www.amazon.com/dp/B0HPNCYWWS)",
           "- [Why Do We Love What Hurts Us? (English, Amazon)](https://www.amazon.com/dp/B0HPRPSPWF)",
-          "- [بطاريتي 1% (Arabic, Amazon Kindle)](https://www.amazon.com/dp/B0HS9KPSRT): practical guide for burnout recovery and finding meaning",
+          "- [بطاريتي 1% (Arabic, Amazon)](https://www.amazon.com/dp/B0HS9KPSRT)",
+          "- [Calm Mind: Coloring Book for Adults (Amazon)](https://www.amazon.com/dp/B0HVXD2SD6)",
+          "- [Calm Mind 2: A Peaceful Day (Amazon)](https://www.amazon.com/dp/B0HW1MLRRJ)",
+          "- [The Balanced Mind Planner 2027 (Amazon)](https://www.amazon.com/dp/B0HVZVMG1M)",
+          "- [All books on this site](https://drmilladmikhail.com/book/)",
           "- [Amazon author page](https://www.amazon.com/stores/author/B0HQ931MJP)",
           "", "## Elsewhere",
           "- [YouTube: جلسة شيزلونج](https://www.youtube.com/@DrMilladMikhail)",

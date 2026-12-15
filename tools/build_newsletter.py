@@ -14,7 +14,7 @@ import build_articles as ba
 
 SITE = "https://drmilladmikhail.com"
 EMAIL = "millad.mounir@gmail.com"
-FORM_ACTION = f"https://formsubmit.co/{EMAIL}"
+FORM_ACTION = "https://formsubmit.co/4a0e7fcd2d8f19c0bc8d73ab3b124ba8"  # FormSubmit alias for EMAIL, keeps the address out of page source
 NEXT_URL = f"{SITE}/newsletter/thanks/"
 
 CSS = '''
