@@ -70,6 +70,20 @@ def apply(root):
             entry = ET.SubElement(urls, f"{{{NS}}}url")
             ET.SubElement(entry, f"{{{NS}}}loc").text = target
             locations.add(target)
+    therapists_dir = root / "therapists"
+    if therapists_dir.is_dir():
+        for prof in sorted(therapists_dir.glob("*/index.html")):
+            slug = prof.parent.name
+            if slug in ("dashboard", "view"):
+                continue
+            head = prof.read_text(encoding="utf-8", errors="ignore").split("</head>", 1)[0]
+            if re.search(r'<meta[^>]+name=["\']robots["\'][^>]+content=["\'][^"\']*noindex', head, re.I):
+                continue
+            target = f"{SITE}/therapists/{slug}/"
+            if target not in locations:
+                entry = ET.SubElement(urls, f"{{{NS}}}url")
+                ET.SubElement(entry, f"{{{NS}}}loc").text = target
+                locations.add(target)
     output = serialize(tree)
     if output == original:
         return False
