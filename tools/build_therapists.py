@@ -106,14 +106,14 @@ def page(d):
     wa = (d.get("contact_whatsapp") or "").strip()
     if wa:
         msg = urllib.parse.quote(f"أهلاً {name}، حابب أحجز جلسة. شفت صفحتك: {url}")
-        cta = f'<a class="tp-btn" href="https://wa.me/{e(wa)}?text={msg}" target="_blank" rel="noopener">احجز على واتساب</a>'
-        cta_top = f'<a class="tp-btn" href="#book">احجز جلسة</a>'
+        cta = f'<a class="tp-btn" href="https://wa.me/{e(wa)}?text={msg}" target="_blank" rel="noopener">تواصل على واتساب</a>'
+        cta_top = f'<a class="tp-btn" href="#book">الجلسات والأسعار</a>'
     else:
         cta = '<p class="tp-muted">الحجز هيتفعل أول ما رقم الحجز يتضاف.</p>'
-        cta_top = '<a class="tp-btn" href="#book">احجز جلسة</a>'
+        cta_top = '<a class="tp-btn" href="#book">الجلسات والأسعار</a>'
 
     book = f'''<section class="tp-block tp-book" id="book">
-<h2>احجز جلسة مع {e(name)}</h2>
+<h2>الجلسات مع {e(name)}</h2>
 <ul class="tp-prices">{rows}</ul>
 <p class="tp-muted">المواعيد: {e(d.get("schedule"))}</p>
 <p class="tp-muted">الإلغاء أو التعديل: {e(d.get("cancel_policy"))}</p>

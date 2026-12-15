@@ -618,10 +618,48 @@ TESTS = [
         "related": ("/articles/why-we-choose-the-same-person/", "ليه بتختار نفس الشخص كل مرة؟"),
         "safety": True,
     },
+    # ---------------- 2026-12-12: PC-PTSD-5 (Mini-SPIN skipped: copyrighted by J. Davidson, written permission required) ----------------
+    {
+        "slug": "trauma-pc-ptsd5",
+        "title": "اختبار أثر الصدمة (PC-PTSD-5): حدث صعب لسه مأثر عليك؟",
+        "short": "أثر الصدمة (PC-PTSD-5)",
+        "description": "فحص قصير لأعراض كرب ما بعد الصدمة من المركز الوطني الأمريكي لاضطراب ما بعد الصدمة (PC-PTSD-5): سؤال عن التعرض لحدث صادم، وبعده 5 أسئلة أيوه/لأ عن آخر شهر. من غير ما تحكي أي تفاصيل، والنتيجة مؤشر فحص مش تشخيص.",
+        "icon": "shield",
+        "minutes": 2,
+        "kind": "sum",
+        "intro": "الاختبار ده بيبص على ردود فعل شائعة بعد الأحداث الصعبة جداً. مش هنسألك عن تفاصيل اللي حصل، ومش محتاج تحكي أي حاجة. خُد وقتك، ولو حسيت إن الأسئلة تقيلة عليك، من حقك توقف في أي وقت.",
+        "gate": {
+            "lead": "ساعات بتحصل للناس حاجات مخيفة أو فظيعة أو صادمة بشكل غير عادي. زي مثلاً: حادثة خطيرة أو حريق، اعتداء جسدي أو جنسي أو إساءة، زلزال أو فيضان، حرب، إنك تشوف حد بيتقتل أو بيتصاب إصابة خطيرة، أو إن حد بتحبه يموت بسبب جريمة قتل أو انتحار.",
+            "question": "هل حصل لك في أي وقت في حياتك حدث من النوع ده؟",
+            "stem": "في الشهر اللي فات، هل...",
+            "no_title": "الاختبار ده معمول للي مرّوا بحدث صادم",
+            "no_text": "لما الإجابة على السؤال الأول «لأ»، الدرجة بتكون صفر ومفيش أسئلة تانية، حسب تعليمات المقياس نفسه. لو بتمر بضغط أو توتر من حاجة تانية، ممكن تجرب <a href=\"/tests/distress-k10/\">اختبار الضغط النفسي (K10)</a>.",
+        },
+        "options": [["أيوه", 1], ["لأ", 0]],
+        "items": [
+            "جالك كوابيس عن الحدث (أو الأحداث)، أو لقيت نفسك بتفكر فيه وانت مش عايز تفكر فيه؟",
+            "حاولت بكل جهدك ماتفكرش في الحدث، أو عملت مجهود عشان تبعد عن المواقف اللي بتفكّرك بيه؟",
+            "كنت طول الوقت متحفّز وعلى أعصابك، بتراقب اللي حواليك، أو بتتخض بسهولة؟",
+            "حسيت إن مشاعرك متجمدة (مخدّر من جوه)، أو إنك منفصل وبعيد عن الناس أو عن اللي بتعمله أو عن المكان اللي انت فيه؟",
+            "حسيت بالذنب، أو مش قادر تبطّل تلوم نفسك أو تلوم غيرك على الحدث أو على أي مشاكل سببها؟",
+        ],
+        "max": 5,
+        "bands": [
+            [0, 0, "مفيش ولا عرض من اللي بيسأل عنهم الاختبار", "قلت «لأ» على الخمس أسئلة، يعني ردود الفعل دي مكانتش ظاهرة عندك في الشهر اللي فات. لو الحدث لسه شاغلك بأي شكل تاني، الكلام عنه مع حد بتثق فيه أو مع متخصص ممكن يفرق معاك."],
+            [1, 2, "فيه بعض ردود الفعل، وأقل من حد الفحص", "ردود الفعل دي شائعة بعد الأحداث الصعبة، وكتير منها بيخف مع الوقت والدعم. درجتك أقل من حدود الفحص المستخدمة في الأبحاث (3 أو 4). لو الأعراض دي مضايقاك أو مأثرة على نومك أو شغلك أو علاقاتك، الكلام مع متخصص نفسي بيساعد."],
+            [3, 3, "على حد الفحص الحساس", "جاوبت «أيوه» على 3 أسئلة. البحث الأصلي للمقياس (2016) اعتبر 3 هو الحد الأكتر حساسية لاكتشاف الحالات، والمركز الأمريكي دلوقتي بيستخدم 4 كحد عام، وبيقول إن حد أقل ممكن يكون أنسب للستات. النتيجة مش تشخيص، لكن الأفضل إنك تعمل تقييم مع متخصص نفسي يفهم معاك اللي بتمر بيه.", True],
+            [4, 5, "الفحص إيجابي: محتاج تقييم مع متخصص", "جاوبت «أيوه» على 4 أسئلة أو أكتر، وده الحد اللي بيعتبر عنده الفحص إيجابي. ده مش تشخيص لكرب ما بعد الصدمة، لكنه معناه إن الخطوة الجاية المهمة هي تقييم كامل مع متخصص نفسي. آثار الصدمة ليها علاج فعّال، ومش لازم تشيل ده لوحدك.", True],
+        ],
+        "source": 'Prins, A., Bovin, M. J., Smolenski, D. J., Marx, B. P., Kimerling, R., Jenkins-Guarnieri, M. A., Kaloupek, D. G., Schnurr, P. P., Pless Kaiser, A., Leyva, Y. E., & Tiet, Q. Q. (2016). The Primary Care PTSD Screen for DSM-5 (PC-PTSD-5): Development and evaluation within a veteran primary care sample. <em>Journal of General Internal Medicine, 31</em>(10), 1206–1211. https://doi.org/10.1007/s11606-016-3703-5 — المقياس من إعداد <a href="https://www.ptsd.va.gov/professional/assessment/screens/pc-ptsd.asp" target="_blank" rel="noopener">المركز الوطني الأمريكي لاضطراب ما بعد الصدمة (VA National Center for PTSD)</a>، وصفحتهم بتقول إنه ملكية عامة (Public Domain) ومش محمي بحقوق نشر.',
+        "note": "أول سؤال عن التعرض لحدث صادم: لو الإجابة «لأ» الدرجة صفر. لو «أيوه»، كل «أيوه» في الخمس أسئلة بنقطة، والمجموع من 0 لـ 5. البحث الأصلي (2016) لقى إن 3 هو الحد الأكتر حساسية، وصفحة المركز الأمريكي بتقول إن 4 هو الحد اللي بيوازن أحسن بين الأخطاء، وإن حد أقل ممكن يكون أنسب للستات. الفحص الإيجابي معناه إن محتاج تقييم أدق مع متخصص، مش تشخيص. المقياس معمول أصلاً للاستخدام مع المتخصصين، وعشان كده النتيجة هنا للتوعية بس. الترجمة هنا مبسطة وليست النسخة العربية المقننة.",
+        "related": ("/articles/trauma-after-hard-event/", "بعد حادثة أو موقف صعب: امتى يبقى ده صدمة نفسية؟"),
+        "safety": True,
+    },
 ]
 
 ICONS = {
     "alone": '<circle cx="11" cy="13" r="4.5"/><path d="M3 32c0-6 3.5-9.5 8-9.5s8 3.5 8 9.5"/><circle cx="29" cy="15" r="3.5" stroke-dasharray="2 2.5"/><path d="M23 32c0-5 2.5-8 6-8s6 3 6 8" stroke-dasharray="2 2.5"/>',
+    "shield": '<path d="M20 5 32 10v9c0 8-5 13-12 16C13 32 8 27 8 19v-9Z"/><path d="M14 20c2 3 4 4 6 4s4-1 6-4"/>',
     "gauge": '<path d="M6 28a14 14 0 1 1 28 0"/><path d="M20 28l7-9"/><circle cx="20" cy="28" r="2"/>',
     "attach": '<circle cx="15" cy="20" r="8"/><circle cx="25" cy="20" r="8"/>',
     "cloud": '<path d="M12 27h16a6 6 0 0 0 0-12 9 9 0 0 0-17 2 5 5 0 0 0 1 10Z"/><path d="M15 31v3M21 31v3M27 31v3"/>',
@@ -768,6 +806,19 @@ def test_page(t):
            "bands": t.get("bands"), "styles": t.get("styles"), "safety": t["safety"],
            "private": t.get("private", False),
            "scales": t.get("scales"), "card": t.get("card"), "result_title": t.get("result_title")}
+    gate_html, gate_end = "", ""
+    if t.get("gate"):
+        # Optional screening gate (PC-PTSD-5): a yes/no question before the items; "no" = score 0, items hidden.
+        g = t["gate"]
+        cfg["gate"] = {"no_title": g["no_title"], "no_text": g["no_text"]}
+        gate_html = f'''<fieldset class="gate">
+          <legend><span class="qn">✱</span> {esc(g["question"])}</legend>
+          <p class="gate-lead">{esc(g["lead"])}</p>
+          <div class="opts opts-2"><label class="opt"><input type="radio" name="gate" value="1" required><span>أيوه</span></label><label class="opt"><input type="radio" name="gate" value="0" required><span>لأ</span></label></div>
+        </fieldset>
+        <div class="gate-rest" hidden>
+        <p class="gate-stem">{esc(g["stem"])}</p>'''
+        gate_end = "</div>"
     related = ""
     if t.get("related"):
         related = f'<p class="related">اقرأ كمان: <a href="{t["related"][0]}">{esc(t["related"][1])}</a></p>'
@@ -787,7 +838,7 @@ def test_page(t):
       <p class="privacy">🔒 إجاباتك بتتحسب على جهازك بس، ومش بتتبعت أو تتحفظ في أي مكان.</p>
       <div class="q-progress" aria-hidden="true"><span class="qp-text">جاوبت <b class="qp-n">0</b> من {len(t["items"])}</span><span class="qp-track"><span class="qp-bar"></span></span></div>
       <form id="quiz" novalidate>
-        {"".join(qs)}
+        {gate_html}{"".join(qs)}{gate_end}
         <p class="quiz-error" hidden>جاوب على كل الأسئلة الأول عشان تطلع النتيجة.</p>
         <button class="btn primary big" type="submit">اعرض النتيجة</button>
       </form>

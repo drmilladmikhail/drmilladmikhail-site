@@ -1405,3 +1405,23 @@ body:has(.topbar details[open]) .floating-home, body:has(.topbar details[open]) 
   .topbar-dark .nav-home { border-top-color: rgba(255,255,255,.12); }
   .topbar .nav-home + .nav + .nav-book { margin-inline-start: auto; }
 }
+
+/* 2026-12-12: screening gate before the items (PC-PTSD-5) + yes/no options side by side */
+.gate { border: 1px solid var(--q-line, var(--line)); border-radius: 14px; background: var(--q-bg, var(--surface)); padding: 16px 16px 14px; margin: 0 0 12px; }
+.gate.done { border-color: color-mix(in srgb, var(--eucalyptus) 55%, var(--q-line, var(--line))); }
+.gate.missing { border-color: #c0392b; box-shadow: 0 0 0 2px rgba(192,57,43,.15); }
+.gate legend { float: right; width: 100%; padding: 0; margin: 0 0 8px; font-weight: 600; font-size: 17.5px; line-height: 1.7; color: var(--ink); }
+.gate-lead { clear: both; margin: 0 0 12px; font-size: 15.5px; line-height: 1.8; color: var(--muted); }
+.gate-stem { margin: 18px 0 10px; font-weight: 600; font-size: 17px; }
+.opts-2 { grid-template-columns: repeat(2, 1fr); }
+
+/* contact form (FormSubmit) */
+.contact-form { display: grid; gap: 14px; margin-top: 6px; padding: 18px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
+.contact-form label { display: grid; gap: 6px; font-weight: 600; min-width: 0; }
+.contact-form input, .contact-form textarea { font: inherit; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); color: var(--ink); width: 100%; box-sizing: border-box; min-width: 0; }
+.contact-form textarea { resize: vertical; min-height: 140px; }
+.contact-form input:focus, .contact-form textarea:focus { outline: 3px solid var(--focus); outline-offset: 1px; }
+.contact-form button { justify-self: start; }
+.contact-form .form-note { margin: 0; color: var(--muted); font-size: 14.5px; }
+._honey { display: none; }
+.soon + .soon { margin-top: 18px; padding-top: 18px; }

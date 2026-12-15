@@ -52,6 +52,7 @@ jobs:
       - name: Verify repeatability, navigation and responsive pages
         run: |
           python - <<'PY'
+          import json
           import subprocess
           import sys
           import time
@@ -213,7 +214,7 @@ jobs:
                       page.goto('http://127.0.0.1:8765/tests/')
                       assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), 'Reference overflow'
                       page.goto('http://127.0.0.1:8765/challenges/')
-                      assert page.locator('.challenge').count() == 8
+                      assert page.locator('.challenge').count() == len(json.loads(Path('content/challenges.json').read_text()))
                       page.locator('[data-key="seven-day-journey-1"]').check()
                       page.goto('http://127.0.0.1:8765/my-space/')
                       assert page.locator('#journey-count').inner_text() == '1/7'

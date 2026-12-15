@@ -50,7 +50,7 @@ OWNER_CARD = '''<article class="tl-card">
         <a class="tl-head" href="/therapists/millad-mikhail/"><img class="tl-photo" src="/assets/millad.jpg" alt="" width="72" height="72" loading="lazy"><span class="tl-id"><b class="tl-name">د. ميلاد ميخائيل</b><span class="tl-title">استشاري العلاج النفسي والأسري</span></span></a>
         <ul class="tl-tags"><li>العلاقات والتعلّق</li><li>القلق والضغوط</li><li>الفراغ وفقدان المعنى</li><li>تقدير الذات</li></ul>
         <p class="tl-price"><span>الجلسة</span><b>ساعة كاملة · 1000 جنيه مصري</b></p>
-        <div class="tl-actions"><a class="tl-btn tl-primary" href="{book}" target="_blank" rel="noopener">احجز على واتساب</a><a class="tl-btn" href="/therapists/millad-mikhail/">البروفايل</a></div>
+        <div class="tl-actions"><a class="tl-btn tl-primary" href="{book}" target="_blank" rel="noopener">تواصل على واتساب</a><a class="tl-btn" href="/therapists/millad-mikhail/">البروفايل</a></div>
       </article>'''
 
 
@@ -107,7 +107,7 @@ def sessions_page(ba, page, write, SITE):
   <section class="section">
     <div class="wrap narrow">
       <h2 class="sec-h" id="choose">اختار المعالج</h2>
-      <p class="tl-intro">كل المعالجين هنا متراجعة بياناتهم. اختار الأقرب للي انت محتاجه، واحجز معاه مباشرة على واتساب.</p>
+      <p class="tl-intro">كل المعالجين هنا متراجعة بياناتهم. اختار الأقرب للي انت محتاجه، وتواصل معاه مباشرة على واتساب.</p>
       <link rel="stylesheet" href="/therapists/list.css">
       <div id="tp-list" class="tl-grid" aria-live="polite">{OWNER_CARD.format(book=book)}</div>
 
@@ -158,7 +158,7 @@ def sessions_page(ba, page, write, SITE):
          "areaServed": ["Egypt", "Arab world"]},
         _faq_ld(faq, url)]}
     write("sessions", page("sessions", "جلسات نفسية أونلاين",
-                           "جلسات نفسية أونلاين لأهلنا في مصر والوطن العربي مع معالجين نفسيين متراجعة بياناتهم: فيديو أو صوت، سرية، واحجز مع المعالج اللي تختاره على واتساب.", body, ld))
+                           "جلسات نفسية أونلاين لأهلنا في مصر والوطن العربي مع معالجين نفسيين متراجعة بياناتهم: فيديو أو صوت، سرية، وتواصل مع المعالج اللي تختاره على واتساب.", body, ld))
 
 
 # ------------------------------------------------------------------ contact
@@ -185,6 +185,18 @@ def contact_page(ba, page, write, SITE):
       <ul class="contact-cards">
 {cl}
       </ul>
+      <h2 class="sec-h">أو ابعتلي رسالة من هنا</h2>
+      <form class="contact-form" action="https://formsubmit.co/4a0e7fcd2d8f19c0bc8d73ab3b124ba8" method="POST">
+        <input type="hidden" name="_subject" value="رسالة جديدة من صفحة تواصل (الموقع)">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" class="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label>اسمك<input type="text" name="name" required autocomplete="name" placeholder="اسمك"></label>
+        <label>إيميلك (عشان أقدر أرد عليك)<input type="email" name="email" required dir="ltr" autocomplete="email" placeholder="you@example.com"></label>
+        <label>رسالتك<textarea name="message" required rows="6" placeholder="اكتب رسالتك هنا"></textarea></label>
+        <button class="btn primary" type="submit">ابعت الرسالة</button>
+        <p class="form-note">الرسالة بتوصلني على الإيميل مباشرة. متكتبش فيها بيانات حساسة، وللحجز السريع استخدم واتساب.</p>
+      </form>
       <h2 class="sec-h">تابعني</h2>
       <ul class="plain-links">
 {sl}

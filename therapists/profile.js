@@ -53,7 +53,7 @@
       el('h1', { text: t.name || '' }),
       el('p', { class: 'tp-title', text: t.title || 'معالج نفسي' }),
       tags,
-      el('a', { class: 'tp-btn', href: '#book', text: 'احجز جلسة' })
+      el('a', { class: 'tp-btn', href: '#book', text: 'الجلسات والأسعار' })
     ])];
   }
 
@@ -91,10 +91,10 @@
     var cta = wa
       ? el('a', { class: 'tp-btn', target: '_blank', rel: 'noopener',
           href: 'https://wa.me/' + wa + '?text=' + encodeURIComponent('أهلاً ' + (t.name || '') + '، حابب أحجز جلسة. شفت صفحتك: ' + location.href.split('#')[0]),
-          text: 'احجز على واتساب' })
+          text: 'تواصل على واتساب' })
       : el('p', { class: 'tp-muted', text: 'الحجز هيتفعل أول ما رقم الحجز يتضاف.' });
     return el('section', { class: 'tp-block tp-book', id: 'book' }, [
-      el('h2', { text: 'احجز جلسة مع ' + (t.name || '') }),
+      el('h2', { text: 'الجلسات مع ' + (t.name || '') }),
       prices.childNodes.length ? prices : null,
       t.schedule ? el('p', { class: 'tp-muted', text: 'المواعيد: ' + t.schedule }) : null,
       t.cancel_policy ? el('p', { class: 'tp-muted', text: 'الإلغاء أو التعديل: ' + t.cancel_policy }) : null,
@@ -242,8 +242,8 @@
     return ul.childNodes.length ? el('div', { class: 'tp-related-wrap' }, [el('h4', { text: 'مقالات ممكن تفيدك' }), ul]) : null;
   }
 
-  /* ---------- tabs: عني / مقالات / فيديوهات / بوستات / احجز ---------- */
-  var TABS = [['about', 'عني'], ['articles', 'مقالات'], ['videos', 'فيديوهات'], ['posts', 'بوستات'], ['book', 'احجز']];
+  /* ---------- tabs: عني / مقالات / فيديوهات / بوستات / الجلسات ---------- */
+  var TABS = [['about', 'عني'], ['articles', 'مقالات'], ['videos', 'فيديوهات'], ['posts', 'بوستات'], ['book', 'الجلسات']];
   var params = (function () { try { return new URLSearchParams(location.search); } catch (e) { return null; } })();
   var articleId = params && params.get('a');
   if (articleId && !/^[0-9a-f-]{36}$/.test(articleId)) articleId = null;
@@ -407,7 +407,7 @@
         } }),
         status
       ]),
-      el('a', { class: 'tp-btn', href: location.pathname + (isView ? location.search.replace(/[?&]a=[^&]*/, '') : '') + '#book', text: 'احجز جلسة مع ' + (t.name || '') })
+      el('a', { class: 'tp-btn', href: location.pathname + (isView ? location.search.replace(/[?&]a=[^&]*/, '') : '') + '#book', text: 'الجلسات مع ' + (t.name || '') })
     ]);
     main.appendChild(art);
     main.appendChild(el('p', { class: 'tp-urgent', text: 'المقال للتوعية ومش بديل عن جلسة. لو أنت أو حد قريبك في خطر فوري، اتصل بالطوارئ (في مصر ١٢٣) أو خط الصحة النفسية ١٦٣٢٨.' }));

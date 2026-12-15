@@ -123,7 +123,7 @@ button.tp-btn:disabled{opacity:.6;cursor:wait}
 .dash-hr{border:0;border-top:1px solid var(--tp-line);margin:.4rem 0;width:100%}
 .dash-pw{border-color:var(--tp-accent)}
 
-/* Tabs (عني / مقالات / فيديوهات / بوستات / احجز) */
+/* Tabs (عني / مقالات / فيديوهات / بوستات / الجلسات) */
 .tp-tabs{display:flex;gap:.4rem;overflow-x:auto;scrollbar-width:none;margin-top:1rem;padding-bottom:.2rem;position:sticky;top:env(safe-area-inset-top,0px);background:var(--tp-bg);z-index:5;padding-top:.5rem}
 .tp-tabs::-webkit-scrollbar{display:none}
 .tp-tab{flex:0 0 auto;display:inline-flex;align-items:center;gap:.35rem;min-height:42px;padding:.35rem 1rem;border-radius:999px;border:1.5px solid var(--tp-line);background:var(--tp-card);color:var(--tp-ink);text-decoration:none;font-weight:700}

@@ -1,5 +1,199 @@
 [
   {
+    "slug": "trust-again-after-toxic-relationship",
+    "category": "resilience-recovery",
+    "title": "بعد علاقة مؤذية: إزاي أرجع أثق في الناس تاني؟",
+    "description": "خرجت من علاقة مؤذية ومبقتش قادر تثق في حد؟ ده رد فعل طبيعي ومفهوم. اعرف ليه بيحصل، وإزاي ترجع تثق في الناس وفي نفسك خطوة بخطوة، وامتى تطلب مساعدة.",
+    "summary": "إنك تبقى حذر ومش قادر تثق في الناس بعد علاقة مؤذية رد فعل طبيعي ومفهوم، وبحث اتنشر سنة 2025 لقى إن الحساسية للخيانة بتفضل أعلى عند الستات اللي عدّوا بعنف من شريك. الثقة بترجع بالتدريج: تبدأ بثقتك في إحساسك، وتدّي الناس ثقة صغيرة على قد اللي بيثبتوه، وتحط حدود واضحة، ولو الخوف معطّل حياتك المتخصص يقدر يساعدك.",
+    "refs": [
+      {
+        "title": "Cleveland Clinic — How To Work Through Your Trust Issues (2024)",
+        "url": "https://health.clevelandclinic.org/trust-issues"
+      },
+      {
+        "title": "The National Domestic Violence Hotline — Ways in Which Abuse and Domestic Violence Changes You",
+        "url": "https://www.thehotline.org/resources/ways-in-which-abuse-and-domestic-violence-changes-you/"
+      },
+      {
+        "title": "Simply Psychology (2025) — Survivors of Partner Violence Face Heightened Sensitivity to Betrayal (summary of Melin & Salkovskis 2025, Psychology and Psychotherapy: Theory, Research and Practice)",
+        "url": "https://www.simplypsychology.org/survivors-of-partner-violence-face-heightened-sensitivity-to-betrayal.html"
+      },
+      {
+        "title": "RAINN — Redefining Resilience, Lesson 6: Creating and Maintaining Trust in Relationships (2025)",
+        "url": "https://rainn.org/2025/05/19/redefining-resilience-lesson-6-creating-and-maintaining-trust-in-relationships/"
+      }
+    ],
+    "minutes": 6,
+    "date": "2026-12-14",
+    "reviewed_on": "2026-12-14",
+    "image": "art-trust-again-after-toxic-relationship",
+    "image_alt": "رسم لست واقفة لوحدها ورا حيطة طوب صغيرة ودراعاتها متكتفة، وفوقها علامة استفهام، وفي الناحية التانية اتنين قاعدين على ترابيزة بيشاوروا لها"
+  },
+  {
+    "slug": "comparing-yourself-to-others",
+    "category": "personality-behavior",
+    "title": "بقارن نفسي بالناس طول الوقت: ليه بعمل كده وإزاي أبطّل؟",
+    "description": "مقارنة نفسك بالناس طبيعية، بس لما تبقى طول الوقت بتسرق راحتك. اعرف ليه بنقارن، وإزاي السوشيال ميديا بتكبّرها، و8 خطوات عملية تخففها بيها.",
+    "summary": "مقارنة نفسك بالناس حاجة طبيعية عند كل البشر، وممكن تفيدك لو خلتك تتعلم. بتبقى مؤذية لما تقارن حياتك كلها بأحلى لقطات غيرك وتقول لنفسك كلام قاسي بعدها، والسوشيال ميديا بتزوّدها. تقدر تخففها لما تعرف إمتى بتحصل، وتنضّف الفيد، وتقارن نفسك بنفسك، وتتمرّن على الامتنان والعلاقات الحقيقية.",
+    "refs": [
+      {
+        "title": "Mental Health America — Why do I compare myself to others online?",
+        "url": "https://mhanational.org/resources/why-do-i-compare-myself-to-others-online/"
+      },
+      {
+        "title": "Australian Psychological Society — APS in Financial Review on how to stop comparing yourself with others (2025)",
+        "url": "https://psychology.org.au/Insights/APS-in-Financial-Review-on-how-to-stop-comparing-y"
+      },
+      {
+        "title": "McComb, Vanman & Tobin (2023). A meta-analysis of the effects of social media exposure to upward comparison targets on self-evaluations and emotions. Media Psychology",
+        "url": "https://doi.org/10.1080/15213269.2023.2180647"
+      },
+      {
+        "title": "Gerber, Wheeler & Suls (2018). A social comparison theory meta-analysis 60+ years on. Psychological Bulletin 144(2)",
+        "url": "https://researchers.mq.edu.au/en/publications/a-social-comparison-theory-meta-analysis-60-years-on/"
+      }
+    ],
+    "minutes": 6,
+    "date": "2026-12-14",
+    "reviewed_on": "2026-12-14",
+    "image": "art-comparing-yourself-to-others",
+    "image_alt": "رسم لبنت بشعرها الطويل قاعدة على السرير بالليل ماسكة الموبايل وزعلانة، وفوقها فقاعات فيها كاس وقلب ونجمة من حياة الناس، والقمر باين من الشباك"
+  },
+  {
+    "slug": "stubborn-teenager-talk-without-fighting",
+    "category": "relationships-family",
+    "title": "ابني المراهق عنيد: إزاي أتكلم معاه من غير خناق؟",
+    "description": "ابنك المراهق عنيد وكل كلمة بينكم بتقلب خناقة؟ اعرف ليه ده بيحصل في السن ده، و٦ خطوات عملية تتكلم بيها معاه من غير خناق، وامتى تطلب مساعدة متخصص.",
+    "summary": "العناد والخناق في سن المراهقة كتير بيبقوا جزء من احتياج المراهق إنه يستقل ويثبت إنه كبر، ومن إن جزء التحكم في النفس في مخه لسه بيكمّل نضجه. أكتر حاجة بتفرق إنك تسمع أكتر ما تحاضر، تختار معاركك، وتتفقوا على قواعد وعواقب واضحة في وقت هادي. ولو فيه عنف، أو انعزال طويل، أو علامات اكتئاب أو تعاطي، اطلب مساعدة متخصص.",
+    "refs": [
+      {
+        "title": "UNICEF مصر — تربية المراهقين من سن 13-18 سنة",
+        "url": "https://www.unicef.org/egypt/ar/raising-teenagers"
+      },
+      {
+        "title": "NHS — Teen aggression and arguments",
+        "url": "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/teen-aggression-and-arguments/"
+      },
+      {
+        "title": "NHS — Talk to your teenager",
+        "url": "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/talk-to-your-teenager/"
+      },
+      {
+        "title": "American Academy of Pediatrics (HealthyChildren.org) — How to Communicate With and Listen to Your Teen: 3 Key Tips (2024)",
+        "url": "https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/how-to-communicate-with-a-teenager.aspx"
+      }
+    ],
+    "minutes": 5,
+    "date": "2026-12-11",
+    "reviewed_on": "2026-12-11",
+    "image": "art-stubborn-teenager-talk-without-fighting",
+    "image_alt": "رسم لأم بشعرها الطويل واقفة على باب أوضة ابنها المراهق بالليل متضايقة، وهو قاعد على السرير ماسك الموبايل، وبينهم فقاعة فيها خطوط متلخبطة، والقمر باين من الشباك"
+  },
+  {
+    "slug": "postpartum-depression",
+    "category": "anxiety-mental-health",
+    "title": "اكتئاب ما بعد الولادة: أعرف منين إنه مش مجرد تعب وزعل؟",
+    "description": "اكتئاب ما بعد الولادة مش دلع ولا قلة إيمان: الفرق بينه وبين كآبة أول أيام، علاماته، إزاي الزوج والأهل يساعدوا، وامتى تطلبي مساعدة متخصص فورًا.",
+    "summary": "الزعل والقلق في أول أيام بعد الولادة شائعين وغالبًا بيروحوا خلال أسبوعين. لكن لو المزاج الواطي وفقدان الاستمتاع والإحساس بالذنب استمروا أكتر من كده، أو بدأوا في أي وقت لحد سنة بعد الولادة، ده ممكن يكون اكتئاب ما بعد الولادة: حالة شائعة بتتعالج، ومش ضعف ولا تقصير. ولو فيه أفكار عن إيذاء النفس أو البيبي، المساعدة لازم تبقى فورًا.",
+    "refs": [
+      {
+        "title": "NHS — Postnatal depression (آخر مراجعة 18 مارس 2026)",
+        "url": "https://www.nhs.uk/mental-health/conditions/postnatal-depression/"
+      },
+      {
+        "title": "Mayo Clinic بالعربي — اكتئاب ما بعد الولادة: الأعراض والأسباب (7 أكتوبر 2026)",
+        "url": "https://www.mayoclinic.org/ar/diseases-conditions/postpartum-depression/symptoms-causes/syc-20376617"
+      },
+      {
+        "title": "اليونيسف — ما هو اكتئاب ما بعد الولادة؟ (مقابلة مع د. أليسون ستيوبي)",
+        "url": "https://www.unicef.org/parenting/ar/%D9%85%D8%A7-%D9%87%D9%88-%D8%A7%D9%83%D8%AA%D8%A6%D8%A7%D8%A8-%D9%85%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9%D8%9F/%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D9%84%D9%8A%D8%A9"
+      }
+    ],
+    "minutes": 6,
+    "date": "2026-12-10",
+    "reviewed_on": "2026-12-10",
+    "image": "art-postpartum-depression",
+    "image_alt": "رسم لأم شابة تعبانة قاعدة على الكنبة بالليل شايلة البيبي، وفوقها سحابة رمادي بتمطر، والقمر باين من الشباك"
+  },
+  {
+    "slug": "online-therapy-vs-in-person",
+    "category": "research-education",
+    "title": "العلاج النفسي أونلاين: بيفيد زي الجلسة وش لوش؟",
+    "description": "العلاج النفسي أونلاين بيفيد زي الجلسة وش لوش؟ الأبحاث بتقول إن أثره متقارب في مشاكل كتير. اعرف الفرق الحقيقي، إزاي تستفيد منه، وامتى الأحسن تروح بنفسك.",
+    "summary": "أيوه، في مشاكل نفسية شائعة كتير الأبحاث بتقول إن العلاج أونلاين بإشراف معالج بيجيب نتايج قريبة جدًا من الجلسة وش لوش، والعلاقة مع المعالج بتبقى شبهها. بس لسه مااتدرسش كفاية في الحالات الشديدة والمعقدة، ونجاحه بيعتمد على حاجات عملية زي مكان خاص ونت ثابت ومعالج مرخّص.",
+    "refs": [
+      {
+        "title": "Carlbring et al. (2018). Internet-based vs. face-to-face cognitive behavior therapy for psychiatric and somatic disorders: an updated systematic review and meta-analysis. Cognitive Behaviour Therapy 47(1):1–18. DOI 10.1080/16506073.2017.1401115",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29215315/"
+      },
+      {
+        "title": "Thomas et al. (2021). Review of the current empirical literature on using videoconferencing to deliver individual psychotherapies to adults with mental health problems. Psychology and Psychotherapy 94(3):854–883. DOI 10.1111/papt.12332",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8451850/"
+      },
+      {
+        "title": "American Psychological Association (2015). What you need to know before choosing online therapy",
+        "url": "https://www.apa.org/topics/psychotherapy/online-therapy"
+      },
+      {
+        "title": "BACP (2020). Online counselling: how to make the most out of a session with your therapist",
+        "url": "https://bacp.co.uk/news/news-from-bacp/2020/9-june-online-counselling-how-to-make-the-most-out-of-a-session-with-your-therapist"
+      }
+    ],
+    "minutes": 5,
+    "date": "2026-12-08",
+    "reviewed_on": "2026-12-08",
+    "image": "art-online-therapy-vs-in-person",
+    "image_alt": "رسم لست قاعدة في أوضة مقفولة لابسة سماعة وبتتكلم بالفيديو مع معالج على شاشة اللابتوب، وجنبها زرعة وفوقها فقاعة فيها قلب"
+  },
+  {
+    "slug": "exam-anxiety-thanaweya",
+    "category": "anxiety-mental-health",
+    "title": "قلق الامتحانات والثانوية العامة: أعمل إيه لما أتوتر قبل الامتحان؟",
+    "description": "قلق الامتحانات والثانوية العامة: إزاي تعرف إن التوتر زاد عن حده، وخطوات عملية للطالب والأهل قبل الامتحان ويومه، وامتى تكلم متخصص.",
+    "summary": "التوتر قبل الامتحان رد فعل طبيعي، وشوية منه ممكن يساعدك تركّز. المشكلة لما يزيد لدرجة إنه يمنعك تذاكر أو تنام أو تفتكر اللي ذاكرته. النوم الكافي، المذاكرة بجدول مع راحات، التنفس البطيء، وبيت ما يزوّدش الضغط بيفرقوا كتير؛ ولو القلق شديد ومستمر ومأثر على الحياة اليومية، كلّم متخصص.",
+    "refs": [
+      {
+        "title": "NHS (2023). Help your child beat exam stress",
+        "url": "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/help-your-child-beat-exam-stress/"
+      },
+      {
+        "title": "Cleveland Clinic (2023). How To Help Your Child Overcome Test Anxiety",
+        "url": "https://health.clevelandclinic.org/9-ways-to-help-your-child-overcome-test-anxiety"
+      }
+    ],
+    "minutes": 5,
+    "date": "2026-12-08",
+    "reviewed_on": "2026-12-08",
+    "image": "art-exam-anxiety-thanaweya",
+    "image_alt": "رسم لطالبة قاعدة على مكتب بالليل قدام ورق المذاكرة، قلقانة، وفوق راسها خطوط حمرا متلخبطة وساعة على الحيطة"
+  },
+  {
+    "slug": "quick-temper-anger",
+    "category": "personality-behavior",
+    "title": "العصبية الزيادة: ليه بتعصّب من أقل حاجة وإزاي أهدى؟",
+    "description": "العصبية الزيادة مش عيب في شخصيتك: اعرف ليه بتتعصّب من أقل حاجة، وإيه اللي بيحصل في جسمك، و٨ خطوات عملية تهدّي بيها قبل ما تندم.",
+    "summary": "الغضب شعور طبيعي، لكن العصبية من أقل حاجة غالبًا وراها ضغط متراكم، وإحساس بالظلم، وطريقة تفكير بتكبّر الموقف. تقدر تتحكم فيه لما تاخد بالك من علامات جسمك بدري، وتستنى قبل ما تتكلم، وتاخد وقت مستقطع، وتتكلم بـ«أنا». ولو الغضب خارج عن السيطرة أو بيأذي حد، كلّم متخصص.",
+    "refs": [
+      {
+        "title": "American Psychological Association (2023). Control anger before it controls you",
+        "url": "https://www.apa.org/topics/anger/control"
+      },
+      {
+        "title": "Mayo Clinic (2024). Anger management: 10 tips to tame your temper",
+        "url": "https://www.mayoclinic.org/healthy-lifestyle/adult-health/in-depth/anger-management/art-20045434"
+      },
+      {
+        "title": "NHS (2026). Get help with anger",
+        "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anger/"
+      }
+    ],
+    "minutes": 5,
+    "date": "2026-12-07",
+    "reviewed_on": "2026-12-07",
+    "image": "art-quick-temper-anger",
+    "image_alt": "رسم لراجل راجع البيت تعبان وفوق راسه خطوط حمرا متلخبطة، ولعب أطفال متبعترة على الأرض"
+  },
+  {
     "slug": "build-resilience",
     "category": "resilience-recovery",
     "title": "المرونة النفسية: إزاي أبنيها وأقوم بعد الضربات؟",
