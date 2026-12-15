@@ -17,6 +17,8 @@ import json
 import os
 import re
 
+import identity_ld
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://drmilladmikhail.com"
 PERSON_ID = f"{SITE}/#person"
@@ -29,9 +31,12 @@ WES = "https://www.credly.com/badges/5a6796c0-5e1a-4ad5-b1af-fb64254e81cf/public
 YOUTUBE = "https://www.youtube.com/@DrMilladMikhail"
 LINKEDIN = "https://www.linkedin.com/in/dr-millad-mikhail-a57b0b215"
 BLOG = "https://blog.drmilladmikhail.com/"
+SCHOLAR = "https://scholar.google.com/citations?user=UqHInq0AAAAJ"
+GOODREADS = "https://www.goodreads.com/author/show/73331777.Dr_Millad_Mikhail"
 BOOK_AR = "https://www.amazon.com/dp/B0HPNCYWWS"
 BOOK_EN = "https://www.amazon.com/dp/B0HPRPSPWF"
-ABOUT_UPDATED = "2026-12-14"  # profile pages: all six books added
+OG_PHOTO = f"{SITE}/assets/og/about.jpg"  # share card with his official photo
+ABOUT_UPDATED = "2026-12-15"  # profile pages: official photo added (books added 2026-12-14)
 
 SCU = {"@type": "CollegeOrUniversity", "name": "Suez Canal University", "alternateName": "جامعة قناة السويس"}
 TANTA = {"@type": "CollegeOrUniversity", "name": "Tanta University", "alternateName": "جامعة طنطا"}
@@ -86,7 +91,7 @@ def crumbs(items):
 def person_core(extra=None):
     d = {"@type": "Person", "@id": PERSON_ID, "name": "Dr. Millad Mikhail",
          "alternateName": ["د. ميلاد ميخائيل", "Millad Mikhail", "ميلاد منير ميخائيل", "د. ميلاد منير"],
-         "url": f"{SITE}/", "image": f"{SITE}/assets/millad.jpg",
+         "url": f"{SITE}/", "image": dict(identity_ld.PHOTO),
          "sameAs": [YOUTUBE, LINKEDIN, ORCID, BLOG, WES]}
     d.update(extra or {})
     return d
@@ -117,7 +122,7 @@ def about_page(ba, page, write):
   <section class="section">
     <div class="wrap narrow id-page">
       <div class="id-card">
-        <picture><source srcset="/assets/millad-cut.webp" type="image/webp"><img src="/assets/millad.jpg" width="160" height="160" alt="د. ميلاد ميخائيل" loading="eager"></picture>
+        <picture><source srcset="/assets/millad-mikhail-photo.webp" type="image/webp"><img src="/assets/millad-mikhail-photo.jpg" width="160" height="160" alt="صورة د. ميلاد ميخائيل (Dr. Millad Mikhail)" loading="eager"></picture>
         <div>
           <p class="id-name">{NAME_AR} <span lang="en" dir="ltr">· {NAME_EN}</span></p>
           <p>{TITLE_AR}. يُعرف أيضاً باسم «د. ميلاد منير».</p>
@@ -170,10 +175,12 @@ def about_page(ba, page, write):
         <li><a href="{YOUTUBE}" rel="me noopener" target="_blank">قناة «جلسة شيزلونج» على يوتيوب</a></li>
         <li><a href="{LINKEDIN}" rel="me noopener" target="_blank">LinkedIn</a></li>
         <li><a href="{ORCID}" rel="me noopener" target="_blank">ORCID (الهوية البحثية)</a></li>
+        <li><a href="{SCHOLAR}" rel="me noopener" target="_blank">Google Scholar</a></li>
+        <li><a href="{GOODREADS}" rel="me noopener" target="_blank">صفحة الكاتب على Goodreads</a></li>
         <li><a href="{BLOG}" rel="me noopener" target="_blank">مدونة «راحة البال»</a></li>
         <li><a href="/en/about/" hreflang="en" lang="en">About Dr. Millad Mikhail (English)</a></li>
       </ul>
-      <p class="id-updated">آخر تحديث للصفحة: <time datetime="{ABOUT_UPDATED}">14 ديسمبر 2026</time></p>
+      <p class="id-updated">آخر تحديث للصفحة: <time datetime="{ABOUT_UPDATED}">15 ديسمبر 2026</time></p>
     </div>
   </section>'''
     ld = page_ld("ProfilePage", url, "عن د. ميلاد ميخائيل", desc, cld, {
@@ -183,7 +190,9 @@ def about_page(ba, page, write):
                                    "memberOf": {"@type": "Organization", "name": "American Psychological Association", "alternateName": "APA"}})})
     import books_ld
     ld["@graph"] += books_ld.books({"@id": PERSON_ID})
-    html_ = page("about", "نبذة وسيرة مهنية · " + TITLE_AR, desc, body, ld)
+    html_ = page("about", "نبذة وسيرة مهنية · " + TITLE_AR, desc, body, ld, og=OG_PHOTO)
+    html_ = re.sub(r'<meta property="og:image:alt" content="[^"]*">',
+                   '<meta property="og:image:alt" content="صورة د. ميلاد ميخائيل (Dr. Millad Mikhail)">', html_, count=1)
     html_ = html_.replace('<link rel="canonical"', f'<link rel="alternate" hreflang="ar" href="{url}">\n<link rel="alternate" hreflang="en" href="{SITE}/en/about/">\n<link rel="canonical"', 1)
     write("about", html_)
 
@@ -337,11 +346,14 @@ def en_about_page():
 <meta property="og:url" content="{url}">
 <meta property="og:title" content="About Dr. Millad Mikhail, PhD">
 <meta property="og:description" content="{esc(desc)}">
-<meta property="og:image" content="{SITE}/assets/og/home.jpg">
+<meta property="og:image" content="{OG_PHOTO}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Photo of Dr. Millad Mikhail">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="About Dr. Millad Mikhail, PhD">
 <meta name="twitter:description" content="{esc(desc)}">
-<meta name="twitter:image" content="{SITE}/assets/og/home.jpg">
+<meta name="twitter:image" content="{OG_PHOTO}">
 <meta name="theme-color" content="#2f6f62">
 {head_links}
 <script type="application/ld+json">
@@ -361,7 +373,7 @@ def en_about_page():
   <section class="section">
     <div class="wrap narrow id-page">
       <div class="id-card">
-        <picture><source srcset="/assets/millad-cut.webp" type="image/webp"><img src="/assets/millad.jpg" width="160" height="160" alt="Dr. Millad Mikhail" loading="eager"></picture>
+        <picture><source srcset="/assets/millad-mikhail-photo.webp" type="image/webp"><img src="/assets/millad-mikhail-photo.jpg" width="160" height="160" alt="Photo of Dr. Millad Mikhail" loading="eager"></picture>
         <div>
           <p class="id-name">Dr. Millad Mikhail, PhD <span lang="ar" dir="rtl">· د. ميلاد ميخائيل</span></p>
           <p>Also known in Arabic media as <span lang="ar" dir="rtl">د. ميلاد منير</span> (Dr. Milad Mounir).</p>
@@ -393,9 +405,11 @@ def en_about_page():
         <li><a href="{YOUTUBE}" rel="me noopener" target="_blank">YouTube (Arabic)</a></li>
         <li><a href="{LINKEDIN}" rel="me noopener" target="_blank">LinkedIn</a></li>
         <li><a href="{WES}" rel="me noopener" target="_blank">WES credential badge</a></li>
+        <li><a href="{SCHOLAR}" rel="me noopener" target="_blank">Google Scholar</a></li>
+        <li><a href="{GOODREADS}" rel="me noopener" target="_blank">Goodreads author page</a></li>
         <li><a href="/about/" hreflang="ar" lang="ar">عن د. ميلاد ميخائيل (العربية)</a></li>
       </ul>
-      <p class="id-updated">Last updated: <time datetime="{ABOUT_UPDATED}">December 14, 2026</time></p>
+      <p class="id-updated">Last updated: <time datetime="{ABOUT_UPDATED}">December 15, 2026</time></p>
     </div>
   </section>
 </main>
