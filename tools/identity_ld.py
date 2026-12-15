@@ -7,6 +7,7 @@ agree with each other, so search engines and AI search merge them into one entit
 
   * url        -> the profile page /about/ (Google's advice for author.url)
   * sameAs     -> the same verified list of official profiles everywhere
+  * image      -> his official photo (PHOTO), the same everywhere
   * full descriptions also get the same alternateName list (his old names),
     givenName/familyName, honorificPrefix, identifier (ORCID) and knowsAbout.
 
@@ -28,7 +29,20 @@ SAME_AS = [
     "https://blog.drmilladmikhail.com/",
     "https://orcid.org/0009-0002-9254-367X",
     "https://www.credly.com/badges/5a6796c0-5e1a-4ad5-b1af-fb64254e81cf/public_url",
+    "https://www.goodreads.com/author/show/73331777.Dr_Millad_Mikhail",
+    "https://scholar.google.com/citations?user=UqHInq0AAAAJ",
 ]
+# His official photo (2026-12-15, his ask: the photo Google and AI tools show for him).
+# Same graduation photo as on Google Scholar, Goodreads and Amazon Author Central.
+PHOTO = {
+    "@type": "ImageObject",
+    "@id": SITE + "/#photo",
+    "url": SITE + "/assets/millad-mikhail-photo.jpg",
+    "contentUrl": SITE + "/assets/millad-mikhail-photo.jpg",
+    "width": 1200,
+    "height": 1200,
+    "caption": "Dr. Millad Mikhail (د. ميلاد ميخائيل)",
+}
 ALT_NAMES = [
     "د. ميلاد ميخائيل", "دكتور ميلاد ميخائيل", "Millad Mikhail", "Milad Mikhail", "DR. Millad Mikhail",
     "Millad Mounir Mikhail", "Milad Mounir Mikhail", "Dr. Milad Mounir", "Milad Mounir",
@@ -71,6 +85,7 @@ def _fix(o):
         if set(o) - SHORT_KEYS:  # a full description, not just a reference
             o["sameAs"] = list(SAME_AS)
             o["alternateName"] = _merge_alt(o.get("alternateName"))
+            o["image"] = dict(PHOTO)
             for k, v in COMMON.items():
                 o.setdefault(k, v)
     return o
