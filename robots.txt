@@ -5,15 +5,27 @@
 User-agent: Googlebot
 Allow: /
 Disallow: /gifts/
+Disallow: /articles/content/
+Disallow: /en/articles/content/
+Disallow: /content/
+Disallow: /tools/
 
 User-agent: Bingbot
 Allow: /
 Disallow: /gifts/
+Disallow: /articles/content/
+Disallow: /en/articles/content/
+Disallow: /content/
+Disallow: /tools/
 
 # ChatGPT Search (shows and links pages in ChatGPT answers)
 User-agent: OAI-SearchBot
 Allow: /
 Disallow: /gifts/
+Disallow: /articles/content/
+Disallow: /en/articles/content/
+Disallow: /content/
+Disallow: /tools/
 
 # OpenAI's training crawler: not allowed to use the site's content to train models (his decision, 2026-11-11).
 # This does NOT affect ChatGPT Search (OAI-SearchBot above) or answers that link to the site.
@@ -23,5 +35,9 @@ Disallow: /
 User-agent: *
 Allow: /
 Disallow: /gifts/
+Disallow: /articles/content/
+Disallow: /en/articles/content/
+Disallow: /content/
+Disallow: /tools/
 
 Sitemap: https://drmilladmikhail.com/sitemap.xml

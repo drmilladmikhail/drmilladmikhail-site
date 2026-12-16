@@ -121,22 +121,35 @@ def page(d):
 <p class="tp-muted tp-small">الجلسات سرّية. بياناتك بتتستخدم للحجز والتواصل بس.</p>
 </section>'''
 
+    title_tag = f'{name} — {d.get("title", "معالج نفسي")} | جلسات نفسية أونلاين'
+    person_ld = ""
+    if not d.get("preview", True):
+        person_obj = {"@context": "https://schema.org", "@type": "Person", "name": name,
+                      "jobTitle": d.get("title", "معالج نفسي"), "url": url}
+        if slug == "millad-mikhail":
+            person_obj["@id"] = f"{SITE}/#person"
+        if specs:
+            person_obj["knowsAbout"] = specs
+        if photo:
+            person_obj["image"] = photo if photo.startswith("http") else SITE + photo
+        person_ld = ('<script type="application/ld+json">\n'
+                     + json.dumps(person_obj, ensure_ascii=False, indent=2) + '\n</script>\n')
     return f'''<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-{robots}<title>{e(name)} | {e(d.get("title", "معالج نفسي"))}</title>
+{robots}<title>{e(title_tag)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="{e(name)} | {e(d.get("title", "معالج نفسي"))}">
+<meta property="og:title" content="{e(title_tag)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{url}">
 {og_img}<meta name="twitter:card" content="{"summary_large_image" if og_img else "summary"}">
 <link rel="stylesheet" href="/assets/fonts.css">
 <link rel="stylesheet" href="/therapists/profile.css">
-</head>
+{person_ld}</head>
 <body class="tp">
 {preview}
 <nav class="tp-homebar" aria-label="الرجوع للموقع"><div class="tp-wrap"><a href="/">الصفحة الرئيسية</a></div></nav>

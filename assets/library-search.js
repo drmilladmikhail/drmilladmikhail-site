@@ -27,4 +27,8 @@
     out.textContent = words.length ? (shown ? shown + ' مقال مطابق' : 'مفيش مقال مطابق. جرّب كلمة تانية.') : '';
   }
   input.addEventListener('input', run);
+  try {
+    var q = new URLSearchParams(window.location.search).get('q');
+    if (q) { input.value = q; run(); }
+  } catch (e) {}
 })();

@@ -10,7 +10,7 @@ Key facts:
 - ORCID: 0009-0002-9254-367X
 - Topics: attachment styles, relationships, anxiety, meaning (logotherapy), self-esteem.
 
-## About
+## About & Interactive Tools
 - [Home (Arabic)](https://drmilladmikhail.com/): bio, credentials, theses, books, FAQ
 - [Home (English)](https://drmilladmikhail.com/en/): bio, credentials, theses, books, FAQ
 - [About / Professional biography (Arabic)](https://drmilladmikhail.com/about/): official profile page
@@ -18,6 +18,11 @@ Key facts:
 - [Academic qualifications](https://drmilladmikhail.com/about/qualifications/): degrees + WES evaluation
 - [Theses & research](https://drmilladmikhail.com/about/publications/): Ph.D. (2022) and master's (2018) theses, conference papers, ORCID
 - [Family & couples education](https://drmilladmikhail.com/family/): all relationship and marriage articles
+- [Interactive 3D Brain Explorer (الدماغ تحت المجهر 3D)](https://drmilladmikhail.com/brain-explorer/): interactive 3D Arabic neuroscience museum covering 15 brain structures, 6 psychological modes, neuron simulation, and quizzes
+- [Interactive Knowledge Graph (تصفّح شبكة المعرفة)](https://drmilladmikhail.com/explore/): visual constellation map connecting articles, feelings, exercises, and glossary terms
+- [Online Psychotherapy Sessions (جلسات نفسية أونلاين)](https://drmilladmikhail.com/sessions/): 1-hour online sessions in Arabic
+- [Myth vs Fact (خرافة أم حقيقة؟)](https://drmilladmikhail.com/myth-fact/): common mental health myths clarified scientifically
+- [RSS Feed (Arabic Articles)](https://drmilladmikhail.com/feed.xml)
 
 ## Articles (Arabic)
 - [بعد علاقة مؤذية: إزاي أرجع أثق في الناس تاني؟](https://drmilladmikhail.com/articles/trust-again-after-toxic-relationship/): خرجت من علاقة مؤذية ومبقتش قادر تثق في حد؟ ده رد فعل طبيعي ومفهوم. اعرف ليه بيحصل، وإزاي ترجع تثق في الناس وفي نفسك خطوة بخطوة، وامتى تطلب مساعدة.
@@ -87,6 +92,7 @@ Key facts:
 - [اختبار الرضا عن الحياة (SWLS): انت راضي عن حياتك قد إيه؟](https://drmilladmikhail.com/tests/life-satisfaction-swls/)
 - [اختبار الشخصية السريع (TIPI): 10 أسئلة عن شخصيتك](https://drmilladmikhail.com/tests/personality-tipi/)
 - [اختبار الضغط النفسي (K10): حالتك النفسية في آخر شهر](https://drmilladmikhail.com/tests/distress-k10/)
+- [اختبار الوحدة (3 أسئلة): قد إيه بتحس إنك لوحدك؟](https://drmilladmikhail.com/tests/loneliness-3item/)
 - [اختبار أثر الصدمة (PC-PTSD-5): حدث صعب لسه مأثر عليك؟](https://drmilladmikhail.com/tests/trauma-pc-ptsd5/)
 
 ## Books

@@ -60,6 +60,14 @@ FOOTER_DUP_RE = re.compile(
 PRIVATE_PAGES = {"saved", "my-space", os.path.join("newsletter", "thanks"), "therapists"}
 
 
+def ensure_rss_link(t):
+    """Advertise /feed.xml on Arabic pages so search engines and readers discover new articles automatically."""
+    if 'lang="ar"' not in t[:400] or "</head>" not in t or 'type="application/rss+xml"' in t.split("</head>", 1)[0]:
+        return t
+    link = '<link rel="alternate" type="application/rss+xml" title="مقالات د. ميلاد ميخائيل" href="https://drmilladmikhail.com/feed.xml">\n'
+    return t.replace("</head>", link + "</head>", 1)
+
+
 def ensure_robots_meta(t, rel_dir):
     if rel_dir in PRIVATE_PAGES and 'name="robots"' not in t:
         t = re.sub(r'(<meta name="viewport"[^>]*>)', r'\1\n<meta name="robots" content="noindex, follow">', t, count=1)
@@ -218,6 +226,7 @@ def main():
             t = identity_ld.apply_hub(t, os.path.relpath(dirpath, ROOT).replace(os.sep, '/'))
             t = FOOTER_DUP_RE.sub("", t)
             t = ensure_social(t)
+            t = ensure_rss_link(t)
             t = ensure_robots_meta(t, os.path.relpath(dirpath, ROOT))
             if TOKEN not in t:
                 i = t.rfind("</body>")
