@@ -215,9 +215,10 @@ def article_page(a, others):
                    "jobTitle": "Mental Health Educator / Author", "url": f"{SITE}/en/about/"},
         "publisher": {"@type": "Person", "@id": f"{SITE}/#person", "name": "Dr. Millad Mikhail"},
         "translationOfWork": {"@type": "Article", "url": ar_url, "inLanguage": "ar"},
-        "isBasedOn": {"@type": "Book", "name": "Why Do We Love What Hurts Us?", "url": BOOK_EN},
         "citation": [r["url"] for r in a["refs"]],
     }
+    if a.get("chapter"):  # only book-based articles are "based on" the book
+        ld["isBasedOn"] = {"@type": "Book", "name": "Why Do We Love What Hurts Us?", "url": BOOK_EN}
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE}/en/"},
         {"@type": "ListItem", "position": 2, "name": "Articles", "item": f"{SITE}/en/articles/"},

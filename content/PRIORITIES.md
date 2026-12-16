@@ -41,29 +41,27 @@ The ROADMAP "Next" list is empty: RAS, Mini-SPIN and ASRS were skipped for licen
 
 ## Glossary terms (add only if not already in /glossary/)
 
-1. التعلّق الخايف المتجنّب (fearful-avoidant attachment) — already prepared, waiting to be published
-2. الارتباط الصادم (trauma bonding)
-3. القصف بالحب (love bombing)
-4. فقدان الاستمتاع (anhedonia) — supports the depression page, the most-opened term this period
-5. التشخيص التفريقي (differential diagnosis) — supports the DSM-5-TR guide readers
-6. التنشيط السلوكي (behavioral activation) — supports the depression guide readers
-7. التعزيز المتقطع (intermittent reinforcement)
+1. الارتباط الصادم (trauma bonding)
+2. القصف بالحب (love bombing)
+3. فقدان الاستمتاع (anhedonia) — supports the depression page, the most-opened term this period
+4. التشخيص التفريقي (differential diagnosis) — supports the DSM-5-TR guide readers
+5. التنشيط السلوكي (behavioral activation) — supports the depression guide readers
+6. التعزيز المتقطع (intermittent reinforcement)
 
 ## Worksheet topics
 
 Worksheets moved up to the top three pages, so this is worth keeping monthly.
-1. خريطة علاقاتي اللي فاتت (map of past relationships, book ch. 1) — already prepared, waiting to be published
-2. متابعة خطة الشفاء ٢١ يوم (21-day healing tracker, ch. 6)
-3. رسايل البيت عن الحب (family messages about love, ch. 3)
-4. رسالة لحد فقدته (a gentle grief-writing sheet)
+1. متابعة خطة الشفاء ٢١ يوم (21-day healing tracker, ch. 6)
+2. رسايل البيت عن الحب (family messages about love, ch. 3)
+3. رسالة لحد فقدته (a gentle grief-writing sheet)
 
 ## English translations — order
 
-1. sadness-vs-depression
-2. grief-after-losing-loved-one
-3. why-is-it-hard-to-leave
-4. emotionally-abusive-partner
-(Several adaptations are already prepared and waiting to be published; publish those before translating more.)
+The 16 prepared adaptations were published on 2026-12-16. Check en/articles/articles.json first, then:
+1. emotionally-abusive-partner
+2. perfectionism-never-good-enough
+3. social-anxiety-nervous-around-people
+4. does-therapy-work
 
 ## Videos on the home page
 
