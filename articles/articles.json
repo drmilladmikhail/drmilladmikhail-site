@@ -1,5 +1,35 @@
 [
   {
+    "slug": "build-self-confidence",
+    "title": "معنديش ثقة في نفسي: إزاي أبنيها بخطوات صغيرة؟",
+    "description": "معنديش ثقة في نفسي، أعمل إيه؟ اعرف ليه الثقة بالنفس بتقل، وليه الهروب بيزوّد المشكلة، وإزاي تبنيها بخطوات صغيرة وتمرين «سلّم الثقة» لمدة أسبوع.",
+    "date": "2026-12-16",
+    "category": "personality-behavior",
+    "summary": "الثقة بالنفس بتتبني بالتجربة، مش بتستناها عشان تبدأ. اختار حاجة واحدة محددة بتتجنبها، قسّمها درجات صغيرة، وابدأ بدرجة فيها شوية تحدي وكررها. وخلّي كلامك لنفسك زي كلامك لصاحبك، ولو قلة الثقة بتوقف حياتك، كلّم متخصص.",
+    "refs": [
+      {
+        "title": "NHS: Raising low self-esteem",
+        "url": "https://www.nhs.uk/mental-health/self-help/tips-and-support/raise-low-self-esteem/"
+      },
+      {
+        "title": "HSE (Ireland): Building your self-esteem and self-confidence (2025)",
+        "url": "https://www.hse.ie/mental-health/self-help/guides/building-self-confidence-self-esteem/"
+      },
+      {
+        "title": "Mayo Clinic: Self-esteem: Take steps to feel better about yourself (2025)",
+        "url": "https://www.mayoclinic.org/healthy-lifestyle/adult-health/in-depth/self-esteem/art-20045374"
+      },
+      {
+        "title": "Usher et al. (2023). Supporting Self-Efficacy Development From Primary School to the Professions: A Guide for Educators. Theory Into Practice, 62(3), 266-278",
+        "url": "https://doi.org/10.1080/00405841.2023.2226559"
+      }
+    ],
+    "reviewed_on": "2026-12-16",
+    "minutes": 6,
+    "image": "art-build-self-confidence",
+    "image_alt": "رسم لشاب واقف متردد قدام سلم من خمس درجات، وفوقه علامة استفهام، وعلى آخر درجة علم"
+  },
+  {
     "slug": "trust-again-after-toxic-relationship",
     "category": "resilience-recovery",
     "title": "بعد علاقة مؤذية: إزاي أرجع أثق في الناس تاني؟",
