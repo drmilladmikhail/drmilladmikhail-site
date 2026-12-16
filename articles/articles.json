@@ -1,5 +1,39 @@
 [
   {
+    "slug": "child-phone-gaming-limits",
+    "category": "relationships-family",
+    "title": "ابني مدمن موبايل وألعاب: أحط له حدود إزاي من غير خناق؟",
+    "description": "ابني مدمن موبايل وألعاب: إزاي تعرف الفرق بين حب اللعب والمشكلة الحقيقية، وكام ساعة تناسب سنه، وخطوات عملية تحط بيها حدود من غير خناق كل يوم.",
+    "summary": "في الغالب ابنك مش «مدمن» بالمعنى الطبي، بس محتاج حدود واضحة. اتفقوا وقت الهدوء على قواعد قليلة: امتى وفين وقد إيه، وابدأ بالأكل وأوضة النوم وآخر ساعة قبل النوم من غير شاشات. ولو اللعب بيأثر بوضوح على نومه أو دراسته أو علاقاته رغم الحدود، كلّم متخصص.",
+    "refs": [
+      {
+        "title": "World Health Organization — Gaming disorder (Frequently asked questions)",
+        "url": "https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder"
+      },
+      {
+        "title": "مايو كلينك — وقت استخدام الشاشات لدى الأطفال: كيفية إرشاد طفلك (2026)",
+        "url": "https://www.mayoclinic.org/ar/healthy-lifestyle/childrens-health/in-depth/screen-time/art-20047952"
+      },
+      {
+        "title": "AAP, HealthyChildren.org — Kids & Screen Time: How to Use the 5 C's of Media Guidance (2026)",
+        "url": "https://www.healthychildren.org/English/family-life/Media/Pages/Kids-and-Screen-Time-How-to-Use-the-5-Cs-of-Media-Guidance.aspx"
+      },
+      {
+        "title": "AAP, HealthyChildren.org — Helping Kids Thrive in a Digital World: AAP Policy Explained (2026)",
+        "url": "https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-aap-policy-explained.aspx"
+      },
+      {
+        "title": "Musetti et al. (2025). Gaming disorder in the ICD-11: the state of the game. BMC Psychiatry, 25, 1114 (DOI 10.1186/s12888-025-07576-8)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12640003/"
+      }
+    ],
+    "minutes": 6,
+    "date": "2026-12-16",
+    "reviewed_on": "2026-12-16",
+    "image": "art-child-phone-gaming-limits",
+    "image_alt": "رسم لولد قاعد على الكنبة ماسك الموبايل وبيلعب بالليل، وأمه واقفة جنبه بتنده عليه وهي متضايقة"
+  },
+  {
     "slug": "build-self-confidence",
     "title": "معنديش ثقة في نفسي: إزاي أبنيها بخطوات صغيرة؟",
     "description": "معنديش ثقة في نفسي، أعمل إيه؟ اعرف ليه الثقة بالنفس بتقل، وليه الهروب بيزوّد المشكلة، وإزاي تبنيها بخطوات صغيرة وتمرين «سلّم الثقة» لمدة أسبوع.",
