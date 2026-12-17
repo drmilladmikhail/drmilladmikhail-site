@@ -6,66 +6,68 @@ this file before choosing a topic and prefer what ranks higher here — but only
 inside their own rules (articles still come from the book, tests only from
 validated scales in tests/ROADMAP.md, etc.).
 
-**Updated:** 2026-12-01
-**Data basis:** Cloudflare Web Analytics 2026-11-16 → 2026-12-01, compared with 2026-11-01 → 2026-11-16, + Google Search Console / Bing emails of the last 16 days.
-**Caution:** traffic is small and sampled (Cloudflare rounds to tens), and the previous period had a Facebook spike — treat these as signals, not firm conclusions.
+**Updated:** 2026-12-16
+**Data basis:** Cloudflare Web Analytics 2026-12-01 → 2026-12-16, compared with 2026-11-16 → 2026-12-01, + the Google Search Console emails of the last 16 days.
+**Caution:** traffic is small and sampled (Cloudflare rounds to tens). A page seen "a few times" is a hint, not proof.
 
 ## What visitors do (rankings only)
 
-- Traffic is **lower than the previous period** (the mid-November Facebook spike faded). Facebook (mostly the mobile app) is still the **#1 source**, direct/WhatsApp-style visits #2; Google and Bing now both send a small, steady share.
-- **Mobile is still the majority**; check every new page on a phone first.
-- Most visited after the home page: the **«شريكي محيّرني» partner series** (/partner/), the **researchers' library**, the **glossary hub**, the **3D brain explorer**, therapist profile pages, /questions/, /explore/.
-- Most-read single article: **«الحزن بعد وفاة حد بحبه»** (grief), then «الرضا عن الحياة» and «ليه صعب أسيب علاقة مؤذية؟».
-- Most-used tests: **TIPI (personality)**, then the stingy-partner check and GAD-7.
-- Interactive pages (brain explorer, explore map, game, calm, cinema/Shutter Island) get repeat interest — people like doing something, not only reading.
-- Topic groups by interest: (1) relationships / difficult partners (still the core), (2) grief & loss (new), (3) personality & self-understanding, (4) anxiety, (5) wellbeing / life satisfaction.
+- Visits are **lower than the previous period**, but people who come now open **more pages per visit**.
+- The **researchers' library (/research/library/) is now the #1 page**, ahead of the home page. The whole site peaked on 3–4 December, right when the two Arabic PDF references (DSM-5-TR guide, depression treatment guide) went live there, so they are the probable reason (the statistics do not prove it). The likely audience is students and practitioners; downloads themselves are not measured.
+- After the library: home page, **worksheets hub**, **tests hub**, brain explorer, /partner/, /questions/, relationship map (new), articles hub.
+- **The audience is wider in the Arab world**: Algeria, Lebanon, Morocco, Iraq, Libya and Saudi Arabia now appear clearly next to Egypt and the US. Keep the Egyptian voice, but explain very local words and give non-Egyptian help lines through /help-now/.
+- Facebook (mobile app) and direct/WhatsApp-style visits are close to each other as sources; Google is small in Cloudflare, but Search Console reported a new 28-day click record on 2 December.
+- **Mobile is about three quarters of visits.** Check every new page on a phone first.
+- Single articles are read a little each: narcissistic partner, four attachment styles, life satisfaction. No article stands out this period.
+- Topic groups by interest: (1) professional / study references, (2) practical tools (worksheets, tests, maps), (3) relationships & attachment, (4) depression, (5) wellbeing.
 
 ## Next article topics (from the book «ليه بنحب اللي بيوجعنا؟»)
 
-Ch. 4, 5 and 6 are now published (red flags, why it's hard to leave, first days after a breakup). Next:
-1. **Ch. 3 — جذورك**: how the family home and first heartbreak shape who we choose (links to /partner/ and the attachment test).
-2. **Ch. 7 — اختيار صح**: why a stable, secure partner can feel "boring" at first; green flags.
+Ch. 1, 2, 4, 5 and 6 already have articles. Next:
+1. **Ch. 3 — جذورك**: how the family home and first heartbreak shape who we choose (links to /partner/, the attachment test and the four attachment styles article).
+2. **Ch. 7 — اختيار صح**: green flags, and how to choose a secure partner (links to /relationship-map/).
 3. **Conclusion — عهد مع نفسي**: self-worth and a personal promise in love.
-4. **Ch. 6 follow-up — الفقد في الحب**: grieving a relationship that ended (bridges the most-read grief article and the breakup article; keep it about relationship loss).
-5. **Ch. 1 / Ch. 2 follow-ups** that deepen the repeating-pattern and attachment ideas.
-Every new relationship article should link to /partner/, «ليه بتختار نفس الشخص كل مرة؟» and «ليه صعب أسيب علاقة مؤذية؟».
+4. **Ch. 6 follow-up — الفقد في الحب**: grieving a relationship that ended.
+5. **Ch. 2 follow-up** on attachment in daily life.
+In the general editorial calendar, prefer rows that fit the study/reference interest first: «الاختبارات النفسية على النت: نصدقها لحد فين؟», then «أول جلسة علاج نفسي: بيحصل فيها إيه؟» and «دراسة أثبتت: إزاي تقرا خبر علمي».
+Every new article should end with one practical next step (a worksheet or a test), because those hubs are what visitors open.
 
-## Next self-tests (only from tests/ROADMAP.md, validated + free-use verified)
+## Next self-tests
 
-1. **Relationship Assessment Scale — RAS** (relationships remain the main interest).
-2. **Mini-SPIN (social anxiety, 3 items)** — pairs with the new social-anxiety article; safety: true.
-3. **Three-Item Loneliness Scale** — fits the grief/loss interest.
-4. **ASRS v1.1 Part A** — keep ROADMAP order if the tests task does not allow re-ordering.
-5. PC-PTSD-5 — pairs with the trauma article; gentle framing.
+The ROADMAP "Next" list is empty: RAS, Mini-SPIN and ASRS were skipped for licence reasons, so do not build them.
+1. First propose new public-domain / free-use candidates and verify the permission and exact items from the official source.
+2. Prefer, if a free-use scale can be verified: social support, then resilience, then relationship topics.
+3. Feature existing tests meanwhile: attachment-style, TIPI, WHO-5, life satisfaction, burnout.
 
 ## Glossary terms (add only if not already in /glossary/)
 
-1. الارتباط الصادم (trauma bonding) — the "hard to leave" article needs it
-2. القصف بالحب (love bombing) — the red-flags article needs it
-3. التعزيز المتقطع (intermittent reinforcement)
-4. فقدان الاستمتاع (anhedonia)
-5. الروابط المستمرة مع اللي فقدناه (continuing bonds) — supports the grief article
-6. الاعتمادية في العلاقات (codependency) — check it isn't already covered first
+1. الارتباط الصادم (trauma bonding)
+2. القصف بالحب (love bombing)
+3. فقدان الاستمتاع (anhedonia) — supports the depression page, the most-opened term this period
+4. التشخيص التفريقي (differential diagnosis) — supports the DSM-5-TR guide readers
+5. التنشيط السلوكي (behavioral activation) — supports the depression guide readers
+6. التعزيز المتقطع (intermittent reinforcement)
 
 ## Worksheet topics
 
-1. خريطة علاقاتي اللي فاتت (map of past relationships, book ch. 1)
-2. متابعة خطة الشفاء ٢١ يوم (21-day healing tracker, ch. 6)
-3. رسايل البيت عن الحب (family messages about love, ch. 3)
-4. رسالة لحد فقدته (a gentle grief-writing sheet; supports the grief article)
+Worksheets moved up to the top three pages, so this is worth keeping monthly.
+1. متابعة خطة الشفاء ٢١ يوم (21-day healing tracker, ch. 6)
+2. رسايل البيت عن الحب (family messages about love, ch. 3)
+3. رسالة لحد فقدته (a gentle grief-writing sheet)
 
 ## English translations — order
 
-1. sadness-vs-depression
-2. grief-after-losing-loved-one (most-read article this period)
-3. why-is-it-hard-to-leave
-4. emotionally-abusive-partner
+The 16 prepared adaptations were published on 2026-12-16. Check en/articles/articles.json first, then:
+1. emotionally-abusive-partner
+2. perfectionism-never-good-enough
+3. social-anxiety-nervous-around-people
+4. does-therapy-work
 
 ## Videos on the home page
 
-No change: /videos/ still gets almost no direct visits, so the data does not support re-ordering `featured` in assets/videos.json.
+No change: /videos/ gets very few direct visits, so the data does not support re-ordering `featured` in assets/videos.json.
 
 ## Small site changes made from this report
 
-- Glossary «الحِداد والحزن بعد الفقد» now points readers to the grief article; «الحزن» points to «الفرق بين الحزن والاكتئاب».
-- Search Console reported "Blocked by robots.txt" (2026-11-26): only /gifts/ is blocked, on purpose (private gift files). Nothing in the sitemap or in internal links is blocked — no fix needed.
+- The researchers' library now points visitors to the tests, the glossary and the worksheets under the two PDF guides.
+- /relationship-map/ was missing from sitemap.xml; added through tools/sitemap_policy.py so Google can find it.

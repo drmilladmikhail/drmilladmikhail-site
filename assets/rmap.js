@@ -190,7 +190,7 @@
         el('div', { class: 'rm-hero-art', html: HERO_ART }),
         el('p', { class: 'rm-kicker', text: 'خريطة العلاقة · اختبار التوافق للاتنين' }),
         el('h1', null, ['فين بتتفقوا؟', el('br'), 'وفين الألغام؟']),
-        el('p', { text: 'كل واحد يجاوب لوحده على ٢٧ موقف من الحياة اليومية، وبعدين تطلع لكم خريطة واضحة فيها نقط قوتكم، والخلافات المتوقعة، وإزاي تتكلموا فيها من غير خناق.' })
+        el('p', { text: 'كل واحد يجاوب لوحده على ٤٥ موقف من الحياة اليومية، وبعدين تطلع لكم خريطة واضحة فيها نقط قوتكم، والخلافات المتوقعة، وإزاي تتكلموا فيها من غير خناق.' })
       ]),
       el('ul', { class: 'rm-feats' }, [
         el('li', null, [
@@ -218,7 +218,7 @@
       el('div', { class: 'rm-dock' }, [
         el('button', { class: 'rm-btn rm-primary', type: 'button', onclick: nameView }, ['ابدأ واعمل كود دعوة', icon('next')]),
         el('button', { class: 'rm-btn rm-ghost', type: 'button', text: 'معايا كود من شريكي', onclick: function () { joinView(''); } }),
-        el('p', { class: 'rm-small rm-muted rm-center', style: 'margin:0', text: 'حوالي ١٢ دقيقة لكل واحد. أداة للحوار والوعي، مش تشخيص ولا بديل عن العلاج.' })
+        el('p', { class: 'rm-small rm-muted rm-center', style: 'margin:0', text: 'حوالي ٢٠ دقيقة لكل واحد. أداة للحوار والوعي، مش تشخيص ولا بديل عن العلاج.' })
       ])
     ], { wide: true });
   }
@@ -252,6 +252,7 @@
     } }, [
       el('h1', { class: 'rm-h1', text: 'قبل ما نبدأ' }),
       el('p', { class: 'rm-muted', style: 'margin:0', text: 'هنعمل كود دعوة خاص بيكم انتو الاتنين، وكل واحد هيدخل برابطه الخاص.' }),
+      el('p', { class: 'rm-small', role: 'note', style: 'margin:0;font-weight:600;line-height:1.8', text: 'لو إنت أو شريكك عملتوا كود قبل كده، متعملش كود جديد. افتح رابطك الخاص، أو ادخل بكود شريكك.' }),
       inp, err, btn
     ]);
     show([topBack(home), form]);
@@ -499,6 +500,10 @@
     var busy = false, timer = null, lastSceneIdx = -1;
     var total = ITEMS.length;
 
+    /* questions may be added while someone is mid-way: never skip an unanswered one */
+    var first = ITEMS.findIndex(function (x) { var a = answers[x.it.id]; return !(a && a.w); });
+    if (first >= 0 && first < i) { i = first; step = 0; }
+
     function save() { ls(draftKey(), { answers: answers, i: i, step: step }); }
 
     if (i >= total) return safetyView(st, answers);
@@ -563,6 +568,7 @@
             el('span', { class: 'rm-chip', text: ax.name }),
             el('span', { text: 'تخيّل الموقف ده' })
           ]),
+          ax.art ? el('img', { src: ax.art, alt: '', width: '320', height: '130', style: 'display:block;width:100%;height:auto;border-radius:14px;margin:8px 0' }) : null,
           el('p', { text: it.s })
         ]));
       }
@@ -741,6 +747,10 @@
         personRow(true, st.name ? 'إنت (' + st.name + ')' : 'إنت', 'خلّصت إجاباتك'),
         personRow(false, st.partner_name || 'شريكك', st.partner_joined ? 'دخل، ولسه بيجاوب' : 'لسه مادخلش بالكود')
       ]),
+      st.code ? el('p', { class: 'rm-small rm-center', style: 'margin:0;line-height:1.8' }, [
+        'اتأكدوا إن شريكك على نفس الكود: ',
+        el('b', { dir: 'ltr', text: fmtCode(st.code) })
+      ]) : null,
       el('div', { class: 'rm-stack' }, [
         el('button', { class: 'rm-btn rm-outline', type: 'button', text: 'شوف لو خلّص', onclick: route }),
         privateLinkNote()
@@ -776,7 +786,7 @@
   }
 
   /* ---------- report (count-up KPIs + interactive 9-axis map + expandable mines) ---------- */
-  var REPAIR_LABEL = { repair1: 'اللي بيهدّي بعد الخناقة', repair2: 'أكتر جملة مريحة', repair3: 'أكتر حاجة بتعصّب وقت الزعل' };
+  var REPAIR_LABEL = { repair1: 'اللي بيهدّي بعد الخناقة', repair2: 'أكتر جملة مريحة', repair3: 'أكتر حاجة بتعصّب وقت الزعل', repair4: 'مين يبدأ الصلح', repair5: 'إمتى يحس إن الموضوع خلص' };
 
   function animateCount(node, target) {
     if (reducedMotion() || target <= 0 || !window.requestAnimationFrame) {

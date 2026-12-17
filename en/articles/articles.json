@@ -98,5 +98,432 @@
     "url": "https://my.clevelandclinic.org/health/diseases/9742-narcissistic-personality-disorder"
    }
   ]
+ },
+ {
+  "slug": "sadness-vs-depression",
+  "title": "Sadness vs. Depression: How Can I Tell the Difference?",
+  "description": "How do I tell sadness from depression? Simple signs in duration, pleasure, sleep and appetite, practical steps that help, and when to talk to a professional.",
+  "date": "2026-12-16",
+  "reviewed_on": "2026-11-12",
+  "image": "art-sadness-vs-depression",
+  "image_alt": "An illustration of a woman sitting on a chair under a small rain cloud, with the sun coming out behind it",
+  "minutes": 5,
+  "summary": "Sadness is a natural feeling that comes after a hard situation and usually eases with time, and you can still enjoy things in the middle of it. Depression lasts most of the day, nearly every day, for two weeks or more, with loss of pleasure and changes in sleep, appetite and energy that affect your life. If that sounds like you, talk to a professional; depression has effective treatment.",
+  "refs": [
+   {
+    "title": "World Health Organization: Depressive disorder (depression) — fact sheet",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/depression"
+   },
+   {
+    "title": "NHS: Clinical depression — Symptoms",
+    "url": "https://www.nhs.uk/conditions/clinical-depression/symptoms/"
+   },
+   {
+    "title": "NIMH: Depression",
+    "url": "https://www.nimh.nih.gov/health/topics/depression"
+   }
+  ]
+ },
+ {
+  "slug": "panic-attack-what-to-do",
+  "title": "Panic Attacks: What Are the Symptoms and What Should I Do?",
+  "description": "What does a panic attack feel like? A racing heart, short breath and fear of dying. What to do during an attack, step by step, and when to talk to a professional.",
+  "date": "2026-12-16",
+  "reviewed_on": "2026-11-11",
+  "image": "art-panic-attack-what-to-do",
+  "image_alt": "An illustration of a person sitting with a hand on their chest and a racing heart, surrounded by circles showing the wave of panic",
+  "minutes": 5,
+  "summary": "A panic attack is a sudden wave of intense fear with strong physical symptoms like a racing heart and shortness of breath. It's frightening but not dangerous, and it passes. During one, stay where you are, breathe slowly and deeply, and remind yourself it will pass. If attacks keep coming back or you've started avoiding places because of them, talk to a professional, because it's treatable.",
+  "refs": [
+   {
+    "title": "NHS: Panic disorder",
+    "url": "https://www.nhs.uk/mental-health/conditions/panic-disorder/"
+   },
+   {
+    "title": "HSE (Ireland): Panic attacks",
+    "url": "https://www2.hse.ie/conditions/panic-attacks"
+   }
+  ]
+ },
+ {
+  "slug": "telling-children-about-divorce",
+  "title": "How Do We Tell Our Children We're Divorcing? Steps That Protect Them",
+  "description": "How to tell your children about divorce: when to talk, the words that reassure them it isn't their fault, and what to avoid depending on their age.",
+  "date": "2026-12-16",
+  "reviewed_on": "2026-11-11",
+  "image": "art-telling-children-about-divorce",
+  "image_alt": "An illustration of a father and mother crouching down to the level of their son, who is sitting on the sofa, and talking to him calmly, with a heart above him",
+  "minutes": 5,
+  "summary": "Tell your children once the decision is final, ideally together, in simple, honest words that fit their age. The most important message is that the divorce is not their fault and not theirs to fix, and that you will both keep loving them. Explain what will change in their day, and stay away from blame and from pulling them into your conflicts.",
+  "refs": [
+   {
+    "title": "HealthyChildren.org (American Academy of Pediatrics): Adjusting to Divorce",
+    "url": "https://www.healthychildren.org/English/family-life/family-dynamics/types-of-families/Pages/Adjusting-to-Divorce.aspx"
+   },
+   {
+    "title": "HealthyChildren.org (AAP): How to Talk to Your Children about Divorce",
+    "url": "https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/How-to-Talk-to-Your-Children-about-Divorce.aspx"
+   },
+   {
+    "title": "Child Mind Institute: How to Tell Kids About a Divorce",
+    "url": "https://childmind.org/article/how-to-tell-kids-about-a-divorce/"
+   }
+  ]
+ },
+ {
+  "slug": "people-pleasing-saying-no",
+  "title": "Why Can't I Say No? People-Pleasing at Your Own Expense",
+  "description": "Can't say no, and keep pleasing people at your own expense? Learn the signs and causes of people-pleasing, and 6 steps to say no without losing anyone.",
+  "date": "2026-12-16",
+  "reviewed_on": "2026-11-11",
+  "image": "art-people-pleasing-saying-no",
+  "image_alt": "An illustration of a stressed person carrying a tall stack of boxes, while people on both sides keep handing them more boxes",
+  "minutes": 5,
+  "summary": "People-pleasing is not a psychological diagnosis. It's a pattern that makes you put other people's comfort ahead of your own needs, out of fear of upsetting or being rejected by them, and it often starts in childhood. Its clearest sign is that “no” feels very hard, along with exhaustion and quiet resentment. You can change it with small steps: buy time before you answer, say “no” clearly without a long justification, and put up with the guilt at first.",
+  "refs": [
+   {
+    "title": "Cleveland Clinic: Signs You're a People-Pleaser — and How To Stop",
+    "url": "https://health.clevelandclinic.org/how-to-stop-being-a-people-pleaser"
+   },
+   {
+    "title": "Mayo Clinic: Being assertive: Reduce stress, communicate better",
+    "url": "https://www.mayoclinic.org/healthy-lifestyle/stress-management/in-depth/assertive/art-20044644"
+   }
+  ]
+ },
+ {
+  "slug": "burnout-signs-recovery",
+  "title": "Burnout: How Do I Know I've Hit My Limit, and How Do I Start Recovering?",
+  "description": "The signs of work burnout according to the World Health Organization, how it differs from depression, and 6 practical steps to start recovering.",
+  "date": "2026-12-16",
+  "reviewed_on": "2026-11-11",
+  "image": "art-burnout-signs-recovery",
+  "image_alt": "An illustration of an employee slumped over a desk in front of a laptop and a pile of papers, with an almost empty battery and a wall clock above him",
+  "minutes": 6,
+  "summary": "According to the World Health Organization, burnout is the result of chronic work stress that hasn't been managed well, and it has three signs: exhaustion, mental distance or cynicism about your job, and a feeling that your productivity has dropped. It is not a medical condition, but it may increase the chance of depression. Recovery starts with naming what drains you, asking for support, getting your sleep and movement back, and setting limits on work time.",
+  "refs": [
+   {
+    "title": "WHO: Burn-out an \"occupational phenomenon\": International Classification of Diseases",
+    "url": "https://www.who.int/news-room/detail/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases"
+   },
+   {
+    "title": "Mayo Clinic: Job burnout: How to spot it and take action",
+    "url": "https://www.mayoclinic.org/healthy-lifestyle/adult-health/in-depth/burnout/art-20046642"
+   }
+  ]
+ },
+ {
+  "slug": "psychiatrist-vs-psychologist",
+  "title": "Psychiatrist vs. Psychologist: Who Should I See?",
+  "description": "What's the difference between a psychiatrist, a psychologist and a therapist? Who prescribes medication, who does therapy, who to start with, and how to check they're qualified.",
+  "date": "2026-12-16",
+  "reviewed_on": "2026-11-11",
+  "image": "art-psychiatrist-vs-psychologist",
+  "image_alt": "An illustration in two halves: a psychiatrist in a white coat with a prescription and medicine, and a psychologist sitting and talking, surrounded by speech bubbles",
+  "minutes": 5,
+  "summary": "A psychiatrist is a medical doctor who specialized in psychiatry, and can provide talking therapy and prescribe medication. A psychologist has studied psychology, does assessment and talking therapy, and in most countries does not prescribe medication. If your symptoms are severe or your life is at risk, start with a psychiatrist. If you need to understand yourself or deal with stress or relationship problems, start with a qualified psychologist or therapist.",
+  "refs": [
+   {
+    "title": "American Psychiatric Association: What Is Psychiatry?",
+    "url": "https://www.psychiatry.org/patients-families/what-is-psychiatry"
+   },
+   {
+    "title": "American Psychological Association: Psychotherapy professionals (PTSD guideline)",
+    "url": "https://www.apa.org/ptsd-guideline/patients-and-families/psychotherapy-professionals"
+   }
+  ]
+ },
+ {
+  "slug": "marital-silence",
+  "title": "Marital Silence: Why Did We Stop Talking, and How Do We Find Our Way Back?",
+  "description": "Marital silence: why do we stop talking with our partner? The “one demands, one withdraws” cycle, why your partner shuts down during fights, and practical steps to reconnect.",
+  "date": "2026-12-16",
+  "reviewed_on": "2026-11-13",
+  "image": "art-marital-silence",
+  "image_alt": "An illustration of a husband and wife sitting on the same couch, each holding a phone, with a small brick wall between them",
+  "minutes": 5,
+  "summary": "Marital silence is when talk about feelings and care disappears and only day-to-day management talk is left. It often grows out of a cycle in which one partner pushes for change and the other goes quiet and withdraws. The cycle breaks when you name it as a team, start with a request instead of blame, and take a break when emotions run high, then come back and continue. If the silence has lasted a long time, is used as punishment, or comes with insults, talk to a professional.",
+  "refs": [
+   {
+    "title": "Schrodt, Witt & Shimkowski (2014). A meta-analytical review of the demand/withdraw pattern of interaction. Communication Monographs, 81(1)",
+    "url": "https://doi.org/10.1080/03637751.2013.813632"
+   },
+   {
+    "title": "Holley, Sturm & Levenson (2010). Exploring the basis for gender differences in the demand-withdraw pattern. Journal of Homosexuality, 57(5)",
+    "url": "https://doi.org/10.1080/00918361003712145"
+   },
+   {
+    "title": "The Gottman Institute — Self-Care for Stonewalling (Part I)",
+    "url": "https://www.gottman.com/blog/self-care-stonewalling-part-i/"
+   },
+   {
+    "title": "The Gottman Institute — Weekend Homework Assignment: Physiological Self-Soothing",
+    "url": "https://www.gottman.com/blog/weekend-homework-assignment-physiological-self-soothing/"
+   }
+  ]
+ },
+ {
+  "slug": "life-satisfaction",
+  "title": "Life Satisfaction: Why Am I Not Satisfied With My Life When I Have So Much?",
+  "description": "Why might you be dissatisfied with your life even though you have a job, a home and a family? The difference between satisfaction and happiness, what research says makes a difference, and practical first steps.",
+  "date": "2026-12-16",
+  "reviewed_on": "2026-11-14",
+  "image": "art-life-satisfaction",
+  "image_alt": "An illustration of a person sitting on a chair surrounded by a house, a car and a trophy, with a question mark above their head",
+  "minutes": 5,
+  "summary": "Life satisfaction is your judgment of your life as a whole, and it isn't measured by the number of things you have. It can drop when we get used to good things, when relationships and meaning shrink at the expense of work and money, or when we achieve goals that aren't really ours. Research says satisfaction can change, and that close relationships, meaning and gratitude are among the most important things that raise it.",
+  "refs": [
+   {
+    "title": "Diener, Emmons, Larsen & Griffin (1985). The Satisfaction With Life Scale. Journal of Personality Assessment, 49(1), 71–75",
+    "url": "https://doi.org/10.1207/s15327752jpa4901_13"
+   },
+   {
+    "title": "Diener, Oishi & Tay (2018). Advances in subjective well-being research. Nature Human Behaviour, 2, 253–260",
+    "url": "https://doi.org/10.1038/s41562-018-0307-6"
+   },
+   {
+    "title": "Diener, Lucas & Scollon (2006). Beyond the hedonic treadmill: Revising the adaptation theory of well-being. American Psychologist, 61(4), 305–314",
+    "url": "https://doi.org/10.1037/0003-066X.61.4.305"
+   },
+   {
+    "title": "Emmons & McCullough (2003). Counting blessings versus burdens. Journal of Personality and Social Psychology, 84(2), 377–389",
+    "url": "https://doi.org/10.1037/0022-3514.84.2.377"
+   },
+   {
+    "title": "Harvard Gazette (2017). Over nearly 80 years, Harvard study has been showing how to live a healthy and happy life",
+    "url": "https://news.harvard.edu/gazette/story/2017/04/over-nearly-80-years-harvard-study-has-been-showing-how-to-live-a-healthy-and-happy-life/"
+   },
+   {
+    "title": "Diener — Understanding scores on the Satisfaction With Life Scale",
+    "url": "https://labs.psychology.illinois.edu/~ediener/Documents/Diener%20Proof%20chapter%2014.pdf"
+   }
+  ]
+ },
+ {
+  "slug": "grief-after-losing-loved-one",
+  "title": "Grief After the Death of Someone You Love: How Do I Live With the Loss?",
+  "description": "Grief after the death of someone you love: why it comes in waves, practical steps for living with the loss, and when grief lasts too long and needs professional help.",
+  "date": "2026-12-16",
+  "reviewed_on": "2026-11-17",
+  "image": "art-grief-after-losing-loved-one",
+  "image_alt": "An illustration of a woman sitting quietly and sadly beside an empty chair, with a framed photo on the wall, a lit candle beside it and a crescent moon in the window",
+  "minutes": 6,
+  "summary": "Grief after the death of someone we love is a natural reaction. It comes in waves of shock, sadness, anger and guilt, and it usually eases gradually with time, support and talking about the person. If many months have passed and the grief is just as strong or is disrupting your life, or you've had thoughts of harming yourself, that's the time to ask for professional help.",
+  "refs": [
+   {
+    "title": "NHS — Grief after bereavement or loss",
+    "url": "https://www.nhs.uk/conditions/stress-anxiety-depression/coping-with-bereavement/"
+   },
+   {
+    "title": "Mayo Clinic — Complicated grief: Symptoms and causes (Arabic edition)",
+    "url": "https://www.mayoclinic.org/ar/diseases-conditions/complicated-grief/symptoms-causes/syc-20360374"
+   },
+   {
+    "title": "American Psychiatric Association — APA Offers Tips for Understanding Prolonged Grief Disorder",
+    "url": "https://psychiatry.org/news-room/news-releases/apa-offers-tips-for-understanding-prolonged-grief"
+   }
+  ]
+ },
+ {
+  "slug": "helping-someone-in-abusive-relationship",
+  "title": "How Can I Help My Friend or Sister if Her Husband Is Hurting Her? Safe Steps",
+  "description": "Is your friend or sister being hurt by her husband? How to start the conversation without blame, what words hurt, simple safety-plan steps, and helpline numbers in Egypt.",
+  "date": "2026-12-16",
+  "reviewed_on": "2026-11-15",
+  "image": "art-helping-someone-in-abusive-relationship",
+  "image_alt": "An illustration of two friends sitting at a table with coffee in front of them, one listening and reaching out her hand to the other, with a speech bubble containing a heart above them",
+  "minutes": 5,
+  "summary": "The most important thing you can do is believe her, tell her the abuse is not her fault, and stay by her side without pressuring her to leave. Leaving an abusive relationship is a journey that can take time, and your role is to be the safe place: offer specific help, help her with a safety plan, and call the police on 122 if there is danger right now.",
+  "refs": [
+   {
+    "title": "World Health Organization — Violence against women (fact sheet, 2026)",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/violence-against-women"
+   },
+   {
+    "title": "Office on Women's Health (womenshealth.gov) — How to help a friend who is being abused",
+    "url": "https://womenshealth.gov/relationships-and-safety/get-help/how-help-friend"
+   },
+   {
+    "title": "Refuge — Support someone I know who is being abused",
+    "url": "https://refuge.org.uk/what-is-domestic-abuse/support-someone-i-know-who-is-being-abused/"
+   },
+   {
+    "title": "UN Women — 16 Days of Activism 2026",
+    "url": "https://asiapacific.unwomen.org/en/stories/announcement/2026/08/16-days-of-activism-2026"
+   }
+  ]
+ },
+ {
+  "slug": "why-is-it-hard-to-leave",
+  "title": "Why Is It Hard to Leave a Hurtful Relationship? 5 Ropes That Pull You Back",
+  "description": "Why is it so hard to leave a hurtful relationship even when you know it's wrong? Trauma bonding, 5 psychological ropes and safe steps to start pulling away.",
+  "date": "2026-12-16",
+  "reviewed_on": "2026-11-16",
+  "image": "art-why-is-it-hard-to-leave",
+  "image_alt": "Illustration of a young woman standing before an open door with a sun and a heart, while five ropes from a grey cloud pull her back",
+  "chapter": "From Chapter 5",
+  "minutes": 6,
+  "summary": "Finding it hard to leave a relationship that hurts you isn't weakness or stupidity. Five psychological ropes pull you back: trauma bonding, what you've already invested of your life, hoping for the “good version,” fear, and self-blame. Once you know your strongest rope you can untie it with small steps, and if you fear for your safety, plan your exit calmly and with someone you trust.",
+  "refs": [
+   {
+    "title": "Dutton & Painter (1993). Emotional attachments in abusive relationships: A test of traumatic bonding theory. Violence and Victims, 8(2), 105–120",
+    "url": "https://www.ojp.gov/ncjrs/virtual-library/abstracts/emotional-attachments-abusive-relationships-test-traumatic-bonding"
+   },
+   {
+    "title": "Rusbult & Martz (1995). Remaining in an abusive relationship: An investment model analysis of nonvoluntary dependence. Personality and Social Psychology Bulletin",
+    "url": "https://journals.sagepub.com/doi/10.1177/0146167295216002"
+   },
+   {
+    "title": "Campbell et al. (2003). Risk factors for femicide in abusive relationships: Results from a multisite case control study. American Journal of Public Health, 93(7), 1089–1097",
+    "url": "https://ideas.repec.org/a/aph/ajpbhl/20039371089-1097_4.html"
+   },
+   {
+    "title": "Cleveland Clinic — Trauma Bonding",
+    "url": "https://health.clevelandclinic.org/trauma-bonding"
+   }
+  ]
+ },
+ {
+  "slug": "early-red-flags-love-bombing",
+  "title": "Early Red Flags When Dating: How to Spot Love Bombing Early",
+  "description": "How do you spot red flags early in dating, before you get attached? What love bombing means, a red-yellow-green traffic light, and 5 steps to protect yourself.",
+  "date": "2026-12-16",
+  "reviewed_on": "2026-11-16",
+  "image": "art-early-red-flags-love-bombing",
+  "image_alt": "Illustration of a brown-haired young woman smiling at her phone, with many message bubbles full of hearts in front of her",
+  "chapter": "From Chapter 4",
+  "minutes": 6,
+  "summary": "Red flags usually show up early, and the most dangerous is “love bombing”: too much attention and rushing at the start. The difference between genuine excitement and manipulation shows when you say “no”: do they respect your boundaries or push? Take it slowly, keep your friends close, and if there are threats or harm, get help right away.",
+  "refs": [
+   {
+    "title": "Cleveland Clinic — Love Bombing",
+    "url": "https://health.clevelandclinic.org/love-bombing/"
+   },
+   {
+    "title": "Cleveland Clinic — How To Spot Relationship Red Flags",
+    "url": "https://health.clevelandclinic.org/domestic-abuse-how-to-spot-relationship-red-flags/"
+   },
+   {
+    "title": "Strutzenberg, Wiersma-Mosley, Jozkowski & Becnel (2017). Love-bombing: A narcissistic approach to relationship formation. Discovery, 18(1), 81–89",
+    "url": "https://scholarworks.uark.edu/discoverymag/vol18/iss1/14/"
+   }
+  ]
+ },
+ {
+  "slug": "first-days-after-breakup",
+  "title": "The First Days After a Breakup: A Simple Plan to Find Yourself Again",
+  "description": "How do you get through the first days after a breakup? Why the pain feels like craving, and a 3-week plan of small daily steps to find yourself again.",
+  "date": "2026-12-16",
+  "reviewed_on": "2026-11-16",
+  "image": "art-first-days-after-breakup",
+  "image_alt": "Illustration of a young woman sitting on a sofa holding a cup of tea, next to a window where the sun is rising",
+  "chapter": "From Chapter 6",
+  "minutes": 6,
+  "summary": "The pain of the first days after a breakup is real, and the brain treats it like a craving. Recovery starts with small steps: getting your sleep and routine back, answering the voice that beats you up with kindness, and returning to your people and hobbies. If the sadness stays heavy for weeks, or you have thoughts of hurting yourself, talk to a professional.",
+  "refs": [
+   {
+    "title": "Fisher, Brown, Aron, Strong & Mashek (2010). Reward, addiction, and emotion regulation systems associated with rejection in love. Journal of Neurophysiology (Rutgers news release)",
+    "url": "https://www.rutgers.edu/news/study-finds-romantic-rejection-stimulates-areas-brain-involved-motivation-reward-and-addiction"
+   },
+   {
+    "title": "Larson & Sbarra (2015). Participating in research on romantic breakups promotes emotional recovery via changes in self-concept clarity. Social Psychological and Personality Science, 6(4), 399–406",
+    "url": "https://experts.arizona.edu/en/publications/participating-in-research-on-romantic-breakups-promotes-emotional/"
+   },
+   {
+    "title": "Cleveland Clinic — How To Get Over a Breakup",
+    "url": "https://health.clevelandclinic.org/how-to-get-over-a-breakup"
+   }
+  ]
+ },
+ {
+  "slug": "procrastination-not-laziness",
+  "title": "Procrastination Isn't Laziness: Why I Put Things Off and How to Start",
+  "description": "Why do I put everything off even when it matters? Procrastination isn't laziness but escaping a heavy feeling. Causes, first steps and when to get help.",
+  "date": "2026-12-16",
+  "reviewed_on": "2026-11-16",
+  "image": "art-procrastination-not-laziness",
+  "image_alt": "Illustration of a young woman sitting in a chair holding a lit-up phone and looking upset, next to a table with a closed laptop and a clock on the wall",
+  "minutes": 5,
+  "summary": "Procrastination isn't laziness; research suggests it's usually a temporary escape from an uncomfortable feeling such as boredom, fear of failure or self-doubt, and we pay the price later. Starting gets easier when you name the feeling, shrink the task to a very small step, and forgive yourself for the past instead of beating yourself up. If putting things off is clearly affecting your life or comes with ongoing sadness, talk to a professional.",
+  "refs": [
+   {
+    "title": "Centre for Clinical Interventions (CCI) — Putting Off Procrastinating, Module 1: Understanding Procrastination",
+    "url": "https://cci.health.wa.gov.au/-/media/CCI/Consumer-Modules/Put-Off-Procrastinating/Putting-Off-Procrastinating---01---Understanding-Procrastination-Part-1.pdf"
+   },
+   {
+    "title": "CCI — Putting Off Procrastinating, Module 2: Understanding Procrastination Part 2",
+    "url": "https://www.cci.health.wa.gov.au/~/media/CCI/Consumer%20Modules/Put%20Off%20Procrastinating/Putting%20Off%20Procrastinating%20-%2002%20-%20Understanding%20Procrastination%20Part%202.pdf"
+   },
+   {
+    "title": "CCI — Putting Off Procrastinating, Module 5: Practical Techniques to Stop Procrastination",
+    "url": "https://www.cci.health.wa.gov.au/~/media/CCI/Consumer-Modules/Put-Off-Procrastinating/Putting-Off-Procrastinating---05---Practical-Techniques-to-stop-Procrastination.pdf"
+   },
+   {
+    "title": "Sirois & Pychyl (2013). Procrastination and the priority of short-term mood regulation: Consequences for future self. Social and Personality Psychology Compass, 7(2), 115–127. doi:10.1111/spc3.12011",
+    "url": "https://doi.org/10.1111/spc3.12011"
+   },
+   {
+    "title": "Steel (2007). The nature of procrastination: A meta-analytic and theoretical review of quintessential self-regulatory failure. Psychological Bulletin, 133(1), 65–94. doi:10.1037/0033-2909.133.1.65 (ScienceDaily summary)",
+    "url": "https://www.sciencedaily.com/releases/2007/01/070110090851.htm"
+   },
+   {
+    "title": "Wohl, Pychyl & Bennett (2010). I forgive myself, now I can study. Personality and Individual Differences, 48(7), 803–808. doi:10.1016/j.paid.2010.01.029 (BPS Research Digest summary)",
+    "url": "https://bps.org.uk/research-digest/cure-procrastination-forgive-yourself"
+   },
+   {
+    "title": "NIMH — Attention-Deficit/Hyperactivity Disorder (ADHD)",
+    "url": "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd"
+   }
+  ]
+ },
+ {
+  "slug": "money-fights-couples",
+  "title": "Fighting About Money: How Couples Can Agree Without Losing Each Other",
+  "description": "Money fights between couples are often not about money. Why they repeat, the story behind each view, and practical steps to agree on a household budget.",
+  "date": "2026-12-16",
+  "reviewed_on": "2026-11-19",
+  "image": "art-money-fights-couples",
+  "image_alt": "Illustration of a husband and wife sitting at a table with bills and a little money on it, both looking upset, with a lightning bolt between them",
+  "minutes": 5,
+  "summary": "Money fights between couples are often not about the amount itself but about what money means to each person: security, freedom, respect, or fear of tomorrow. The way forward is to turn “me against you” into “the two of us against the problem”: a regular, calm money talk, full openness about income and debts, and an agreement that feels fair to both. If money has become a means of control or threat, that calls for professional help.",
+  "refs": [
+   {
+    "title": "Dew, Britt & Huston (2012). Examining the relationship between financial issues and divorce. Family Relations, 61(4)",
+    "url": "https://doi.org/10.1111/j.1741-3729.2012.00715.x"
+   },
+   {
+    "title": "The Gottman Institute — 8 Ways to Have Lower Conflict Conversations about Money",
+    "url": "https://www.gottman.com/blog/8-ways-to-have-lower-conflict-conversations-about-money"
+   },
+   {
+    "title": "The Gottman Institute — Perpetual Problems Around Finances",
+    "url": "https://www.gottman.com/blog/perpetual-problems-around-finances"
+   }
+  ]
+ },
+ {
+  "slug": "cbt-explained",
+  "title": "What Is Cognitive Behavioral Therapy (CBT)? A Simple Explanation",
+  "description": "What is cognitive behavioral therapy (CBT)? How thoughts affect feelings and actions, what happens in sessions, what it helps with, and an exercise to try.",
+  "date": "2026-12-16",
+  "reviewed_on": "2026-11-19",
+  "image": "art-cbt-explained",
+  "image_alt": "Illustration of a young man standing next to a circle of three linked icons: a thought, a feeling and an action",
+  "minutes": 5,
+  "summary": "Cognitive behavioral therapy (CBT) is a talking therapy based on the idea that our thoughts, emotions, physical feelings and actions are connected, so changing an unhelpful thought or action changes the rest. It is structured, with a set number of sessions and exercises in between. Research supports it for depression, anxiety and many other problems, but it doesn't suit everyone, and a professional is the one to decide.",
+  "refs": [
+   {
+    "title": "NHS: Cognitive behavioural therapy (CBT)",
+    "url": "https://www.nhs.uk/tests-and-treatments/cognitive-behavioural-therapy-cbt/"
+   },
+   {
+    "title": "American Psychological Association: What is Cognitive Behavioral Therapy?",
+    "url": "https://www.apa.org/ptsd-guideline/patients-and-families/cognitive-behavioral"
+   },
+   {
+    "title": "Royal College of Psychiatrists: Cognitive behavioural therapy (CBT) (Arabic translation)",
+    "url": "https://www.rcpsych.ac.uk/mental-health/translations/arabic/cognitive-behavioural-therapy-(CBT)"
+   }
+  ]
  }
 ]
