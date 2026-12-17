@@ -1,5 +1,51 @@
 [
   {
+    "slug": "yelling-at-kids-regret",
+    "title": "بتعصّب على عيالي وبندم بعدها: أعمل إيه عشان أبطّل؟",
+    "description": "بتتعصّب على عيالك وتزعق أو تضرب وبعدها تندم؟ افهم ليه ده بيحصل، والأبحاث بتقول إيه، وإزاي تصالح ابنك من غير ما تفقد هيبتك وتمنع المرة الجاية.",
+    "summary": "إنك تتعصّب على عيالك وتندم ده مش معناه إنك أب أو أم وحش؛ غالبًا ده ضغط وتعب وطريقة اتربّينا بيها. بس الأبحاث واضحة إن الزعيق المهين والضرب مش بيحسّنوا السلوك وبيأذوا الطفل. الحل: تهدى انت الأول، تصالح ابنك باعتذار واضح من غير ما تتنازل عن القاعدة، وتجهّز خطة للمرة الجاية.",
+    "refs": [
+      {
+        "title": "Sege & Siegel / AAP (2018). Effective Discipline to Raise Healthy Children. Pediatrics, 142(6), e20183112",
+        "url": "https://doi.org/10.1542/peds.2018-3112"
+      },
+      {
+        "title": "AAP, HealthyChildren.org (2018): AAP Updates Policy on Corporal Punishment",
+        "url": "https://www.healthychildren.org/English/news/Pages/AAP-Updates-Corporal-Punishment-Policy.aspx"
+      },
+      {
+        "title": "AAP, HealthyChildren.org: What's the Best Way to Discipline My Child?",
+        "url": "https://healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Disciplining-Your-Child.aspx"
+      },
+      {
+        "title": "World Health Organization (2026): Corporal punishment of children and health",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-and-health"
+      },
+      {
+        "title": "University of Pittsburgh, on Wang & Kenny (2014), Child Development: harsh verbal discipline and adolescents",
+        "url": "https://www.news.pitt.edu/news/yelling-doesn-t-help-may-harm-adolescents-pitt-led-study-finds"
+      },
+      {
+        "title": "Gershoff & Grogan-Kaylor (2016). Spanking and child outcomes: Old controversies and new meta-analyses. Journal of Family Psychology",
+        "url": "https://doi.org/10.1037/fam0000191"
+      },
+      {
+        "title": "Harvard Health Publishing: Why is repair important in parent-teen relationships?",
+        "url": "https://www.health.harvard.edu/mindscape/for-parents-and-caregivers/giving-and-getting-support/giving-support/repair"
+      },
+      {
+        "title": "Child Helpline International: Child Helpline Egypt (16000)",
+        "url": "https://childhelplineinternational.org/egypt-child-helpline-egypt/"
+      }
+    ],
+    "reviewed_on": "2026-12-16",
+    "minutes": 7,
+    "category": "relationships-family",
+    "date": "2026-12-16",
+    "image": "art-yelling-at-kids-regret",
+    "image_alt": "رسم لأم متضايقة واقفة قدام ترابيزة المذاكرة بالليل، وابنها قاعد قدام الورق وزعلان"
+  },
+  {
     "slug": "child-phone-gaming-limits",
     "category": "relationships-family",
     "title": "ابني مدمن موبايل وألعاب: أحط له حدود إزاي من غير خناق؟",
@@ -621,18 +667,22 @@
   },
   {
     "slug": "why-we-choose-the-same-person",
-    "title": "تكرار العلاقات المؤذية: ليه بتختار نفس الشخص كل مرة؟",
-    "description": "ليه بكرر نفس العلاقات المؤذية؟ مقال يناقش المألوف والخوف من الوحدة وتقدير الذات، مع تمرين لفهم اختياراتك وروابط عن أنماط التعلق.",
+    "title": "ليه بختار نفس الشخص كل مرة؟ تكرار العلاقات المؤذية وإزاي أكسره",
+    "description": "ليه بكرر نفس العلاقات المؤذية؟ افهم دور المألوف وأنماط التعلق والاهتمام المتقطع، واعرف تلاحظ النمط بدري وخطوات عملية تكسره وامتى تكلم متخصص.",
     "date": "2026-11-04",
-    "updated": "2026-11-08",
+    "updated": "2026-12-16",
     "image": "love-p09",
     "image_alt": "بنت قاعدة على كرسي وقدامها تلات شباب، وكلهم ليهم نفس الضل",
     "chapter": "من الفصل الأول",
-    "minutes": 5,
+    "minutes": 7,
     "refs": [
       {
-        "title": "Hazan & Shaver (1987). Romantic love conceptualized as an attachment process. Journal of Personality and Social Psychology, 52(3)",
-        "url": "https://doi.org/10.1037/0022-3514.52.3.511"
+        "title": "Park & MacDonald (2019). Consistency between individuals' past and current romantic partners' own reports of their personalities. PNAS",
+        "url": "https://doi.org/10.1073/pnas.1902937116"
+      },
+      {
+        "title": "Fraley & Shaver (2000). Adult romantic attachment: Theoretical developments, emerging controversies, and unanswered questions. Review of General Psychology, 4(2), 132–154",
+        "url": "https://adultattachment.faculty.ucdavis.edu/wp-content/uploads/sites/66/2015/09/Fraley_2000_Adult-romantic-attachment.pdf"
       },
       {
         "title": "Cleveland Clinic — Attachment Theory",
@@ -641,10 +691,19 @@
       {
         "title": "Cleveland Clinic — Trauma Bonding",
         "url": "https://health.clevelandclinic.org/trauma-bonding"
+      },
+      {
+        "title": "Merriam-Webster Medical Dictionary: Repetition compulsion",
+        "url": "https://www.merriam-webster.com/medical/repetition%20compulsion"
+      },
+      {
+        "title": "NHS: Domestic violence and abuse: Getting help",
+        "url": "https://www.nhs.uk/live-well/getting-help-for-domestic-violence/"
       }
     ],
-    "summary": "تكرار نفس العلاقة المؤذية مش معناه إنك غبي أو ضعيف أو «حظك وحش»؛ ممكن يكون فيه نمط محتاج تفهمه. المألوف مش معناه إنه مناسب، والاهتمام المتقطع والخوف من الوحدة ونظرتنا لنفسنا ممكن يصعّبوا البعد. وفهم اختياراتك مش معناه إنك مسؤول عن أذى شخص تاني؛ مسؤولية الأذى على اللي بيؤذي.",
-    "category": "relationships-family"
+    "summary": "تكرار نفس العلاقة المؤذية مش معناه إنك غبي أو ضعيف أو «حظك وحش»؛ فيه دليل إن الناس بتميل لشركاء شخصياتهم متشابهة، والمألوف وأنماط التعلق والاهتمام المتقطع والخوف من الوحدة ممكن يفسروا جزء من ده. النمط ده ممكن يتغير لما تلاحظه بدري، وتبطّأ البداية، وتقول احتياجاتك، وتستعين بمتخصص لو بيرجع. وفهم اختياراتك مش معناه إنك مسؤول عن أذى حد؛ مسؤولية الأذى على اللي بيؤذي.",
+    "category": "relationships-family",
+    "reviewed_on": "2026-12-16"
   },
   {
     "slug": "four-attachment-styles",
@@ -982,9 +1041,9 @@
   {
     "slug": "panic-attack-what-to-do",
     "category": "anxiety-mental-health",
-    "title": "نوبة الهلع: أعراضها إيه وأعمل إيه وقتها؟",
-    "description": "نوبة الهلع أعراضها إيه؟ قلب بيدق ونفس مقطوع وخوف من الموت. اعرف تعمل إيه وقت النوبة خطوة بخطوة، وامتى تكلم متخصص.",
-    "summary": "نوبة الهلع موجة مفاجئة من خوف شديد مع أعراض جسدية قوية زي سرعة ضربات القلب وضيق النفس، وهي مخيفة بس مش خطيرة وبتعدّي. وقتها اقعد مكانك، ونفّس ببطء وعمق، وفكّر نفسك إنها هتعدّي. ولو النوبات بتتكرر أو بقيت بتتجنب أماكن بسببها، كلّم متخصص لأنها بتتعالج.",
+    "title": "نوبة الهلع أعمل إيه وقتها؟ وإزاي أفرّقها عن أزمة القلب؟",
+    "description": "نوبة الهلع أعمل إيه وقتها؟ خطوات عملية وقت النوبة، وإزاي تفرّق بينها وبين أزمة القلب وامتى تطلب الإسعاف، وإيه اللي يخليها ترجع، وإزاي تساعد حد.",
+    "summary": "نوبة الهلع موجة مفاجئة من خوف شديد مع أعراض جسدية قوية، وهي مخيفة بس مش خطيرة وبتعدّي غالبًا في دقايق. وقتها اقعد مكانك، ونفّس ببطء، وارجع للحاضر بحواسك، وسيب الموجة تعدّي. لكن لو دي أول مرة يجيلك ألم في الصدر أو الأعراض مختلفة عن المعتاد، اطلب الإسعاف 123، ولو النوبات بتتكرر كلّم متخصص لأنها بتتعالج.",
     "refs": [
       {
         "title": "NHS: Panic disorder",
@@ -993,13 +1052,42 @@
       {
         "title": "HSE (Ireland): Panic attacks",
         "url": "https://www2.hse.ie/conditions/panic-attacks"
+      },
+      {
+        "title": "National Institute of Mental Health (NIMH): Panic Disorder: When Fear Overwhelms",
+        "url": "https://www.nimh.nih.gov/health/publications/panic-disorder-when-fear-overwhelms"
+      },
+      {
+        "title": "Cleveland Clinic: The Difference Between Panic Attacks and Heart Attacks",
+        "url": "https://health.clevelandclinic.org/the-difference-between-panic-attacks-and-heart-attacks"
+      },
+      {
+        "title": "American Heart Association (2022): How to tell the difference between a heart attack and panic attack",
+        "url": "https://www.heart.org/en/news/2022/07/13/how-to-tell-the-difference-between-a-heart-attack-and-panic-attack"
+      },
+      {
+        "title": "American Heart Association: Warning Signs of a Heart Attack",
+        "url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack"
+      },
+      {
+        "title": "Mayo Clinic: How to help someone who's having a panic attack",
+        "url": "https://www.mayoclinic.org/connected-care/how-to-help-someone-whos-having-a-panic-attack/cpt-20553946"
+      },
+      {
+        "title": "Mind: Anxiety and panic attacks: For friends and family",
+        "url": "https://www.mind.org.uk/information-support/types-of-mental-health-problems/anxiety-and-panic-attacks/for-friends-family/"
+      },
+      {
+        "title": "Blakey & Abramowitz (2016). The effects of safety behaviors during exposure therapy for anxiety. Clinical Psychology Review, 49, 1–15",
+        "url": "https://doi.org/10.1016/j.cpr.2016.07.002"
       }
     ],
-    "minutes": 5,
+    "minutes": 7,
     "date": "2026-11-11",
-    "reviewed_on": "2026-11-11",
+    "reviewed_on": "2026-12-16",
     "image": "art-panic-attack-what-to-do",
-    "image_alt": "رسم لشخص قاعد وإيده على صدره وقلبه بيدق بسرعة، وحواليه دواير بتعبّر عن موجة الهلع"
+    "image_alt": "رسم لشخص قاعد وإيده على صدره وقلبه بيدق بسرعة، وحواليه دواير بتعبّر عن موجة الهلع",
+    "updated": "2026-12-16"
   },
   {
     "slug": "telling-children-about-divorce",
@@ -1030,9 +1118,9 @@
   {
     "slug": "people-pleasing-saying-no",
     "category": "personality-behavior",
-    "title": "ليه مش قادر أقول لأ؟ إرضاء الناس على حساب نفسك",
-    "description": "مش قادر تقول لأ وبترضي الناس على حساب نفسك؟ اعرف علامات إرضاء الناس وأسبابه، و6 خطوات تتعلم بيها تقول لأ من غير ما تخسر حد.",
-    "summary": "إرضاء الناس مش تشخيص نفسي، ده نمط بيخليك تقدّم راحة الناس على احتياجاتك خوفًا من زعلهم أو رفضهم، وغالبًا بيبدأ من الطفولة. علامته الأوضح إن «لأ» صعبة جدًا، وإنك بتحس بإرهاق وغيظ مكتوم. تقدر تغيّره بخطوات صغيرة: تكسب وقت قبل الرد، وتقول «لأ» بوضوح ومن غير تبرير طويل، وتستحمل إحساس الذنب في الأول.",
+    "title": "ليه مش قادر أقول لأ؟ إرضاء الناس وإزاي تقول لأ بأدب من غير ذنب",
+    "description": "مش قادر تقول لأ؟ افهم علاقة إرضاء الناس بقيمتك عند نفسك وبـ«عيب» و«هيزعل مني»، وخد جمل جاهزة تقول بيها لأ بأدب للأهل والشغل والصحاب والفلوس.",
+    "summary": "إرضاء الناس مش تشخيص نفسي، ده نمط بيخليك تقدّم راحة الناس على احتياجاتك خوفًا من زعلهم أو رفضهم، وكتير بيكون مربوط بإن قيمتك عند نفسك متعلّقة برضا الناس. تقدر تغيّره بخطوات صغيرة: تكسب وقت قبل الرد، وتقول «لأ» بجملة قصيرة ومحترمة من غير تبرير طويل، وتفتكر إن إحساس الذنب في الأول طبيعي وإن رد فعل الناس غالبًا أهون من اللي متوقعه.",
     "refs": [
       {
         "title": "Cleveland Clinic: Signs You're a People-Pleaser — and How To Stop",
@@ -1041,13 +1129,38 @@
       {
         "title": "Mayo Clinic: Being assertive: Reduce stress, communicate better",
         "url": "https://www.mayoclinic.org/healthy-lifestyle/stress-management/in-depth/assertive/art-20044644"
+      },
+      {
+        "title": "APA Monitor (2002): Self-esteem that's based on external sources has mental health consequences, study says",
+        "url": "https://www.apa.org/monitor/dec02/selfesteem"
+      },
+      {
+        "title": "Park, Crocker & Vohs (2006). Contingencies of self-worth and self-validation goals: Implications for close relationships",
+        "url": "https://ubwp.buffalo.edu/selfandmotivationlab/wp-content/uploads/sites/91/2018/05/Park-Crocker-Vohs-2006.pdf"
+      },
+      {
+        "title": "Centre for Clinical Interventions: Assert Yourself, Module 6: How to Say “No” Assertively",
+        "url": "https://cci.health.wa.gov.au/~/media/CCI/Consumer%20Modules/Assert%20Yourself/Assert%20Yourself%20-%2006%20-%20How%20to%20Say%20No%20Assertively.pdf"
+      },
+      {
+        "title": "APA (2023), press release on Givi & Kirk: declining invitations, Journal of Personality and Social Psychology",
+        "url": "https://www.apa.org/news/press/releases/2023/12/say-no-invitation"
+      },
+      {
+        "title": "San Martin et al. (2018). Self-assertive interdependence in Arab culture. Nature Human Behaviour, 2(11), 830–837",
+        "url": "https://doi.org/10.1038/s41562-018-0435-z"
+      },
+      {
+        "title": "The Conversation: What is fawning? How is it related to trauma and the fight or flight response?",
+        "url": "https://theconversation.com/what-is-fawning-how-is-it-related-to-trauma-and-the-fight-or-flight-response-205024"
       }
     ],
-    "minutes": 5,
+    "minutes": 7,
     "date": "2026-11-11",
-    "reviewed_on": "2026-11-11",
+    "reviewed_on": "2026-12-16",
     "image": "art-people-pleasing-saying-no",
-    "image_alt": "رسم لشخص شايل كومة صناديق عالية ومتضايق، وناس من الناحيتين لسه بيدّوه صناديق تانية"
+    "image_alt": "رسم لشخص شايل كومة صناديق عالية ومتضايق، وناس من الناحيتين لسه بيدّوه صناديق تانية",
+    "updated": "2026-12-16"
   },
   {
     "slug": "burnout-signs-recovery",
@@ -1096,28 +1209,49 @@
   {
     "slug": "sadness-vs-depression",
     "category": "anxiety-mental-health",
-    "title": "الفرق بين الحزن والاكتئاب: أعرف منين؟",
-    "description": "إزاي أفرّق بين الحزن والاكتئاب؟ علامات بسيطة في المدة والمتعة والنوم والأكل، وخطوات عملية تساعدك، وامتى لازم تكلم متخصص نفسي بدل ما تستنى.",
-    "summary": "الحزن إحساس طبيعي بييجي بعد موقف صعب وغالبًا بيخف مع الوقت، ولسه بتقدر تستمتع بحاجات وسطه. الاكتئاب بيفضل أغلب اليوم، كل يوم تقريبًا، لأسبوعين أو أكتر، ومعاه فقدان متعة وتغيير في النوم والأكل والطاقة وتأثير على حياتك. لو ده حالك، كلّم متخصص؛ الاكتئاب ليه علاج فعّال.",
+    "title": "الفرق بين الحزن والاكتئاب: أعرف منين إني مكتئب؟",
+    "description": "الفرق بين الحزن والاكتئاب في جدول بسيط: المدة، المتعة، النوم والأكل، نظرتك لنفسك. والاكتئاب «المستخبي»، وإزاي الأهل يساعدوا، وامتى تكلم متخصص.",
+    "summary": "الحزن إحساس طبيعي بييجي بعد موقف صعب وغالبًا بيخف مع الوقت، ولسه بتقدر تفرح بحاجات وسطه. الاكتئاب بيفضل أغلب اليوم، كل يوم تقريبًا، لأسبوعين أو أكتر، ومعاه فقدان متعة وتغيير في النوم والأكل والطاقة ونظرتك لنفسك، حتى لو لسه بتروح شغلك عادي. لو ده حالك، كلّم متخصص؛ الاكتئاب ليه علاج فعّال.",
     "refs": [
       {
-        "title": "World Health Organization: Depressive disorder (depression) — fact sheet",
+        "title": "World Health Organization (2025): Depressive disorder (depression)",
         "url": "https://www.who.int/news-room/fact-sheets/detail/depression"
       },
       {
-        "title": "NHS: Clinical depression — Symptoms",
+        "title": "NHS: Clinical depression: Symptoms",
         "url": "https://www.nhs.uk/conditions/clinical-depression/symptoms/"
       },
       {
-        "title": "NIMH: Depression",
+        "title": "National Institute of Mental Health (NIMH): Depression",
         "url": "https://www.nimh.nih.gov/health/topics/depression"
+      },
+      {
+        "title": "National Institute of Mental Health (NIMH): Depression (publication)",
+        "url": "https://www.nimh.nih.gov/health/publications/depression"
+      },
+      {
+        "title": "Cleveland Clinic: High-functioning depression",
+        "url": "https://health.clevelandclinic.org/high-functioning-depression"
+      },
+      {
+        "title": "NHS: How to help someone with depression",
+        "url": "https://www.nhs.uk/mental-health/advice-for-life-situations-and-events/how-to-help-someone-with-depression/"
+      },
+      {
+        "title": "Mayo Clinic: Depression: Supporting a family member or friend",
+        "url": "https://www.mayoclinic.org/health/depression/MH00016"
+      },
+      {
+        "title": "Kroenke et al. (2009). The PHQ-8 as a measure of current depression in the general population. Journal of Affective Disorders",
+        "url": "https://read.qxmd.com/read/18752852/the-phq-8-as-a-measure-of-current-depression-in-the-general-population"
       }
     ],
-    "minutes": 5,
+    "minutes": 7,
     "date": "2026-11-12",
-    "reviewed_on": "2026-11-12",
+    "reviewed_on": "2026-12-16",
     "image": "art-sadness-vs-depression",
-    "image_alt": "رسم لست قاعدة على كرسي تحت سحابة صغيرة بتمطر، والشمس طالعة من وراها"
+    "image_alt": "رسم لست قاعدة على كرسي تحت سحابة صغيرة بتمطر، والشمس طالعة من وراها",
+    "updated": "2026-12-16"
   },
   {
     "slug": "marital-silence",
