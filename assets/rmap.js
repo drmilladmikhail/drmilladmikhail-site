@@ -252,6 +252,7 @@
     } }, [
       el('h1', { class: 'rm-h1', text: 'قبل ما نبدأ' }),
       el('p', { class: 'rm-muted', style: 'margin:0', text: 'هنعمل كود دعوة خاص بيكم انتو الاتنين، وكل واحد هيدخل برابطه الخاص.' }),
+      el('p', { class: 'rm-small', role: 'note', style: 'margin:0;font-weight:600;line-height:1.8', text: 'لو إنت أو شريكك عملتوا كود قبل كده، متعملش كود جديد. افتح رابطك الخاص، أو ادخل بكود شريكك.' }),
       inp, err, btn
     ]);
     show([topBack(home), form]);
@@ -741,6 +742,10 @@
         personRow(true, st.name ? 'إنت (' + st.name + ')' : 'إنت', 'خلّصت إجاباتك'),
         personRow(false, st.partner_name || 'شريكك', st.partner_joined ? 'دخل، ولسه بيجاوب' : 'لسه مادخلش بالكود')
       ]),
+      st.code ? el('p', { class: 'rm-small rm-center', style: 'margin:0;line-height:1.8' }, [
+        'اتأكدوا إن شريكك على نفس الكود: ',
+        el('b', { dir: 'ltr', text: fmtCode(st.code) })
+      ]) : null,
       el('div', { class: 'rm-stack' }, [
         el('button', { class: 'rm-btn rm-outline', type: 'button', text: 'شوف لو خلّص', onclick: route }),
         privateLinkNote()
