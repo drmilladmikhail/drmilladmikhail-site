@@ -1965,5 +1965,73 @@
       "https://pubmed.ncbi.nlm.nih.gov/43197696/"
     ],
     "added": "2026-12-17"
+  },
+  {
+    "pmid": "43204589",
+    "doi": "10.1371/journal.pmen.0000778",
+    "title": "Inpatient mental health rehabilitation in the NHS and independent sector: A qualitative study of patient, staff and carer perspectives",
+    "title_ar": "التأهيل النفسي للمرضى المقيمين في مرافق هيئة الخدمات الصحية الوطنية والقطاع المستقل: دراسة نوعية لوجهات نظر المرضى والعاملين ومقدّمي الرعاية",
+    "abstract": "Inpatient mental health rehabilitation services specialise in treating people with complex mental health problems. Disinvestment in NHS inpatient rehabilitation in the United Kingdom has led to increased use of the independent sector. However, the independent sector has been criticised due to longer admissions and services that are further from people’s homes. This study aimed to compare the two sectors regarding staff, patient and relative perspectives. Ten inpatient rehabilitation services were purposively sampled (five in the NHS, five in the independent sector), as part of a national research programme in England comparing quality and outcomes in NHS and independent sector services. Staff focus groups were conducted at each unit and individual interviews were conducted with patients and their relatives. Data were analysed using a framework approach, identifying similarities and differences between the two sectors. Services in both sectors appeared to have similar aims and provide similar treatments, but their cultures reflected different systems. NHS staff were acutely aware of bed pressure within their local inpatient mental health system and the need to minimise admission lengths, whilst independent sector staff acknowledged potential motivators to keep patients in hospital. Staff in both sectors perceived their services as providing for highly complex patients but independent sector staff described a more restrictive approach than NHS staff. Patients and their relatives generally reported being satisfied with treatment in both sectors, but more restrictive practices were reported in those treated in independent sector services. These differences may help explain why patients treated in the independent sector have longer admissions.",
+    "abstract_ar": "تتخصص خدمات التأهيل النفسي للمرضى المقيمين في علاج الأشخاص الذين يعانون من مشكلات نفسية معقّدة. وقد أدّى تراجع الاستثمار في خدمات التأهيل للمرضى المقيمين التابعة لهيئة الخدمات الصحية الوطنية (NHS) في المملكة المتحدة إلى زيادة الاعتماد على القطاع المستقل. لكن القطاع المستقل تعرّض لانتقادات بسبب طول فترات الإقامة وبُعد مرافقه عن منازل المرضى. هدفت هذه الدراسة إلى مقارنة القطاعين من وجهة نظر العاملين والمرضى وأقاربهم. واختيرت عمدًا عشر خدمات للتأهيل النفسي للمرضى المقيمين، خمس منها تابعة للهيئة وخمس للقطاع المستقل، ضمن برنامج بحثي وطني في إنجلترا يقارن جودة الخدمات ونتائجها في القطاعين. وعُقدت مجموعات نقاش بؤرية للعاملين في كل وحدة، وأُجريت مقابلات فردية مع المرضى وأقاربهم. وحُلّلت البيانات باستخدام منهج التحليل الإطاري لتحديد أوجه التشابه والاختلاف بين القطاعين. وبدا أن الخدمات في القطاعين تتشابه في أهدافها والعلاجات التي تقدّمها، لكن ثقافات العمل فيها عكست اختلاف النظامين. وكان العاملون في الهيئة على دراية واضحة بالضغط على الأسرّة في منظومة خدمات الصحة النفسية المحلية للمرضى المقيمين، وبالحاجة إلى تقليص مدة الإقامة قدر الإمكان، بينما أقرّ العاملون في القطاع المستقل بوجود دوافع محتملة لإبقاء المرضى في المستشفى. ورأى العاملون في القطاعين أن خدماتهم ترعى مرضى ذوي حالات شديدة التعقيد، لكن العاملين في القطاع المستقل وصفوا نهجًا أكثر تقييدًا مما وصفه العاملون في الهيئة. وأفاد المرضى وأقاربهم عمومًا بالرضا عن العلاج في القطاعين، إلا أن الإفادات أشارت إلى ممارسات أشد تقييدًا لدى من تلقّوا العلاج في مرافق القطاع المستقل. وقد تساعد هذه الاختلافات على تفسير طول فترات إقامة المرضى الذين يتلقّون العلاج في القطاع المستقل.",
+    "authors": [
+      "Bella Branch",
+      "Annalise Keller",
+      "Nia Barber",
+      "Christian Dalton-Locke",
+      "Helen Killaspy",
+      "Katherine Barrett",
+      "Caroline Clarke",
+      "Artemis Igoumenou",
+      "Jing Yi (Jessica) Weng",
+      "Gerry Leavey"
+    ],
+    "journal": "PLOS Mental Health",
+    "journal_ar": "بلوس للصحة النفسية",
+    "volume": "3",
+    "issue": "12",
+    "issue_ar": "ديسمبر 2026",
+    "issue_en": "December 2026",
+    "pages": "e0000778",
+    "published": "2026-12-17",
+    "license": "CC BY 4.0",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "copyright": "© 2026 Branch et al. This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+    "source_urls": [
+      "https://journals.plos.org/mentalhealth/article?id=10.1371/journal.pmen.0000778",
+      "https://pubmed.ncbi.nlm.nih.gov/43204589/"
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "pmid": "43204579",
+    "doi": "10.1371/journal.pone.0364195",
+    "title": "Associations between physical fitness and mental health in Chinese preschoolers: A cross-sectional mediation analysis",
+    "title_ar": "العلاقة بين اللياقة البدنية والصحة النفسية لدى أطفال ما قبل المدرسة في الصين: تحليل مقطعي للوساطة",
+    "abstract": "Background: The cross-sectional associations among physical fitness, physical self-concept and emotional and behavioural difficulties in preschool children remain incompletely characterized. We examined an indirect statistical association involving physical self-concept, without assuming temporal or causal ordering.\n\nMethods: The study included 320 children aged 3.0–6.0 years from five kindergartens in Nanchang, China: 167 boys (52.2%) and 153 girls (47.8%). Fitness was computed from sex-standardized field-test scores, physical self-concept was assessed using a pictorial child interview, and emotional and behavioural difficulties were assessed using the parent-reported Strengths and Difficulties Questionnaire (SDQ). Adjusted regression models used 303 complete cases, with kindergarten-clustered inference and sensitivity analyses.\n\nResults: The standardized indirect association involving physical self-concept was small (a × b = −0.133; cluster-bootstrap 95% confidence interval −0.206 to −0.081). The adjusted total association was not statistically significant (β = −0.311; 95% confidence interval −0.633 to 0.011; p = 0.058), and the unadjusted fitness–SDQ correlation was weak (r = −0.131). An exploratory reverse decomposition also yielded an indirect interval excluding zero. Interpretation is limited by low SDQ consistency across difficulty domains (α = 0.484; ω = 0.493), strong age–fitness overlap (r = 0.924), limited self-concept validity in three-year-olds, and only five clusters.\n\nConclusions: The data show a small indirect statistical association consistent with mediation, but do not establish a mechanism, directionality or bidirectional effects. The overall fitness–mental health association remains uncertain. These findings do not establish mental-health benefits of fitness or competence-focused programmes; longitudinal studies and adequately clustered intervention trials are needed.",
+    "abstract_ar": "الخلفية: لا يزال توصيف الارتباطات المقطعية بين اللياقة البدنية ومفهوم الذات البدنية والصعوبات الانفعالية والسلوكية لدى أطفال ما قبل المدرسة غير مكتمل. درسنا ارتباطًا إحصائيًا غير مباشر يمرّ عبر مفهوم الذات البدنية، من دون افتراض ترتيب زمني أو سببي.\n\nالطرق: شملت الدراسة 320 طفلًا تتراوح أعمارهم بين 3.0 و6.0 سنوات، من خمس رياض أطفال في نانتشانغ بالصين: 167 ولدًا (52.2%) و153 بنتًا (47.8%). وحُسبت اللياقة من درجات اختبارات ميدانية مُعيّرة بحسب الجنس، وقُيّم مفهوم الذات البدنية من خلال مقابلة مع الطفل تستعين بالصور، وقُيّمت الصعوبات الانفعالية والسلوكية باستخدام استبيان نقاط القوة والصعوبات (SDQ) الذي أجاب عنه الوالدان. واستُخدمت بيانات 303 حالات مكتملة في نماذج الانحدار المضبوطة، مع مراعاة تجمّع الأطفال بحسب الروضة عند الاستدلال الإحصائي وإجراء تحليلات الحساسية.\n\nالنتائج: كان الارتباط غير المباشر المُعيّر عبر مفهوم الذات البدنية صغيرًا (a × b = −0.133؛ فاصل الثقة 95% بإعادة المعاينة على مستوى المجموعات: من −0.206 إلى −0.081). ولم يكن الارتباط الكلي بعد الضبط ذا دلالة إحصائية (β = −0.311؛ فاصل الثقة 95%: من −0.633 إلى 0.011؛ p = 0.058)، وكان معامل الارتباط غير المضبوط بين اللياقة ودرجات الاستبيان ضعيفًا (r = −0.131). وأعطى تحليل استكشافي عكسي أيضًا فاصلًا للارتباط غير المباشر لا يشمل الصفر. ويحدّ من تفسير النتائج انخفاض اتساق الاستبيان عبر مجالات الصعوبات (α = 0.484؛ ω = 0.493)، وقوة التداخل بين العمر واللياقة (r = 0.924)، ومحدودية صدق قياس مفهوم الذات لدى الأطفال في سن الثالثة، واقتصار العينة على خمس مجموعات.\n\nالاستنتاجات: تُظهر البيانات ارتباطًا إحصائيًا غير مباشر صغيرًا يتّسق مع الوساطة، لكنها لا تثبت آليةً أو اتجاهًا للارتباط أو وجود تأثيرات متبادلة. ولا يزال الارتباط الإجمالي بين اللياقة البدنية والصحة النفسية غير محسوم. ولا تثبت هذه النتائج أن اللياقة أو البرامج التي تركّز على تنمية الكفاءة تعود بفوائد على الصحة النفسية؛ لذا ثمة حاجة إلى دراسات طولية وتجارب تدخّلية تشمل عددًا كافيًا من المجموعات.",
+    "authors": [
+      "Haiyun Li",
+      "Weilun Zhao",
+      "Xinyi Hu",
+      "Fang Wan",
+      "Pengpeng Dong",
+      "Weimin Zhang"
+    ],
+    "journal": "PLOS One",
+    "journal_ar": "بلوس وان",
+    "volume": "21",
+    "issue": "12",
+    "issue_ar": "ديسمبر 2026",
+    "issue_en": "December 2026",
+    "pages": "e0364195",
+    "published": "2026-12-17",
+    "license": "CC BY 4.0",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "copyright": "© 2026 Li et al. This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+    "source_urls": [
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364195",
+      "https://pubmed.ncbi.nlm.nih.gov/43204579/"
+    ],
+    "added": "2026-12-18"
   }
 ]
