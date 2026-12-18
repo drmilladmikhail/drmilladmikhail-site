@@ -26,6 +26,7 @@ SAME_AS = [
     "https://www.youtube.com/channel/UCTR2Y82KQ3743gUk6GgsIgA",
     "https://www.amazon.com/stores/author/B0HQ931MJP",
     "https://www.linkedin.com/in/dr-millad-mikhail-a57b0b215",
+    "https://www.facebook.com/share/1FfpLUXe6s/",  # his Facebook (link he sent 2026-12-17; swap for the permanent address when known)
     "https://blog.drmilladmikhail.com/",
     "https://orcid.org/0009-0002-9254-367X",
     "https://www.credly.com/badges/5a6796c0-5e1a-4ad5-b1af-fb64254e81cf/public_url",
