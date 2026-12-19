@@ -262,7 +262,7 @@ def article_page(a, prev_items, en_slugs=frozenset()):
     refs_block = ("" if not refs else
                   '<section class="refs" aria-labelledby="refs-' + a["slug"] + '"><h2 id="refs-' + a["slug"] + '">مراجع للاستزادة</h2>'
                   '<p class="refs-note">مصادر علمية وموثوقة لو حابب تقرا أكتر عن الموضوع (أغلبها بالإنجليزي).</p><ol>'
-                  + "".join(f'<li><a href="{esc(r["url"])}" target="_blank" rel="noopener" lang="en" dir="ltr">{esc(r["title"])}</a></li>' for r in refs)
+                  + "".join(f'<li><a href="{esc(r["url"])}" target="_blank" rel="noopener" lang="{("ar" if r.get("lang") == "ar" else "en")}" dir="{("rtl" if r.get("lang") == "ar" else "ltr")}">{esc(r["title"])}</a></li>' for r in refs)
                   + "</ol></section>")
     return f'''<!doctype html>
 <html lang="ar" dir="rtl">
