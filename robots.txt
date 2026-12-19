@@ -41,3 +41,4 @@ Disallow: /content/
 Disallow: /tools/
 
 Sitemap: https://drmilladmikhail.com/sitemap.xml
+Sitemap: https://drmilladmikhail.com/sitemap-images.xml
