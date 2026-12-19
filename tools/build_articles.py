@@ -548,6 +548,9 @@ def sitemap(items):
         if os.path.exists(os.path.join(ROOT, slug, "index.html")):
             urls.append((f"{SITE}/{slug}/", "2026-11-05", False))
     from pathlib import Path
+    for path in sorted((Path(ROOT) / "newsletter" / "issues").glob("*/index.html")):
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", path.parent.name):
+            urls.append((f"{SITE}/newsletter/issues/{path.parent.name}/", path.parent.name, False))
     for path in sorted((Path(ROOT) / "life-tools").glob("*/index.html")) if os.path.isdir(os.path.join(ROOT, "life-tools")) else []:
         urls.append((f"{SITE}/life-tools/{path.parent.name}/", "2026-11-09", False))
     # Static glossary pages are generated before the final sitemap pass.
