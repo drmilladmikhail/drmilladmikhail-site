@@ -257,6 +257,16 @@ def publications_page(ba, page, write):
   <section class="section">
     <div class="wrap narrow id-page">
 {th}
+      <article class="pub" id="meaning-guidance-2025">
+        <p class="pub-kind">أبحاث منشورة</p>
+        <h2>فعالية برنامج قائم على نظرية الإرشاد بالمعنى في تحسين مستوى المناعة النفسية لدى طلاب الجامعة</h2>
+        <p>بحث منشور لد. ميلاد ميخائيل، ومفهرس باسم <strong>ميلاد منير حكيم</strong>.</p>
+        <p>مجلة كلية التربية بالإسماعيلية، جامعة قناة السويس، سبتمبر ٢٠٢٥. المجلد ٦٣، العدد ١، الصفحات ١–٢٤.</p>
+        <p>اختبر البحث برنامج إرشاد بالمعنى مع طلاب جامعيين. العينة التجريبية للدراسة كانت ٦٠ طالب وطالبة، موزعين على مجموعتين. النتائج تخص العينة دي، ومش دليل على إن البرنامج هيدي نفس النتيجة مع أي شخص.</p>
+        <p><a href="https://search.mandumah.com/Record/1619934">سجل البحث والملخص</a> · <a href="https://api.crossref.org/works/10.21608/jfes.2025.455071">بيانات النشر في <bdi>Crossref</bdi></a> · <a href="https://orcid.org/0009-0002-9254-367X">الملف البحثي على <bdi>ORCID</bdi></a></p>
+        <p>معرّف البحث: <bdi dir="ltr">10.21608/jfes.2025.455071</bdi></p>
+        <p><strong>اقرأ عن موضوع البحث بالعربي:</strong> <a href="/articles/logotherapy-meaning/">العلاج بالمعنى</a> · <a href="/articles/psychological-immune-system/">المناعة النفسية</a></p>
+      </article>
       <h2>أبحاث مقدّمة في مؤتمرات علمية</h2>
       <ul class="id-list pub-conf">
         {conf}
