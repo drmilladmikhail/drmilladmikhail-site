@@ -238,6 +238,7 @@ def article_page(a, others):
     more_block = f'<div class="more"><h2>More articles</h2><ul class="cards">\n        {more}\n      </ul></div>' if more else ""
     recording = os.path.join(ROOT, "assets", "article-audio", f"en-{s}.mp3")
     listen = '<script src="/assets/listen.js" defer></script>\n' if os.path.isfile(recording) else ""
+    media = '<script src="/assets/article-short.js" defer></script>\n' if listen else ""
     return head(f'{a["title"]} | Dr. Millad Mikhail', a["description"], url, ar_url, img, a["image_alt"], "article") + f'''
 <meta property="article:published_time" content="{a["date"]}">
 <script type="application/ld+json">
@@ -285,7 +286,7 @@ def article_page(a, others):
   </article>
 </main>
 {FOOTER}
-{listen}</body>
+{listen}{media}</body>
 </html>
 '''
 

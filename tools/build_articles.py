@@ -331,6 +331,7 @@ def article_page(a, prev_items, en_slugs=frozenset()):
 </main>
 {FOOTER}
 <script src="/assets/listen.js" defer></script>
+<script src="/assets/article-short.js" defer></script>
 <script src="/assets/share.js" defer></script>
 <script src="/assets/helper.js" defer></script>
 </body>

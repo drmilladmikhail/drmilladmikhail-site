@@ -235,11 +235,6 @@ def main():
             if "</body>" not in t:
                 continue
             old = t
-            # The launch pilot is intentionally only this Arabic article. Keep
-            # the flag here until both article generators emit the final tag.
-            if os.path.relpath(dirpath, ROOT).replace(os.sep, '/') == 'articles/people-pleasing-saying-no' and fn == 'index.html' and ARTICLE_SHORT_SCRIPT not in t:
-                listen = '<script src="/assets/listen.js" defer></script>'
-                t = t.replace(listen, listen + '\n' + ARTICLE_SHORT_SCRIPT, 1)
             t = re.sub(r'<meta http-equiv="Content-Security-Policy"[^>]*>\n?<meta name="referrer"[^>]*>\n?', "", t)
             t = re.sub(r'(<meta charset="utf-8">\n?)', lambda m: m.group(1) + page_security(t), t, count=1, flags=re.I)
             t = identity_ld.apply_page(self_host_fonts(inject_depth3d(t)))
