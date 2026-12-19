@@ -45,6 +45,21 @@ GA4_TAG = f'<script src="/assets/ga4.js" data-ga4="{GA4_ID}" defer></script>' if
 GA4_RE = re.compile(r'<script src="/assets/ga4\.js[^"]*" data-ga4="[^"]*" defer></script>\n?')
 SECURITY = (f'<meta http-equiv="Content-Security-Policy" content="{CSP}">\n'
             '<meta name="referrer" content="strict-origin-when-cross-origin">\n')
+ARTICLE_SHORT_SCRIPT = '<script src="/assets/article-short.js" defer></script>'
+
+
+def page_security(text):
+    # Only prepared article pages may load the two YouTube IFrame API script paths.
+    # The actual player is already permitted by the site's youtube-nocookie frame-src.
+    if ARTICLE_SHORT_SCRIPT not in text:
+        return SECURITY
+    return SECURITY.replace(
+        "script-src 'self' ",
+        "script-src 'self' https://www.youtube.com/iframe_api https://www.youtube.com/s/player/ ",
+        1,
+    )
+
+
 SKIP_DIRS = {".git", ".github", "tools", "node_modules", "content", "docs"}
 
 
@@ -220,8 +235,13 @@ def main():
             if "</body>" not in t:
                 continue
             old = t
+            # The launch pilot is intentionally only this Arabic article. Keep
+            # the flag here until both article generators emit the final tag.
+            if os.path.relpath(dirpath, ROOT).replace(os.sep, '/') == 'articles/people-pleasing-saying-no' and fn == 'index.html' and ARTICLE_SHORT_SCRIPT not in t:
+                listen = '<script src="/assets/listen.js" defer></script>'
+                t = t.replace(listen, listen + '\n' + ARTICLE_SHORT_SCRIPT, 1)
             t = re.sub(r'<meta http-equiv="Content-Security-Policy"[^>]*>\n?<meta name="referrer"[^>]*>\n?', "", t)
-            t = re.sub(r'(<meta charset="utf-8">\n?)', lambda m: m.group(1) + SECURITY, t, count=1, flags=re.I)
+            t = re.sub(r'(<meta charset="utf-8">\n?)', lambda m: m.group(1) + page_security(t), t, count=1, flags=re.I)
             t = identity_ld.apply_page(self_host_fonts(inject_depth3d(t)))
             t = identity_ld.apply_hub(t, os.path.relpath(dirpath, ROOT).replace(os.sep, '/'))
             t = FOOTER_DUP_RE.sub("", t)
