@@ -33,10 +33,13 @@ LINKEDIN = "https://www.linkedin.com/in/dr-millad-mikhail-a57b0b215"
 BLOG = "https://blog.drmilladmikhail.com/"
 SCHOLAR = "https://scholar.google.com/citations?user=UqHInq0AAAAJ"
 GOODREADS = "https://www.goodreads.com/author/show/73331777.Dr_Millad_Mikhail"
+BOOKBUB = "https://www.bookbub.com/authors/millad-mikhail"
+FACEBOOK = "https://www.facebook.com/millad.mounir"
+AMAZON_AUTHOR = "https://www.amazon.com/stores/author/B0HQ931MJP"
 BOOK_AR = "https://www.amazon.com/dp/B0HPNCYWWS"
 BOOK_EN = "https://www.amazon.com/dp/B0HPRPSPWF"
 OG_PHOTO = f"{SITE}/assets/og/about.jpg"  # share card with his official photo
-ABOUT_UPDATED = "2026-12-15"  # profile pages: official photo added (books added 2026-12-14)
+ABOUT_UPDATED = "2026-12-19"  # profile links (BookBub, Amazon, Facebook) added; photo 2026-12-15; books 2026-12-14
 
 SCU = {"@type": "CollegeOrUniversity", "name": "Suez Canal University", "alternateName": "جامعة قناة السويس"}
 TANTA = {"@type": "CollegeOrUniversity", "name": "Tanta University", "alternateName": "جامعة طنطا"}
@@ -92,7 +95,7 @@ def person_core(extra=None):
     d = {"@type": "Person", "@id": PERSON_ID, "name": "Dr. Millad Mikhail",
          "alternateName": ["د. ميلاد ميخائيل", "Millad Mikhail", "ميلاد منير ميخائيل", "د. ميلاد منير"],
          "url": f"{SITE}/", "image": dict(identity_ld.PHOTO),
-         "sameAs": [YOUTUBE, LINKEDIN, ORCID, BLOG, WES]}
+         "sameAs": list(identity_ld.SAME_AS)}
     d.update(extra or {})
     return d
 
@@ -177,14 +180,18 @@ def about_page(ba, page, write):
         <li><a href="{ORCID}" rel="me noopener" target="_blank">ORCID (الهوية البحثية)</a></li>
         <li><a href="{SCHOLAR}" rel="me noopener" target="_blank">Google Scholar</a></li>
         <li><a href="{GOODREADS}" rel="me noopener" target="_blank">صفحة الكاتب على Goodreads</a></li>
+        <li><a href="{AMAZON_AUTHOR}" rel="me noopener" target="_blank">صفحة الكاتب على أمازون</a></li>
+        <li><a href="{BOOKBUB}" rel="me noopener" target="_blank">صفحة الكاتب على BookBub</a></li>
+        <li><a href="{FACEBOOK}" rel="me noopener" target="_blank">فيسبوك</a></li>
         <li><a href="{BLOG}" rel="me noopener" target="_blank">مدونة «راحة البال»</a></li>
         <li><a href="/en/about/" hreflang="en" lang="en">About Dr. Millad Mikhail (English)</a></li>
       </ul>
-      <p class="id-updated">آخر تحديث للصفحة: <time datetime="{ABOUT_UPDATED}">15 ديسمبر 2026</time></p>
+      <p class="id-updated">آخر تحديث للصفحة: <time datetime="{ABOUT_UPDATED}">19 ديسمبر 2026</time></p>
     </div>
   </section>'''
     ld = page_ld("ProfilePage", url, "عن د. ميلاد ميخائيل", desc, cld, {
         "dateModified": ABOUT_UPDATED,
+        "primaryImageOfPage": {"@id": identity_ld.PHOTO["@id"]},
         "mainEntity": person_core({"jobTitle": "Mental Health Educator and Author", "description": desc, "knowsLanguage": ["ar", "en"],
                                    "alumniOf": [SCU, TANTA],
                                    "memberOf": {"@type": "Organization", "name": "American Psychological Association", "alternateName": "APA"}})})
@@ -325,6 +332,7 @@ def en_about_page():
         {"@type": "ListItem", "position": 2, "name": "About"}]}
     ld = page_ld("ProfilePage", url, "About Dr. Millad Mikhail", desc, cld, {
         "dateModified": ABOUT_UPDATED,
+        "primaryImageOfPage": {"@id": identity_ld.PHOTO["@id"]},
         "mainEntity": person_core({"jobTitle": "Mental Health Educator and Author", "description": desc,
                                    "alumniOf": [SCU, TANTA], "knowsLanguage": ["ar", "en"],
                                    "memberOf": {"@type": "Organization", "name": "American Psychological Association", "alternateName": "APA"}})}, lang="en")
@@ -407,9 +415,12 @@ def en_about_page():
         <li><a href="{WES}" rel="me noopener" target="_blank">WES credential badge</a></li>
         <li><a href="{SCHOLAR}" rel="me noopener" target="_blank">Google Scholar</a></li>
         <li><a href="{GOODREADS}" rel="me noopener" target="_blank">Goodreads author page</a></li>
+        <li><a href="{AMAZON_AUTHOR}" rel="me noopener" target="_blank">Amazon author page</a></li>
+        <li><a href="{BOOKBUB}" rel="me noopener" target="_blank">BookBub author page</a></li>
+        <li><a href="{ORCID}" rel="me noopener" target="_blank">ORCID</a></li>
         <li><a href="/about/" hreflang="ar" lang="ar">عن د. ميلاد ميخائيل (العربية)</a></li>
       </ul>
-      <p class="id-updated">Last updated: <time datetime="{ABOUT_UPDATED}">December 15, 2026</time></p>
+      <p class="id-updated">Last updated: <time datetime="{ABOUT_UPDATED}">December 19, 2026</time></p>
     </div>
   </section>
 </main>
