@@ -191,6 +191,7 @@ def about_page(ba, page, write):
   </section>'''
     ld = page_ld("ProfilePage", url, "عن د. ميلاد ميخائيل", desc, cld, {
         "dateModified": ABOUT_UPDATED,
+        "primaryImageOfPage": {"@id": identity_ld.PHOTO["@id"]},
         "mainEntity": person_core({"jobTitle": "Mental Health Educator and Author", "description": desc, "knowsLanguage": ["ar", "en"],
                                    "alumniOf": [SCU, TANTA],
                                    "memberOf": {"@type": "Organization", "name": "American Psychological Association", "alternateName": "APA"}})})
@@ -331,6 +332,7 @@ def en_about_page():
         {"@type": "ListItem", "position": 2, "name": "About"}]}
     ld = page_ld("ProfilePage", url, "About Dr. Millad Mikhail", desc, cld, {
         "dateModified": ABOUT_UPDATED,
+        "primaryImageOfPage": {"@id": identity_ld.PHOTO["@id"]},
         "mainEntity": person_core({"jobTitle": "Mental Health Educator and Author", "description": desc,
                                    "alumniOf": [SCU, TANTA], "knowsLanguage": ["ar", "en"],
                                    "memberOf": {"@type": "Organization", "name": "American Psychological Association", "alternateName": "APA"}})}, lang="en")
