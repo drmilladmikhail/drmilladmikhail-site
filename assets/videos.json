@@ -306,6 +306,22 @@
    "order": 10000,
    "published": "2026-12-17",
    "description": "https://drmilladmikhail.com/articles/perfectionism-never-good-enough/\n\nالكل شايف إن شغلك حلو، وإنت مش شايف غير الغلطة؟ قبل ما تبدأ، جرّب تحدد إيه اللي يخلي المهمة «كويسة كفاية». مش كل حاجة محتاجة تبقى مثالية عشان تخلص.\n\nلو الرابط مش بيفتح، ابحث بعنوان المقال «المثالية: ليه مفيش حاجة كفاية؟» على drmilladmikhail.com."
+  },
+  {
+   "id": "FhLUYskt4MY",
+   "title": "إرضاء الناس وقول لأ",
+   "short": true,
+   "order": 10000,
+   "published": "2026-12-18",
+   "description": "https://drmilladmikhail.com/articles/people-pleasing-saying-no/\n\nبتقول «آه» بسرعة وبعدين تندم؟ جرّب تدي نفسك وقت: «هراجع اللي ورايا وأرد عليك». مش لازم تقرر في نفس اللحظة.\n\nلو الرابط مش بيفتح، ابحث بعنوان المقال «إرضاء الناس وقول لأ» على drmilladmikhail.com."
+  },
+  {
+   "id": "B_1giAqecRQ",
+   "title": "المثالية: ليه مفيش حاجة كفاية؟",
+   "short": true,
+   "order": 10001,
+   "published": "2026-12-18",
+   "description": "https://drmilladmikhail.com/articles/perfectionism-never-good-enough/\n\nالكل شايف إن شغلك حلو، وإنت مش شايف غير الغلطة؟ قبل ما تبدأ، جرّب تحدد إيه اللي يخلي المهمة «كويسة كفاية». مش كل حاجة محتاجة تبقى مثالية عشان تخلص.\n\nلو الرابط مش بيفتح، ابحث بعنوان المقال «المثالية: ليه مفيش حاجة كفاية؟» على drmilladmikhail.com."
   }
  ],
  "featured": [
@@ -403,7 +419,9 @@
   "vDFfwbmVnBg": "sexuality",
   "5Dy-RilTZSY": "covid",
   "0vF0mOkTUwY": "covid",
-  "ywZf7_jFkjw": "other"
+  "ywZf7_jFkjw": "other",
+  "FhLUYskt4MY": "other",
+  "B_1giAqecRQ": "other"
  },
  "pinned": [
   "ICDZ6fCb1h0",
