@@ -26,12 +26,14 @@ SAME_AS = [
     "https://www.youtube.com/channel/UCTR2Y82KQ3743gUk6GgsIgA",
     "https://www.amazon.com/stores/author/B0HQ931MJP",
     "https://www.linkedin.com/in/dr-millad-mikhail-a57b0b215",
-    "https://www.facebook.com/share/1FfpLUXe6s/",  # his Facebook (link he sent 2026-12-17; swap for the permanent address when known)
+    "https://www.facebook.com/millad.mounir",  # his Facebook profile (permanent address of the share link he sent 2026-12-17; checked 2026-12-19)
+    "https://www.facebook.com/dr.millad.mounir",  # his public Facebook page (links to drmilladmikhail.com and his YouTube; checked 2026-12-19)
     "https://blog.drmilladmikhail.com/",
     "https://orcid.org/0009-0002-9254-367X",
     "https://www.credly.com/badges/5a6796c0-5e1a-4ad5-b1af-fb64254e81cf/public_url",
     "https://www.goodreads.com/author/show/73331777.Dr_Millad_Mikhail",
     "https://scholar.google.com/citations?user=UqHInq0AAAAJ",
+    "https://www.bookbub.com/authors/millad-mikhail",  # BookBub author profile (claimed 2026-12-17; checked 2026-12-19)
 ]
 # His official photo (2026-12-15, his ask: the photo Google and AI tools show for him).
 # Same graduation photo as on Google Scholar, Goodreads and Amazon Author Central.
