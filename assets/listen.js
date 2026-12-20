@@ -31,7 +31,7 @@
   audio.style.width = '100%';
   audio.style.minHeight = '48px';
   audio.setAttribute('aria-labelledby', title.id);
-  audio.src = '/assets/article-audio/' + key + '.mp3';
+  audio.src = '/assets/article-audio/' + key + (newNarration ? '-narration' : '') + '.mp3';
 
   var rate = box.querySelector('.listen-rate');
   if (!rate && english) {
