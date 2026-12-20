@@ -243,11 +243,15 @@ def main():
             t = ensure_social(t)
             t = ensure_rss_link(t)
             t = ensure_robots_meta(t, os.path.relpath(dirpath, ROOT))
-            if TOKEN not in t:
+            # The guide for teens has no analytics; existing pages keep their current policy.
+            guide_without_tracking = os.path.relpath(path, ROOT) == os.path.join("paths", "thanaweya-guide", "index.html")
+            if guide_without_tracking:
+                t = t.replace(SNIPPET + "\n", "").replace(SNIPPET, "")
+            if not guide_without_tracking and TOKEN not in t:
                 i = t.rfind("</body>")
                 t = t[:i] + SNIPPET + "\n" + t[i:]
             t = GA4_RE.sub("", t)
-            if GA4_TAG and "</body>" in t:
+            if GA4_TAG and not guide_without_tracking and "</body>" in t:
                 i = t.rfind("</body>")
                 t = t[:i] + GA4_TAG + "\n" + t[i:]
             if t == old:

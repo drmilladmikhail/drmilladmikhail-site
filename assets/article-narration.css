@@ -1,0 +1,25 @@
+.listen .new-narration-head {
+  display: flex;
+  flex-basis: 100%;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+}
+.listen .new-narration-play {
+  background: #e2b35a;
+  border-color: #e2b35a;
+  color: #16243a;
+  font-weight: 700;
+  min-height: 44px;
+}
+.listen .new-narration-play:hover { background: #f5cc7d; }
+.listen .new-narration-play:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.listen .new-narration-credit { color: var(--muted); font-size: .8rem; }
+.listen .new-narration-label {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

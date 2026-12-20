@@ -262,7 +262,7 @@ def article_page(a, prev_items, en_slugs=frozenset()):
     refs_block = ("" if not refs else
                   '<section class="refs" aria-labelledby="refs-' + a["slug"] + '"><h2 id="refs-' + a["slug"] + '">مراجع للاستزادة</h2>'
                   '<p class="refs-note">مصادر علمية وموثوقة لو حابب تقرا أكتر عن الموضوع (أغلبها بالإنجليزي).</p><ol>'
-                  + "".join(f'<li><a href="{esc(r["url"])}" target="_blank" rel="noopener" lang="en" dir="ltr">{esc(r["title"])}</a></li>' for r in refs)
+                  + "".join(f'<li><a href="{esc(r["url"])}" target="_blank" rel="noopener" lang="{("ar" if r.get("lang") == "ar" else "en")}" dir="{("rtl" if r.get("lang") == "ar" else "ltr")}">{esc(r["title"])}</a></li>' for r in refs)
                   + "</ol></section>")
     return f'''<!doctype html>
 <html lang="ar" dir="rtl">
@@ -540,7 +540,7 @@ def sitemap(items):
             vids = [v for v in json.load(f).get("videos", []) if v.get("published")]
         urls.append((f"{SITE}/videos/", max([v["published"] for v in vids] or ["2026-11-05"]), False))
     # Core platform routes (keep them discoverable in the sitemap).
-    for slug in ("platform", "paths", "experts", "join-us", "research", "research/library", "my-space", "saved", "explore"):
+    for slug in ("platform", "paths", "paths/thanaweya-guide", "experts", "join-us", "research", "research/library", "my-space", "saved", "explore"):
         if os.path.exists(os.path.join(ROOT, slug, "index.html")):
             urls.append((f"{SITE}/{slug}/", "2026-11-07", False))
     # standalone pages built by tools/build_pages.py
@@ -548,6 +548,9 @@ def sitemap(items):
         if os.path.exists(os.path.join(ROOT, slug, "index.html")):
             urls.append((f"{SITE}/{slug}/", "2026-11-05", False))
     from pathlib import Path
+    for path in sorted((Path(ROOT) / "newsletter" / "issues").glob("*/index.html")):
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", path.parent.name):
+            urls.append((f"{SITE}/newsletter/issues/{path.parent.name}/", path.parent.name, False))
     for path in sorted((Path(ROOT) / "life-tools").glob("*/index.html")) if os.path.isdir(os.path.join(ROOT, "life-tools")) else []:
         urls.append((f"{SITE}/life-tools/{path.parent.name}/", "2026-11-09", False))
     # Static glossary pages are generated before the final sitemap pass.

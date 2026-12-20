@@ -1,5 +1,78 @@
 [
   {
+    "slug": "intrusive-thoughts-vs-ocd",
+    "title": "الفرق بين الفكرة المزعجة والوسواس القهري",
+    "description": "إيه الفرق بين الفكرة المزعجة والوسواس القهري؟ مثال قفل الباب يوضح إمتى الشك والمراجعة يستهلكوا وقتك، وإزاي تبدأ تتكلم مع متخصص من غير ما تشخّص نفسك.",
+    "summary": "إن فكرة مش على هواك تيجي في بالك، حتى لو كانت غريبة أو خوّفتك، مش معناه إن عندك وسواس قهري. اللي يستاهل تاخد بالك منه هو النمط: أفكار بتتكرر وبتتعبك، أو تصرفات ومراجعات بتحس إنك مضطر تعملها عشان ترتاح، أو الاتنين. لو ده بياخد من وقتك أو معطّل يومك، يستاهل تتكلم مع متخصص بدل ما تحاول تشخّص نفسك من فكرة واحدة.",
+    "refs": [
+      {
+        "title": "NHS: الوساوس والأفعال القهرية",
+        "url": "https://www.nhs.uk/mental-health/conditions/obsessive-compulsive-disorder-ocd/symptoms/",
+        "lang": "ar"
+      },
+      {
+        "title": "NIMH: إمتى الأفكار والتصرفات المتكررة تعطل اليوم؟",
+        "url": "https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over",
+        "lang": "ar"
+      },
+      {
+        "title": "IOCDF: الفرق بين العادات والأفعال القهرية",
+        "url": "https://iocdf.org/about-ocd/",
+        "lang": "ar"
+      },
+      {
+        "title": "NHS: نظرة عامة عن الوسواس القهري وطلب المساعدة",
+        "url": "https://www.nhs.uk/mental-health/conditions/obsessive-compulsive-disorder-ocd/overview/",
+        "lang": "ar"
+      }
+    ],
+    "reviewed_on": "2026-12-19",
+    "date": "2026-12-20",
+    "minutes": 4,
+    "category": "anxiety-mental-health",
+    "image": "art-intrusive-thoughts-vs-ocd",
+    "image_alt": "شاب واقف قدام باب شقته، وخط داير بيوضح إزاي السؤال بيرجع تاني"
+  },
+  {
+    "slug": "anxiety-during-pregnancy",
+    "title": "قلقانة طول الحمل؟ إمتى أطلب مساعدة وإزاي شريكي يساندني؟",
+    "description": "القلق أثناء الحمل: إمتى تتكلمي مع دكتورة النسا؟ مثال عملي، وجملة تساعدك تبدأي الكلام في الكشف، وأربع طرق لشريكك يساندك بيها من غير ما يقلّل من اللي حاسّة بيه.",
+    "summary": "القلق قبل كشف أو تحليل في الحمل مفهوم. لكن لو بقى صعب تهدّيه، أو بدأ يأثر على نومك ويومك، اتكلمي مع الدكتور اللي متابع حملك. مش لازم يبقى عندك اسم للي حاسّة بيه عشان تطلبي مساعدة. ولو إنت شريكها، البداية مش إنك تقول لها «مفيش حاجة تخوّف». البداية إنك تسمعها وتسألها إيه اللي ممكن يخفّف عنها النهاردة.",
+    "refs": [
+      {
+        "title": "NHS: القلق أثناء الحمل",
+        "url": "https://www.nhs.uk/pregnancy/mental-health-in-pregnancy-and-after-the-birth/anxiety-in-pregnancy/",
+        "lang": "ar"
+      },
+      {
+        "title": "ACOG: القلق والحمل",
+        "url": "https://www.acog.org/womens-health/faqs/anxiety-and-pregnancy",
+        "lang": "ar"
+      },
+      {
+        "title": "Tommy’s: المشاعر أثناء الحمل، دليل للشريك",
+        "url": "https://www.tommys.org/pregnancy-information/dads-and-partners/your-partners-emotions-during-pregnancy",
+        "lang": "ar"
+      },
+      {
+        "title": "NICHD: إزاي الشريك والأهل والأصحاب يساندوا",
+        "url": "https://www.nichd.nih.gov/ncmhep/initiatives/moms-mental-health-matters/partners-family-friends",
+        "lang": "ar"
+      },
+      {
+        "title": "CDC: علامات الخطر اللي تستدعي رعاية عاجلة أثناء الحمل",
+        "url": "https://www.cdc.gov/hearher/maternal-warning-signs/",
+        "lang": "ar"
+      }
+    ],
+    "reviewed_on": "2026-12-19",
+    "date": "2026-12-20",
+    "minutes": 4,
+    "category": "anxiety-mental-health",
+    "image": "art-anxiety-during-pregnancy",
+    "image_alt": "ست حامل بتتكلم مع شريكها على ترابيزة عليها نوتة وكوبايتين"
+  },
+  {
     "slug": "yelling-at-kids-regret",
     "title": "بتعصّب على عيالي وبندم بعدها: أعمل إيه عشان أبطّل؟",
     "description": "بتتعصّب على عيالك وتزعق أو تضرب وبعدها تندم؟ افهم ليه ده بيحصل، والأبحاث بتقول إيه، وإزاي تصالح ابنك من غير ما تفقد هيبتك وتمنع المرة الجاية.",
@@ -426,6 +499,11 @@
       {
         "title": "Wilson & Gilbert (2005). Affective forecasting: knowing what to want. Current Directions in Psychological Science (summary, Stanford Center on Longevity)",
         "url": "https://longevity.stanford.edu/affective-forecasting-knowing-what-to-want/"
+      },
+      {
+        "title": "حكيم، ميلاد منير (٢٠٢٥). فعالية برنامج قائم على نظرية الإرشاد بالمعنى في تحسين مستوى المناعة النفسية لدى طلاب الجامعة. مجلة كلية التربية بالإسماعيلية، ٦٣(١)، ١–٢٤.",
+        "url": "https://search.mandumah.com/Record/1619934",
+        "lang": "ar"
       }
     ],
     "minutes": 5,
@@ -508,6 +586,11 @@
       {
         "title": "Steger, Frazier, Oishi & Kaler (2006). The Meaning in Life Questionnaire. Journal of Counseling Psychology, 53(1), 80–93",
         "url": "https://doi.org/10.1037/0022-0167.53.1.80"
+      },
+      {
+        "title": "حكيم، ميلاد منير (٢٠٢٥). فعالية برنامج قائم على نظرية الإرشاد بالمعنى في تحسين مستوى المناعة النفسية لدى طلاب الجامعة. مجلة كلية التربية بالإسماعيلية، ٦٣(١)، ١–٢٤.",
+        "url": "https://search.mandumah.com/Record/1619934",
+        "lang": "ar"
       }
     ],
     "minutes": 6,
