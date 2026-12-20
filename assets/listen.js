@@ -5,8 +5,9 @@
   if (!route) return;
   var english = !!route[1];
   var key = (english ? 'en-' : '') + route[2];
+  var newNarration = !english && (key === 'anxiety-during-pregnancy' || key === 'intrusive-thoughts-vs-ocd');
   var recorded = new Set(["anxious-avoidant-attraction", "build-resilience", "build-self-confidence", "burnout-signs-recovery", "cbt-explained", "child-phone-gaming-limits", "comparing-yourself-to-others", "couples-counseling", "dealing-with-angry-partner", "dealing-with-jealous-partner", "dealing-with-lying-partner", "dealing-with-narcissistic-partner", "dealing-with-stingy-partner", "does-therapy-work", "early-red-flags-love-bombing", "emotional-communication-couples", "emotionally-abusive-partner", "en-anxious-avoidant-attraction", "en-burnout-signs-recovery", "en-cbt-explained", "en-dealing-with-narcissistic-partner", "en-early-red-flags-love-bombing", "en-first-days-after-breakup", "en-four-attachment-styles", "en-grief-after-losing-loved-one", "en-helping-someone-in-abusive-relationship", "en-life-satisfaction", "en-marital-silence", "en-money-fights-couples", "en-panic-attack-what-to-do", "en-people-pleasing-saying-no", "en-procrastination-not-laziness", "en-psychiatrist-vs-psychologist", "en-sadness-vs-depression", "en-telling-children-about-divorce", "en-why-is-it-hard-to-leave", "en-why-we-choose-the-same-person", "exam-anxiety-thanaweya", "family-interference-marriage", "first-days-after-breakup", "first-year-of-marriage", "four-attachment-styles", "grief-after-losing-loved-one", "helping-someone-in-abusive-relationship", "life-satisfaction", "logotherapy-meaning", "marital-silence", "money-fights-couples", "online-therapy-vs-in-person", "overthinking-before-sleep", "panic-attack-what-to-do", "partner-with-addiction", "partner-with-anxiety-ocd", "partner-with-depression", "people-pleasing-saying-no", "perfectionism-never-good-enough", "postpartum-depression", "procrastination-not-laziness", "psychiatrist-vs-psychologist", "psychological-immune-system", "quick-temper-anger", "sadness-vs-depression", "self-criticism-harsh-inner-voice", "sexual-health-and-desire", "social-anxiety-nervous-around-people", "stingy-or-limited-means", "stubborn-teenager-talk-without-fighting", "telling-children-about-divorce", "trauma-after-hard-event", "trust-again-after-toxic-relationship", "why-is-it-hard-to-leave", "why-we-choose-the-same-person", "yelling-at-kids-regret"]);
-  if (!recorded.has(key)) return;
+  if (!newNarration && !recorded.has(key)) return;
 
   var box = document.querySelector('.listen');
   if (!box && english) {
@@ -58,7 +59,38 @@
       : 'الصوت مش متاح دلوقتي. جرّب تحدّث الصفحة، أو كمّل قراية المقال.';
   });
 
-  box.replaceChildren(title, audio);
+  if (newNarration) {
+    var style = document.createElement('link');
+    style.rel = 'stylesheet';
+    style.href = '/assets/article-narration.css?v=1';
+    document.head.appendChild(style);
+    var heading = document.createElement('div');
+    heading.className = 'new-narration-head';
+    var play = document.createElement('button');
+    play.type = 'button';
+    play.className = 'btn new-narration-play';
+    play.textContent = 'استمع للمقال';
+    title.textContent = 'النسخة الصوتية للمقال';
+    title.className = 'new-narration-label';
+    var credit = document.createElement('span');
+    credit.className = 'new-narration-credit';
+    credit.textContent = 'قراءة بصوت مولّد';
+    play.addEventListener('click', function () {
+      status.textContent = '';
+      if (!audio.paused) { audio.pause(); return; }
+      var request = audio.play();
+      if (request) request.catch(function (error) {
+        if (error.name !== 'AbortError') status.textContent = 'الصوت مش متاح دلوقتي. جرّب تاني، أو كمّل قراية المقال.';
+      });
+    });
+    audio.addEventListener('play', function () { play.textContent = 'إيقاف مؤقت'; });
+    audio.addEventListener('pause', function () { play.textContent = 'استمع للمقال'; });
+    audio.addEventListener('ended', function () { play.textContent = 'استمع للمقال'; });
+    heading.append(play, credit, title);
+    box.replaceChildren(heading, audio);
+  } else {
+    box.replaceChildren(title, audio);
+  }
   if (rate) box.appendChild(rate);
   box.appendChild(status);
   box.hidden = false;
