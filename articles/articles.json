@@ -1,5 +1,39 @@
 [
   {
+    "slug": "intrusive-thoughts-vs-ocd",
+    "title": "الفرق بين الفكرة المزعجة والوسواس القهري",
+    "description": "إيه الفرق بين الفكرة المزعجة والوسواس القهري؟ مثال قفل الباب يوضح إمتى الشك والمراجعة يستهلكوا وقتك، وإزاي تبدأ تتكلم مع متخصص من غير ما تشخّص نفسك.",
+    "summary": "إن فكرة مش على هواك تيجي في بالك، حتى لو كانت غريبة أو خوّفتك، مش معناه إن عندك وسواس قهري. اللي يستاهل تاخد بالك منه هو النمط: أفكار بتتكرر وبتتعبك، أو تصرفات ومراجعات بتحس إنك مضطر تعملها عشان ترتاح، أو الاتنين. لو ده بياخد من وقتك أو معطّل يومك، يستاهل تتكلم مع متخصص بدل ما تحاول تشخّص نفسك من فكرة واحدة.",
+    "refs": [
+      {
+        "title": "NHS: الوساوس والأفعال القهرية",
+        "url": "https://www.nhs.uk/mental-health/conditions/obsessive-compulsive-disorder-ocd/symptoms/",
+        "lang": "ar"
+      },
+      {
+        "title": "NIMH: إمتى الأفكار والتصرفات المتكررة تعطل اليوم؟",
+        "url": "https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over",
+        "lang": "ar"
+      },
+      {
+        "title": "IOCDF: الفرق بين العادات والأفعال القهرية",
+        "url": "https://iocdf.org/about-ocd/",
+        "lang": "ar"
+      },
+      {
+        "title": "NHS: نظرة عامة عن الوسواس القهري وطلب المساعدة",
+        "url": "https://www.nhs.uk/mental-health/conditions/obsessive-compulsive-disorder-ocd/overview/",
+        "lang": "ar"
+      }
+    ],
+    "reviewed_on": "2026-12-19",
+    "date": "2026-12-20",
+    "minutes": 4,
+    "category": "anxiety-mental-health",
+    "image": "art-intrusive-thoughts-vs-ocd",
+    "image_alt": "شاب واقف قدام باب شقته، وخط داير بيوضح إزاي السؤال بيرجع تاني"
+  },
+  {
     "slug": "anxiety-during-pregnancy",
     "title": "قلقانة طول الحمل؟ إمتى أطلب مساعدة وإزاي شريكي يساندني؟",
     "description": "القلق أثناء الحمل: إمتى تتكلمي مع دكتورة النسا؟ مثال عملي، وجملة تساعدك تبدأي الكلام في الكشف، وأربع طرق لشريكك يساندك بيها من غير ما يقلّل من اللي حاسّة بيه.",
