@@ -1590,5 +1590,28 @@
     "image": "art-grief-after-losing-loved-one",
     "image_alt": "رسم لست قاعدة ساكتة وحزينة جنب كرسي فاضي، وعلى الحيطة صورة في برواز وجنبها شمعة منوّرة وهلال في الشباك",
     "reviewed_on": "2026-11-17"
+  },
+  {
+    "slug": "compulsive-sexual-behavior",
+    "category": "relationships-family",
+    "title": "الإدمان الجنسي: إزاي تفرّق بين الرغبة والذنب وفقدان السيطرة؟",
+    "description": "إيه الفرق بين الرغبة الجنسية العالية، الإحساس بالذنب، والسلوك الجنسي اللي بيصعب التحكم فيه؟ أسئلة تساعدك تفهم اللي بيحصل من غير تشخيص ذاتي.",
+    "summary": "تكرار الرغبة الجنسية لوحده مش دليل على إدمان. والإحساس بالذنب، حتى لو كان تقيل، مش دليل لوحده إن السلوك خرج عن سيطرتك. اللي يستاهل تنتبه له هو نمط بيتكرر: بتحاول تغيّر سلوك معين ومش قادر، وفيه تأثير واضح على نومك أو شغلك أو علاقتك. تقدر تفهم اللي بيحصل من غير ما تحط على نفسك تشخيص.",
+    "refs": [
+      {
+        "title": "Kraus et al. (2018). Compulsive sexual behaviour disorder in the ICD-11. World Psychiatry.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5775124/"
+      },
+      {
+        "title": "Briken et al. (2024). Assessment and treatment of compulsive sexual behavior disorder: a sexual medicine perspective. Sexual Medicine Reviews.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11214846/"
+      }
+    ],
+    "minutes": 5,
+    "date": "2026-12-22",
+    "image": "art-compulsive-sexual-behavior",
+    "image_alt": "رسم تجريدي لموجة ودائرة ومسار بيتفرّع، للتفرقة بين الرغبة والنمط والاختيار",
+    "discuss": "إيه الفرق في حالتك بين «أنا حاسس بالذنب» و«فيه حاجة بتتأثر في حياتي ومش قادر أغيّر اللي بيحصل»؟",
+    "reviewed_on": "2026-12-22"
   }
 ]
