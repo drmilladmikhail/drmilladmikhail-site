@@ -331,9 +331,9 @@ def build():
     for i, a in enumerate(items):
         d = os.path.join(ROOT, "en", "articles", a["slug"])
         os.makedirs(d, exist_ok=True)
-        with open(os.path.join(d, "index.html"), "w", encoding="utf-8") as f:
-            f.write(article_page(a, items[:i] + items[i + 1:]))
-    with open(os.path.join(ROOT, "en", "articles", "index.html"), "w", encoding="utf-8") as f:
+        with open(os.path.join(d, "index.html"), "w", encoding="utf-8", newline="\n") as f:
+            f.write(article_page(a, items[i + 1:] + items[:i]))
+    with open(os.path.join(ROOT, "en", "articles", "index.html"), "w", encoding="utf-8", newline="\n") as f:
         f.write(index_page(items))
     print(f"built {len(items)} English article(s): " + ", ".join(a["slug"] for a in items))
     return items

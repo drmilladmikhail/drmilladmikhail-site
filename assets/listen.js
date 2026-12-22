@@ -11,11 +11,11 @@
 
   var box = document.querySelector('.listen');
   if (!box && english) {
-    var meta = document.querySelector('.post .post-meta');
-    if (!meta) return;
+    var anchor = document.querySelector('.post .post-hero') || document.querySelector('.post .post-meta');
+    if (!anchor) return;
     box = document.createElement('div');
     box.className = 'listen';
-    meta.after(box);
+    anchor.after(box);
   }
   if (!box) return;
 
