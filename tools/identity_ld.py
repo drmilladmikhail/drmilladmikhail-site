@@ -24,7 +24,7 @@ PERSON_URL = SITE + "/about/"
 SAME_AS = [
     "https://www.youtube.com/@DrMilladMikhail",
     "https://www.youtube.com/channel/UCTR2Y82KQ3743gUk6GgsIgA",
-    "https://www.amazon.com/stores/author/B0HQ931MJP",
+    "https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN",
     "https://www.linkedin.com/in/dr-millad-mikhail-a57b0b215",
     "https://www.facebook.com/millad.mounir",  # his Facebook profile (permanent address of the share link he sent 2026-12-17; checked 2026-12-19)
     "https://www.facebook.com/dr.millad.mounir",  # his public Facebook page (links to drmilladmikhail.com and his YouTube; checked 2026-12-19)

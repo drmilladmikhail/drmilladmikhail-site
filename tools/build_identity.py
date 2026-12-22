@@ -35,7 +35,7 @@ SCHOLAR = "https://scholar.google.com/citations?user=UqHInq0AAAAJ"
 GOODREADS = "https://www.goodreads.com/author/show/73331777.Dr_Millad_Mikhail"
 BOOKBUB = "https://www.bookbub.com/authors/millad-mikhail"
 FACEBOOK = "https://www.facebook.com/millad.mounir"
-AMAZON_AUTHOR = "https://www.amazon.com/stores/author/B0HQ931MJP"
+AMAZON_AUTHOR = "https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN"
 BOOK_AR = "https://www.amazon.com/dp/B0HPNCYWWS"
 BOOK_EN = "https://www.amazon.com/dp/B0HPRPSPWF"
 OG_PHOTO = f"{SITE}/assets/og/about.jpg"  # share card with his official photo
@@ -153,7 +153,7 @@ def about_page(ba, page, write):
         <li><a href="https://www.amazon.com/dp/B0HW1MLRRJ" target="_blank" rel="noopener" lang="en" dir="ltr">Calm Mind 2: A Peaceful Day</a>: الكتاب التاني في سلسلة Calm Mind (ورقي، بالإنجليزي).</li>
         <li><a href="https://www.amazon.com/dp/B0HVZVMG1M" target="_blank" rel="noopener" lang="en" dir="ltr">The Balanced Mind Planner 2027</a>: أجندة 2027 للتوازن النفسي (ورقي، بالإنجليزي).</li>
       </ul>
-      <p>كل الكتب مع تفاصيلها في <a href="/book/">صفحة الكتب</a>، وعلى <a href="https://www.amazon.com/stores/author/B0HQ931MJP" target="_blank" rel="noopener">صفحة المؤلف في أمازون</a>.</p>
+      <p>كل الكتب مع تفاصيلها في <a href="/book/">صفحة الكتب</a>، وعلى <a href="https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN" target="_blank" rel="noopener">صفحة المؤلف في أمازون</a>.</p>
 
       <h2>مجالات الاهتمام</h2>
       <ul class="id-list">
@@ -411,7 +411,7 @@ def en_about_page():
         <li><a href="https://www.amazon.com/dp/B0HW1MLRRJ" target="_blank" rel="noopener">Calm Mind 2: A Peaceful Day</a>: the second Calm Mind coloring book (paperback).</li>
         <li><a href="https://www.amazon.com/dp/B0HVZVMG1M" target="_blank" rel="noopener">The Balanced Mind Planner 2027</a>: a weekly and monthly planner for mental well-being (paperback).</li>
       </ul>
-      <p>See them all on the <a href="https://www.amazon.com/stores/author/B0HQ931MJP" target="_blank" rel="noopener">Amazon author page</a> or the <a href="/book/" hreflang="ar">books page</a> (Arabic).</p>
+      <p>See them all on the <a href="https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN" target="_blank" rel="noopener">Amazon author page</a> or the <a href="/book/" hreflang="ar">books page</a> (Arabic).</p>
       <h2>Education</h2>
       <ol class="q-timeline">
 {rows}

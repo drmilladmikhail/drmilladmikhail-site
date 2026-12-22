@@ -56,7 +56,7 @@ FOOTER = '''<footer class="footer">
       <h2>تابعني</h2>
       <ul>
         <li><a href="https://www.youtube.com/@DrMilladMikhail" target="_blank" rel="noopener">يوتيوب</a></li>
-        <li><a href="https://www.amazon.com/stores/author/B0HQ931MJP" target="_blank" rel="noopener">أمازون</a></li>
+        <li><a href="https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN" target="_blank" rel="noopener">أمازون</a></li>
         <li><a href="https://www.facebook.com/millad.mounir" target="_blank" rel="me noopener">فيسبوك</a></li>
         <li><a href="https://www.linkedin.com/in/dr-millad-mikhail-a57b0b215" target="_blank" rel="noopener">LinkedIn</a></li>
         <li><a href="https://orcid.org/0009-0002-9254-367X" target="_blank" rel="me noopener">ORCID</a></li>
@@ -681,7 +681,7 @@ def llms_txt(items):
           "- [Calm Mind 2: A Peaceful Day (Amazon)](https://www.amazon.com/dp/B0HW1MLRRJ)",
           "- [The Balanced Mind Planner 2027 (Amazon)](https://www.amazon.com/dp/B0HVZVMG1M)",
           "- [All books on this site](https://drmilladmikhail.com/book/)",
-          "- [Amazon author page](https://www.amazon.com/stores/author/B0HQ931MJP)",
+          "- [Amazon author page](https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN)",
           "", "## Elsewhere",
           "- [YouTube: جلسة شيزلونج](https://www.youtube.com/@DrMilladMikhail)",
           "- [Blog: راحة البال](https://blog.drmilladmikhail.com/)",
