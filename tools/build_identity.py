@@ -35,7 +35,7 @@ SCHOLAR = "https://scholar.google.com/citations?user=UqHInq0AAAAJ"
 GOODREADS = "https://www.goodreads.com/author/show/73331777.Dr_Millad_Mikhail"
 BOOKBUB = "https://www.bookbub.com/authors/millad-mikhail"
 FACEBOOK = "https://www.facebook.com/millad.mounir"
-AMAZON_AUTHOR = "https://www.amazon.com/stores/author/B0HQ931MJP"
+AMAZON_AUTHOR = "https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN"
 BOOK_AR = "https://www.amazon.com/dp/B0HPNCYWWS"
 BOOK_EN = "https://www.amazon.com/dp/B0HPRPSPWF"
 OG_PHOTO = f"{SITE}/assets/og/about.jpg"  # share card with his official photo
@@ -153,7 +153,7 @@ def about_page(ba, page, write):
         <li><a href="https://www.amazon.com/dp/B0HW1MLRRJ" target="_blank" rel="noopener" lang="en" dir="ltr">Calm Mind 2: A Peaceful Day</a>: الكتاب التاني في سلسلة Calm Mind (ورقي، بالإنجليزي).</li>
         <li><a href="https://www.amazon.com/dp/B0HVZVMG1M" target="_blank" rel="noopener" lang="en" dir="ltr">The Balanced Mind Planner 2027</a>: أجندة 2027 للتوازن النفسي (ورقي، بالإنجليزي).</li>
       </ul>
-      <p>كل الكتب مع تفاصيلها في <a href="/book/">صفحة الكتب</a>، وعلى <a href="https://www.amazon.com/stores/author/B0HQ931MJP" target="_blank" rel="noopener">صفحة المؤلف في أمازون</a>.</p>
+      <p>كل الكتب مع تفاصيلها في <a href="/book/">صفحة الكتب</a>، وعلى <a href="https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN" target="_blank" rel="noopener">صفحة المؤلف في أمازون</a>.</p>
 
       <h2>مجالات الاهتمام</h2>
       <ul class="id-list">
@@ -190,7 +190,7 @@ def about_page(ba, page, write):
     </div>
   </section>'''
     ld = page_ld("ProfilePage", url, "عن د. ميلاد ميخائيل", desc, cld, {
-        "dateModified": ABOUT_UPDATED,
+        "dateModified": f"{ABOUT_UPDATED}T00:00:00+02:00",
         "primaryImageOfPage": {"@id": identity_ld.PHOTO["@id"]},
         "mainEntity": person_core({"jobTitle": "Mental Health Educator and Author", "description": desc, "knowsLanguage": ["ar", "en"],
                                    "alumniOf": [SCU, TANTA],
@@ -200,7 +200,7 @@ def about_page(ba, page, write):
     html_ = page("about", "نبذة وسيرة مهنية · " + TITLE_AR, desc, body, ld, og=OG_PHOTO)
     html_ = re.sub(r'<meta property="og:image:alt" content="[^"]*">',
                    '<meta property="og:image:alt" content="صورة د. ميلاد ميخائيل (Dr. Millad Mikhail)">', html_, count=1)
-    html_ = html_.replace('<link rel="canonical"', f'<link rel="alternate" hreflang="ar" href="{url}">\n<link rel="alternate" hreflang="en" href="{SITE}/en/about/">\n<link rel="canonical"', 1)
+    html_ = html_.replace('<link rel="canonical"', f'<link rel="alternate" hreflang="ar" href="{url}">\n<link rel="alternate" hreflang="en" href="{SITE}/en/about/">\n<link rel="alternate" type="text/plain" title="LLMs.txt" href="{SITE}/llms.txt">\n<link rel="canonical"', 1)
     write("about", html_)
 
 
@@ -304,6 +304,7 @@ def family_page(ba, page, write):
       <ul class="link-grid">
         <li><a href="/partner/"><b>سلسلة «شريكي محيّرني»</b><span>حلقات عن الشريك الصعب، مع اختبار يساعدك تحدد تبدأ منين.</span></a></li>
         <li><a href="/relationship-check/"><b>علاقتك صحية؟</b><span>علامات خضرا وحمرا في العلاقة، في دقيقتين.</span></a></li>
+        <li><a href="/relationship-map/"><b>خريطة العلاقة: اختبار التوافق للاتنين</b><span>كل واحد يجاوب لوحده وتطلع لكم خريطة بنقط القوة والخلافات المتوقعة.</span></a></li>
         <li><a href="/tests/attachment-style/"><b>اختبار نمط التعلق</b><span>اعرف نمطك وإزاي بيأثر على اختياراتك.</span></a></li>
         <li><a href="/worksheets/"><b>أوراق تمرين مجانية</b><span>تمارين تطبعها وتكتب فيها لوحدك أو مع شريكك.</span></a></li>
       </ul>
@@ -341,7 +342,7 @@ def en_about_page():
         {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE}/en/"},
         {"@type": "ListItem", "position": 2, "name": "About"}]}
     ld = page_ld("ProfilePage", url, "About Dr. Millad Mikhail", desc, cld, {
-        "dateModified": ABOUT_UPDATED,
+        "dateModified": f"{ABOUT_UPDATED}T00:00:00+02:00",
         "primaryImageOfPage": {"@id": identity_ld.PHOTO["@id"]},
         "mainEntity": person_core({"jobTitle": "Mental Health Educator and Author", "description": desc,
                                    "alumniOf": [SCU, TANTA], "knowsLanguage": ["ar", "en"],
@@ -360,6 +361,7 @@ def en_about_page():
 <link rel="alternate" hreflang="ar" href="{SITE}/about/">
 <link rel="alternate" hreflang="en" href="{url}">
 <link rel="canonical" href="{url}">
+<link rel="alternate" type="text/plain" title="LLMs.txt" href="{SITE}/llms.txt">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="{url}">
 <meta property="og:title" content="About Dr. Millad Mikhail, PhD">
@@ -411,7 +413,7 @@ def en_about_page():
         <li><a href="https://www.amazon.com/dp/B0HW1MLRRJ" target="_blank" rel="noopener">Calm Mind 2: A Peaceful Day</a>: the second Calm Mind coloring book (paperback).</li>
         <li><a href="https://www.amazon.com/dp/B0HVZVMG1M" target="_blank" rel="noopener">The Balanced Mind Planner 2027</a>: a weekly and monthly planner for mental well-being (paperback).</li>
       </ul>
-      <p>See them all on the <a href="https://www.amazon.com/stores/author/B0HQ931MJP" target="_blank" rel="noopener">Amazon author page</a> or the <a href="/book/" hreflang="ar">books page</a> (Arabic).</p>
+      <p>See them all on the <a href="https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN" target="_blank" rel="noopener">Amazon author page</a> or the <a href="/book/" hreflang="ar">books page</a> (Arabic).</p>
       <h2>Education</h2>
       <ol class="q-timeline">
 {rows}

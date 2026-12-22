@@ -119,7 +119,7 @@ GPRECONNECT_RE = re.compile(r'<link rel="preconnect" href="https://fonts\.(?:goo
 FONT_PRELOAD = {
     "ar": ("ibm-plex-sans-arabic-arabic-400-normal.woff2", "noto-naskh-arabic-arabic-700-normal.woff2"),
     "en": ("ibm-plex-sans-latin-400-normal.woff2", "newsreader-latin-opsz-normal.woff2"),
-    "home": ("amiri-arabic-700-normal.woff2", "ibm-plex-sans-arabic-arabic-400-normal.woff2"),
+    "home": ("amiri-arabic-700-normal.woff2", "ibm-plex-sans-arabic-arabic-400-normal.woff2", "ibm-plex-sans-arabic-arabic-600-normal.woff2", "noto-naskh-arabic-arabic-700-normal.woff2"),
 }
 
 
@@ -194,7 +194,8 @@ def version_assets(root):
     vers = {}
     names = ("site.css", "nav.js", "home-clarity.css", "home-redesign.css",
              "extras.js", "challenges.js", "my-space.js", "helper.js", "partner-check.js", "relcheck.js", "rmap.js", "rmap.css", "rmap-admin.js",
-             "share.js", "quiz.js", "library-search.js", "ga4.js", "depth3d.css", "depth3d.js", "nav-layout.css", "fonts.css")
+             "share.js", "quiz.js", "library-search.js", "ga4.js", "depth3d.css", "depth3d.js", "nav-layout.css", "fonts.css",
+             "battery-check.css", "battery-check.js", "worksheets-interactive.css", "worksheets-interactive.js")
     for name in names:
         path = os.path.join(root, "assets", name)
         if os.path.isfile(path):

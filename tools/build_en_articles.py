@@ -74,7 +74,7 @@ FOOTER = '''<footer class="footer">
       <h2>Follow</h2>
       <ul>
         <li><a href="https://www.youtube.com/@DrMilladMikhail" target="_blank" rel="noopener">YouTube</a></li>
-        <li><a href="https://www.amazon.com/stores/author/B0HQ931MJP" target="_blank" rel="noopener">Amazon</a></li>
+        <li><a href="https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN" target="_blank" rel="noopener">Amazon</a></li>
         <li><a href="https://www.linkedin.com/in/dr-millad-mikhail-a57b0b215" target="_blank" rel="noopener">LinkedIn</a></li>
         <li><a href="https://orcid.org/0009-0002-9254-367X" target="_blank" rel="me noopener">ORCID</a></li>
         <li><a href="/" hreflang="ar" lang="ar">العربية</a></li>
@@ -331,9 +331,9 @@ def build():
     for i, a in enumerate(items):
         d = os.path.join(ROOT, "en", "articles", a["slug"])
         os.makedirs(d, exist_ok=True)
-        with open(os.path.join(d, "index.html"), "w", encoding="utf-8") as f:
-            f.write(article_page(a, items[:i] + items[i + 1:]))
-    with open(os.path.join(ROOT, "en", "articles", "index.html"), "w", encoding="utf-8") as f:
+        with open(os.path.join(d, "index.html"), "w", encoding="utf-8", newline="\n") as f:
+            f.write(article_page(a, items[i + 1:] + items[:i]))
+    with open(os.path.join(ROOT, "en", "articles", "index.html"), "w", encoding="utf-8", newline="\n") as f:
         f.write(index_page(items))
     print(f"built {len(items)} English article(s): " + ", ".join(a["slug"] for a in items))
     return items

@@ -154,10 +154,11 @@ def sessions_page(ba, page, write, SITE):
   <script src="/therapists/list.js" defer></script>'''
     url = f"{SITE}/sessions/"
     ld = {"@context": "https://schema.org", "@graph": [
-        {"@type": "Service", "@id": url + "#service", "name": "جلسات نفسية أونلاين", "url": url, "inLanguage": "ar",
+        {"@type": "Service", "@id": url + "#service", "name": "جلسات نفسية أونلاين", "url": url,
+         "serviceType": "جلسات نفسية أونلاين", "provider": {"@id": SITE + "/#person"},
          "areaServed": ["Egypt", "Arab world"]},
         _faq_ld(faq, url)]}
-    write("sessions", page("sessions", "جلسات نفسية أونلاين",
+    write("sessions", page("sessions", "جلسات نفسية أونلاين: احجز جلستك بسرية (فيديو أو صوت)",
                            "جلسات نفسية أونلاين لأهلنا في مصر والوطن العربي مع معالجين نفسيين متراجعة بياناتهم: فيديو أو صوت، سرية، وتواصل مع المعالج اللي تختاره على واتساب.", body, ld))
 
 
@@ -170,7 +171,7 @@ def contact_page(ba, page, write, SITE):
     ]
     cl = "\n".join(f'''<li class="c-card"><h2>{t}</h2><p>{d}</p><a class="btn{' primary' if i == 0 else ''}" href="{h}"{' target="_blank" rel="noopener"' if h.startswith('http') else ''}>{b}</a></li>''' for i, (t, d, h, b) in enumerate(cards))
     socials = [("قناة «جلسة شيزلونج» على يوتيوب", "https://www.youtube.com/@DrMilladMikhail"), ("مدونة «راحة البال»", "https://blog.drmilladmikhail.com/"),
-               ("صفحة المؤلف على أمازون", "https://www.amazon.com/stores/author/B0HQ931MJP"), ("فيسبوك", "https://www.facebook.com/millad.mounir"), ("LinkedIn", "https://www.linkedin.com/in/dr-millad-mikhail-a57b0b215"),
+               ("صفحة المؤلف على أمازون", "https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN"), ("فيسبوك", "https://www.facebook.com/millad.mounir"), ("LinkedIn", "https://www.linkedin.com/in/dr-millad-mikhail-a57b0b215"),
                ("ORCID (الأبحاث)", "https://orcid.org/0009-0002-9254-367X")]
     sl = "\n".join(f'<li><a href="{u}" target="_blank" rel="me noopener">{n}</a></li>' for n, u in socials)
     body = f'''  <section class="page-hero">

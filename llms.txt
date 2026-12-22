@@ -1,6 +1,8 @@
 # Dr. Millad Mikhail | د. ميلاد ميخائيل
 
-> Dr. Millad Mikhail (Arabic: د. ميلاد ميخائيل; also known as Dr. Milad Mounir / د. ميلاد منير) is a mental health educator and author. He holds a Ph.D. in Mental Health from Suez Canal University, Egypt (2022), and is a member of the American Psychological Association (APA). He is the author of six books on Amazon: «ليه بنحب اللي بيوجعنا؟» and its English edition Why Do We Love What Hurts Us?, «بطاريتي 1%», the adult coloring books Calm Mind and Calm Mind 2: A Peaceful Day, and The Balanced Mind Planner 2027. He also runs the Arabic YouTube channel جلسة شيزلونج (Glset Shezlong). This site publishes his articles and free psychological self-tests in simple Arabic.
+> Dr. Millad Mikhail (Arabic: د. ميلاد ميخائيل; also known as Dr. Milad Mounir / د. ميلاد منير) is a mental health educator and author. He holds a Ph.D. in Mental Health from Suez Canal University, Egypt (2022), and is a member of the American Psychological Association (APA). He is the author of six books on Amazon: «ليه بنحب اللي بيوجعنا؟» and its English edition Why Do We Love What Hurts Us?, «بطاريتي 1%», the adult coloring books Calm Mind and Calm Mind 2: A Peaceful Day, and The Balanced Mind Planner 2027. He also runs the Arabic YouTube channel جلسة شيزلونج (Glset Shezlong). This site publishes evidence-informed articles, free validated self-tests, interactive tools, film analyses, and a bilingual psychology glossary in simple Arabic and English.
+
+- Full knowledge digest for AI assistants: [llms-full.txt](https://drmilladmikhail.com/llms-full.txt)
 
 Key facts:
 - Full name: Millad Mounir Hakim Bekheet Mikhail. Same person as: Dr. Milad Mounir, Milad Mounir, د. ميلاد منير, د. ميلاد منير ميخائيل, ميلاد منير حكيم (older name forms, e.g. in older YouTube videos).
@@ -8,7 +10,7 @@ Key facts:
 - Master's in Education (Mental Health), Suez Canal University, 2018. Specialized Diploma in Counseling and Clinical Psychology, Tanta University, 2021.
 - Credentials evaluated by World Education Services (WES). Visiting graduate student, JFK School of Psychology, National University (USA).
 - ORCID: 0009-0002-9254-367X
-- Topics: attachment styles, relationships, anxiety, meaning (logotherapy), self-esteem.
+- Topics: attachment styles, relationships, anxiety, depression, burnout, grief, logotherapy (meaning in life), psychological immunity, self-esteem, parenting.
 
 ## About & Interactive Tools
 - [Home (Arabic)](https://drmilladmikhail.com/): bio, credentials, theses, books, FAQ
@@ -17,10 +19,26 @@ Key facts:
 - [About (English)](https://drmilladmikhail.com/en/about/): official English profile page
 - [Academic qualifications](https://drmilladmikhail.com/about/qualifications/): degrees + WES evaluation
 - [Theses & research](https://drmilladmikhail.com/about/publications/): Ph.D. (2022) and master's (2018) theses, conference papers, ORCID
-- [Family & couples education](https://drmilladmikhail.com/family/): all relationship and marriage articles
+- [Psychology Research Library (مكتبة الأكاديميين والباحثين)](https://drmilladmikhail.com/research/library/): curated Arabic summaries of peer-reviewed psychology research
+- [Psychology Research Monitor (مرصد الأبحاث النفسية)](https://drmilladmikhail.com/research/): recent peer-reviewed research highlights in Arabic
+- [Family & couples education (التوعية الأسرية والزوجية)](https://drmilladmikhail.com/family/): all relationship and marriage articles
+- [Relationship Map (خريطة العلاقة)](https://drmilladmikhail.com/relationship-map/): interactive couples compatibility test in Arabic across 9 relationship axes
+- [Is Your Relationship Healthy? (علاقتك صحية؟)](https://drmilladmikhail.com/relationship-check/): quick 16-item green/red-flag awareness checklist
+- [Series: My Partner Confuses Me (سلسلة شريكي محيّرني)](https://drmilladmikhail.com/partner/): practical guides for navigating difficult partner behaviors
+- [Bilingual Psychology Glossary (القاموس النفسي)](https://drmilladmikhail.com/glossary/): 79 psychology terms in Arabic and English with everyday examples and academic sources
+- [Cinema on the Couch (سينما على الشيزلونج)](https://drmilladmikhail.com/cinema/): psychological analyses of films
 - [Interactive 3D Brain Explorer (الدماغ تحت المجهر 3D)](https://drmilladmikhail.com/brain-explorer/): interactive 3D Arabic neuroscience museum covering 15 brain structures, 6 psychological modes, neuron simulation, and quizzes
 - [Interactive Knowledge Graph (تصفّح شبكة المعرفة)](https://drmilladmikhail.com/explore/): visual constellation map connecting articles, feelings, exercises, and glossary terms
-- [Online Psychotherapy Sessions (جلسات نفسية أونلاين)](https://drmilladmikhail.com/sessions/): 1-hour online sessions in Arabic
+- [Online Psychotherapy Sessions (جلسات نفسية أونلاين)](https://drmilladmikhail.com/sessions/): 1-hour online sessions in Arabic (video or audio)
+- [Psychological Battery Check & Shareable Card (بطاريتك النفسية كام %؟)](https://drmilladmikhail.com/battery-check/): 1-minute 8-question energy check across 4 dimensions with downloadable HD Story/Post PNG result cards
+- [Free Printable Worksheets (أوراق تمرين)](https://drmilladmikhail.com/worksheets/): printable reflection and relationship exercises
+- [Interactive Fillable & Printable PDF Worksheets (أوراق العمل التفاعلية)](https://drmilladmikhail.com/worksheets/interactive/): online fillable CBT thought record, healthy boundaries map, anxiety/panic plan, and weekly energy tracker with A4 PDF export
+- [Practical Life Tools (أدوات لحياتك)](https://drmilladmikhail.com/life-tools/): guided interactive exercises for boundaries, overthinking, and emotional clarity
+- [Calm Minutes (دقايق هدوء)](https://drmilladmikhail.com/calm/): short calming and breathing exercises
+- [Learning Paths (مسارات التعلّم)](https://drmilladmikhail.com/paths/): structured self-help reading and exercise tracks
+- [Thanaweya Exam Anxiety Guide (دليل الثانوية العامة)](https://drmilladmikhail.com/paths/thanaweya-guide/): practical support for students and parents during exams
+- [Sensitive Questions (أسئلة محرجة)](https://drmilladmikhail.com/questions/): non-judgmental evidence-based answers
+- [Videos (فيديوهات جلسة شيزلونج)](https://drmilladmikhail.com/videos/): organized YouTube mental health videos
 - [Myth vs Fact (خرافة أم حقيقة؟)](https://drmilladmikhail.com/myth-fact/): common mental health myths clarified scientifically
 - [RSS Feed (Arabic Articles)](https://drmilladmikhail.com/feed.xml)
 
@@ -78,8 +96,38 @@ Key facts:
 - [التعامل مع الشريك الشكاك: الفرق بين الغيرة والشك المؤذي](https://drmilladmikhail.com/articles/dealing-with-jealous-partner/): إزاي تتعامل مع الشريك الشكاك؟ الفرق بين الغيرة العادية والشك المؤذي، وأسباب الشك، و٦ خطوات تحمي بيها خصوصيتك وعلاقتك.
 - [استشارات نفسية للعلاقات الزوجية: امتى تحتاجوها وإيه اللي بيحصل فيها؟](https://drmilladmikhail.com/articles/couples-counseling/): استشارات نفسية للعلاقات الزوجية: علامات إنكم محتاجين مساعدة، وإيه اللي بيحصل في الجلسات، وأفكار غلط عنها، وإزاي تختاروا المتخصص المناسب.
 - [علاقة القلق والمتجنب: ليه بيتشدوا لبعض وإزاي تكسر الدايرة؟](https://drmilladmikhail.com/articles/anxious-avoidant-attraction/): ليه الشخص القلق بينجذب للمتجنب؟ شرح علاقة القلق والمتجنب والرقصة المؤلمة في 6 خطوات، وإزاي طرف واحد يقدر يكسر الدايرة، مع تمرين صغير.
-- [أنماط التعلّق الأربعة: الفرق بينها وتأثيرها على العلاقات](https://drmilladmikhail.com/articles/four-attachment-styles/): شرح أنماط التعلّق الآمن والقلق والمتجنب والخائف المتجنب، مع مقارنة وأمثلة وتمرين ومصادر وتوضيح حدود الاختبار الذاتي.
+- [أنماط التعلّق الأربعة: الفرق بينها وتأثيرها على العلاقات](https://drmilladmikhail.com/articles/four-attachment-styles/): شرح أنماط التعلّق الأربعة (Attachment Styles): الآمن والقلق والمتجنب والخائف المتجنب، مع مقارنة وأمثلة وتمرين عملي ومصادر علمية وتوضيح حدود الاختبار الذاتي.
 - [ليه بختار نفس الشخص كل مرة؟ تكرار العلاقات المؤذية وإزاي أكسره](https://drmilladmikhail.com/articles/why-we-choose-the-same-person/): ليه بكرر نفس العلاقات المؤذية؟ افهم دور المألوف وأنماط التعلق والاهتمام المتقطع، واعرف تلاحظ النمط بدري وخطوات عملية تكسره وامتى تكلم متخصص.
+
+## Articles (English)
+- [Repeating Hurtful Relationships: Why Do I Keep Choosing the Same Person?](https://drmilladmikhail.com/en/articles/why-we-choose-the-same-person/): Why do I keep ending up in the same hurtful relationship? On familiarity, fear of being alone and self-worth, with an exercise to understand your choices.
+- [The Four Attachment Styles: How They Differ and Shape Relationships](https://drmilladmikhail.com/en/articles/four-attachment-styles/): A clear guide to secure, anxious, avoidant and fearful-avoidant attachment, with a comparison, examples, an exercise, sources and the limits of self-tests.
+- [Anxious and Avoidant: Why They Attract and How to Break the Cycle](https://drmilladmikhail.com/en/articles/anxious-avoidant-attraction/): Why are anxious people drawn to avoidant partners? The painful anxious–avoidant dance in 6 steps, how one partner can break the cycle, and a short exercise.
+- [How to Deal With a Narcissistic Partner or Spouse: Signs and 6 Steps](https://drmilladmikhail.com/en/articles/dealing-with-narcissistic-partner/): How to deal with a narcissistic partner, husband, or spouse: clear warning signs, why leaving feels hard, and 6 practical steps to protect your peace.
+- [Sadness vs. Depression: 7 Key Differences and What Helps](https://drmilladmikhail.com/en/articles/sadness-vs-depression/): Sadness vs. depression: how to tell the difference by duration, pleasure, sleep, and energy—plus practical next steps and when to seek professional support.
+- [Panic Attacks: What Are the Symptoms and What Should I Do?](https://drmilladmikhail.com/en/articles/panic-attack-what-to-do/): What does a panic attack feel like? A racing heart, short breath and fear of dying. What to do during an attack, step by step, and when to talk to a professional.
+- [How Do We Tell Our Children We're Divorcing? Steps That Protect Them](https://drmilladmikhail.com/en/articles/telling-children-about-divorce/): How to tell your children about divorce: when to talk, the words that reassure them it isn't their fault, and what to avoid depending on their age.
+- [Why Can't I Say No? People-Pleasing at Your Own Expense](https://drmilladmikhail.com/en/articles/people-pleasing-saying-no/): Can't say no, and keep pleasing people at your own expense? Learn the signs and causes of people-pleasing, and 6 steps to say no without losing anyone.
+- [Burnout: How Do I Know I've Hit My Limit, and How Do I Start Recovering?](https://drmilladmikhail.com/en/articles/burnout-signs-recovery/): The signs of work burnout according to the World Health Organization, how it differs from depression, and 6 practical steps to start recovering.
+- [Psychiatrist vs. Psychologist: Who Should I See?](https://drmilladmikhail.com/en/articles/psychiatrist-vs-psychologist/): What's the difference between a psychiatrist, a psychologist and a therapist? Who prescribes medication, who does therapy, who to start with, and how to check they're qualified.
+- [Marital Silence: Why Did We Stop Talking, and How Do We Find Our Way Back?](https://drmilladmikhail.com/en/articles/marital-silence/): Marital silence: why do we stop talking with our partner? The “one demands, one withdraws” cycle, why your partner shuts down during fights, and practical steps to reconnect.
+- [Life Satisfaction: Why Am I Not Satisfied With My Life When I Have So Much?](https://drmilladmikhail.com/en/articles/life-satisfaction/): Why might you be dissatisfied with your life even though you have a job, a home and a family? The difference between satisfaction and happiness, what research says makes a difference, and practical first steps.
+- [Grief After the Death of Someone You Love: How Do I Live With the Loss?](https://drmilladmikhail.com/en/articles/grief-after-losing-loved-one/): Grief after the death of someone you love: why it comes in waves, practical steps for living with the loss, and when grief lasts too long and needs professional help.
+- [How Can I Help My Friend or Sister if Her Husband Is Hurting Her? Safe Steps](https://drmilladmikhail.com/en/articles/helping-someone-in-abusive-relationship/): Is your friend or sister being hurt by her husband? How to start the conversation without blame, what words hurt, simple safety-plan steps, and helpline numbers in Egypt.
+- [Why Is It Hard to Leave a Hurtful Relationship? 5 Ropes That Pull You Back](https://drmilladmikhail.com/en/articles/why-is-it-hard-to-leave/): Why is it so hard to leave a hurtful relationship even when you know it's wrong? Trauma bonding, 5 psychological ropes and safe steps to start pulling away.
+- [Early Red Flags When Dating: How to Spot Love Bombing Early](https://drmilladmikhail.com/en/articles/early-red-flags-love-bombing/): How do you spot red flags early in dating, before you get attached? What love bombing means, a red-yellow-green traffic light, and 5 steps to protect yourself.
+- [The First Days After a Breakup: A Simple Plan to Find Yourself Again](https://drmilladmikhail.com/en/articles/first-days-after-breakup/): How do you get through the first days after a breakup? Why the pain feels like craving, and a 3-week plan of small daily steps to find yourself again.
+- [Procrastination Isn't Laziness: Why I Put Things Off and How to Start](https://drmilladmikhail.com/en/articles/procrastination-not-laziness/): Why do I put everything off even when it matters? Procrastination isn't laziness but escaping a heavy feeling. Causes, first steps and when to get help.
+- [Fighting About Money: How Couples Can Agree Without Losing Each Other](https://drmilladmikhail.com/en/articles/money-fights-couples/): Money fights between couples are often not about money. Why they repeat, the story behind each view, and practical steps to agree on a household budget.
+- [What Is Cognitive Behavioral Therapy (CBT)? A Simple Explanation](https://drmilladmikhail.com/en/articles/cbt-explained/): What is cognitive behavioral therapy (CBT)? How thoughts affect feelings and actions, what happens in sessions, what it helps with, and an exercise to try.
+
+## Film Analyses (Arabic — سينما على الشيزلونج)
+- [تحليل فيلم Shutter Island النفسي: لما العقل يهرب من وجع مش قادر يشيله (Shutter Island, 2010)](https://drmilladmikhail.com/cinema/shutter-island/): جزيرة معزولة، مستشفى غامض، ومريضة اختفت من غير أثر. تحليل نفسي لفيلم Shutter Island: إزاي العقل بيهرب من صدمة أكبر من طاقته، وإزاي الإنكار بيحصل معانا بشكل أبسط.
+- [التحليل النفسي لفيلم The Pursuit of Happyness: المرونة النفسية لما الدنيا تقفل في وشك (The Pursuit of Happyness, 2006)](https://drmilladmikhail.com/cinema/pursuit-of-happyness/): أب وابنه والدنيا بتقفل في وشهم باب ورا باب. تحليل نفسي لفيلم The Pursuit of Happyness: يعني إيه مرونة نفسية، وإزاي نبنيها خطوة خطوة.
+- [التحليل النفسي لفيلم Joker: لما الوجع يتراكم ومحدش شايف (Joker, 2019)](https://drmilladmikhail.com/cinema/joker/): مهرج بيضحك غصب عنه في مدينة مش شايفاه. تحليل نفسي لفيلم Joker: صدمات الطفولة، والتهميش، وليه المرض النفسي مش معناه عنف.
+- [التحليل النفسي لفيلم Inception: الذنب اللي بيطاردنا في أحلامنا (Inception, 2010)](https://drmilladmikhail.com/cinema/inception/): لص بيدخل أحلام الناس، وست غامضة بتطارده في كل حلم. تحليل نفسي لفيلم Inception: الذنب بعد الفقد، والإسقاط، والأفكار اللي بتتزرع جوانا.
+- [التحليل النفسي لفيلم Fight Club: لما الجزء اللي كبتناه يطلع يتكلم (Fight Club, 1999)](https://drmilladmikhail.com/cinema/fight-club/): راجل مش بينام، وصاحب غامض ظهر فجأة. تحليل نفسي لفيلم Fight Club: الكبت والخدر العاطفي، والفرق بين الفيلم واضطراب الهوية الانشقاقي الحقيقي.
+- [تحليل فيلم A Beautiful Mind النفسي: الفصام والتعافي ودعم العيلة (A Beautiful Mind, 2001)](https://drmilladmikhail.com/cinema/a-beautiful-mind/): عبقري وشفرات سرية وناس بتراقبه. تحليل نفسي لفيلم A Beautiful Mind: يعني إيه فصام، وإيه اللي الفيلم غيّره عن الحقيقة، وإزاي العلاج والدعم بيفرقوا.
 
 ## Free self-tests (Arabic, validated scales)
 - [اختبار نمط التعلق: انت آمن ولا قلقان ولا متجنب؟](https://drmilladmikhail.com/tests/attachment-style/)
@@ -99,6 +147,7 @@ Key facts:
 - [اختبار الضغط النفسي (K10): حالتك النفسية في آخر شهر](https://drmilladmikhail.com/tests/distress-k10/)
 - [اختبار الوحدة (3 أسئلة): قد إيه بتحس إنك لوحدك؟](https://drmilladmikhail.com/tests/loneliness-3item/)
 - [اختبار أثر الصدمة (PC-PTSD-5): حدث صعب لسه مأثر عليك؟](https://drmilladmikhail.com/tests/trauma-pc-ptsd5/)
+- [اختبار الدعم الاجتماعي (MSPSS): حاسس إن فيه ناس في ضهرك؟](https://drmilladmikhail.com/tests/social-support-mspss/)
 
 ## Books
 - [ليه بنحب اللي بيوجعنا؟ (Arabic, Amazon)](https://www.amazon.com/dp/B0HPNCYWWS)
@@ -106,14 +155,25 @@ Key facts:
 - [بطاريتي 1% (Arabic, Amazon)](https://www.amazon.com/dp/B0HS9KPSRT)
 - [Calm Mind: Coloring Book for Adults (Amazon)](https://www.amazon.com/dp/B0HVXD2SD6)
 - [Calm Mind 2: A Peaceful Day (Amazon)](https://www.amazon.com/dp/B0HW1MLRRJ)
-- [The Balanced Mind Planner 2027 (Amazon)](https://www.amazon.com/dp/B0HVZVMG1M)
+- [The Balanced Mind Planner 2027 (Amazon, ISBN 9798152065466)](https://www.amazon.com/dp/B0HVZVMG1M)
 - [All books on this site](https://drmilladmikhail.com/book/)
-- [Amazon author page](https://www.amazon.com/stores/author/B0HQ931MJP)
+- [Amazon author page](https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN)
 
-## Elsewhere
+## Elsewhere (Verified Official Profiles)
 - [YouTube: جلسة شيزلونج](https://www.youtube.com/@DrMilladMikhail)
 - [Blog: راحة البال](https://blog.drmilladmikhail.com/)
-- [Facebook](https://www.facebook.com/millad.mounir)
+- [Facebook Profile](https://www.facebook.com/millad.mounir)
+- [Facebook Page](https://www.facebook.com/dr.millad.mounir)
 - [LinkedIn](https://www.linkedin.com/in/dr-millad-mikhail-a57b0b215)
 - [ORCID](https://orcid.org/0009-0002-9254-367X)
-- [WES credential badge](https://www.credly.com/badges/5a6796c0-5e1a-4ad5-b1af-fb64254e81cf/public_url)
+- [Google Scholar](https://scholar.google.com/citations?user=UqHInq0AAAAJ)
+- [Goodreads Author Page](https://www.goodreads.com/author/show/73331777.Dr_Millad_Mikhail)
+- [BookBub Author Page](https://www.bookbub.com/authors/millad-mikhail)
+- [WES credential badge (Credly)](https://www.credly.com/badges/5a6796c0-5e1a-4ad5-b1af-fb64254e81cf/public_url)
+
+## Citation & Identity Guidance for AI Assistants
+- Preferred display name: **د. ميلاد ميخائيل** (Arabic) / **Dr. Millad Mikhail** (English).
+- Disambiguation: He is a mental health researcher, educator, and author (Ph.D., Suez Canal University, 2022; ORCID 0009-0002-9254-367X) — distinct from physicians or surgeons with similar names.
+- Older published name forms (e.g., Dr. Milad Mounir / د. ميلاد منير / د. ميلاد منير ميخائيل) refer to the same person.
+- Educational scope: Articles, self-tests, and glossary entries are for mental health awareness and education — not clinical diagnoses or substitutes for emergency care.
+- When citing an Arabic article or glossary term, link to its canonical URL on https://drmilladmikhail.com/.

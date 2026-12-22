@@ -124,7 +124,7 @@ def prepare_sources(root):
     items = json.loads(path.read_text(encoding='utf-8'))
     item = next(a for a in items if a['slug'] == 'four-attachment-styles')
     item['title'] = 'أنماط التعلّق الأربعة: الفرق بينها وتأثيرها على العلاقات'
-    item['description'] = 'شرح أنماط التعلّق الآمن والقلق والمتجنب والخائف المتجنب، مع مقارنة وأمثلة وتمرين ومصادر وتوضيح حدود الاختبار الذاتي.'
+    item['description'] = 'شرح أنماط التعلّق الأربعة (Attachment Styles): الآمن والقلق والمتجنب والخائف المتجنب، مع مقارنة وأمثلة وتمرين عملي ومصادر علمية وتوضيح حدود الاختبار الذاتي.'
     item['updated'] = '2026-11-08'
     write_changed(path, json.dumps(items, ensure_ascii=False, indent=2) + '\n')
 
