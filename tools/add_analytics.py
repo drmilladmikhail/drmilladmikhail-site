@@ -194,7 +194,8 @@ def version_assets(root):
     vers = {}
     names = ("site.css", "nav.js", "home-clarity.css", "home-redesign.css",
              "extras.js", "challenges.js", "my-space.js", "helper.js", "partner-check.js", "relcheck.js", "rmap.js", "rmap.css", "rmap-admin.js",
-             "share.js", "quiz.js", "library-search.js", "ga4.js", "depth3d.css", "depth3d.js", "nav-layout.css", "fonts.css")
+             "share.js", "quiz.js", "library-search.js", "ga4.js", "depth3d.css", "depth3d.js", "nav-layout.css", "fonts.css",
+             "battery-check.css", "battery-check.js", "worksheets-interactive.css", "worksheets-interactive.js")
     for name in names:
         path = os.path.join(root, "assets", name)
         if os.path.isfile(path):

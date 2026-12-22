@@ -544,7 +544,7 @@ def sitemap(items):
         if os.path.exists(os.path.join(ROOT, slug, "index.html")):
             urls.append((f"{SITE}/{slug}/", "2026-11-07", False))
     # standalone pages built by tools/build_pages.py
-    for slug in ("sessions", "contact", "help-now", "privacy", "terms", "start", "ask", "feelings", "relationship-check", "relationship-map", "game", "partner", "questions", "porn-addiction", "challenges", "worksheets", "book", "battery", "exercise", "life-tools", "discover-feelings", "stories", "shelf", "newsletter", "your-path", "calm"):
+    for slug in ("sessions", "contact", "help-now", "privacy", "terms", "start", "ask", "feelings", "relationship-check", "relationship-map", "game", "battery-check", "partner", "questions", "porn-addiction", "challenges", "worksheets", "worksheets/interactive", "book", "battery", "exercise", "life-tools", "discover-feelings", "stories", "shelf", "newsletter", "your-path", "calm"):
         if os.path.exists(os.path.join(ROOT, slug, "index.html")):
             urls.append((f"{SITE}/{slug}/", "2026-11-05", False))
     from pathlib import Path
@@ -692,7 +692,9 @@ def llms_txt(items):
         "- [Interactive 3D Brain Explorer (الدماغ تحت المجهر 3D)](https://drmilladmikhail.com/brain-explorer/): interactive 3D Arabic neuroscience museum covering 15 brain structures, 6 psychological modes, neuron simulation, and quizzes",
         "- [Interactive Knowledge Graph (تصفّح شبكة المعرفة)](https://drmilladmikhail.com/explore/): visual constellation map connecting articles, feelings, exercises, and glossary terms",
         "- [Online Psychotherapy Sessions (جلسات نفسية أونلاين)](https://drmilladmikhail.com/sessions/): 1-hour online sessions in Arabic (video or audio)",
+        "- [Psychological Battery Check & Shareable Card (بطاريتك النفسية كام %؟)](https://drmilladmikhail.com/battery-check/): 1-minute 8-question energy check across 4 dimensions with downloadable HD Story/Post PNG result cards",
         "- [Free Printable Worksheets (أوراق تمرين)](https://drmilladmikhail.com/worksheets/): printable reflection and relationship exercises",
+        "- [Interactive Fillable & Printable PDF Worksheets (أوراق العمل التفاعلية)](https://drmilladmikhail.com/worksheets/interactive/): online fillable CBT thought record, healthy boundaries map, anxiety/panic plan, and weekly energy tracker with A4 PDF export",
         "- [Practical Life Tools (أدوات لحياتك)](https://drmilladmikhail.com/life-tools/): guided interactive exercises for boundaries, overthinking, and emotional clarity",
         "- [Calm Minutes (دقايق هدوء)](https://drmilladmikhail.com/calm/): short calming and breathing exercises",
         "- [Learning Paths (مسارات التعلّم)](https://drmilladmikhail.com/paths/): structured self-help reading and exercise tracks",
