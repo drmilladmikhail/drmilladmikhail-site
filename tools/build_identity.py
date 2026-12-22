@@ -200,7 +200,7 @@ def about_page(ba, page, write):
     html_ = page("about", "نبذة وسيرة مهنية · " + TITLE_AR, desc, body, ld, og=OG_PHOTO)
     html_ = re.sub(r'<meta property="og:image:alt" content="[^"]*">',
                    '<meta property="og:image:alt" content="صورة د. ميلاد ميخائيل (Dr. Millad Mikhail)">', html_, count=1)
-    html_ = html_.replace('<link rel="canonical"', f'<link rel="alternate" hreflang="ar" href="{url}">\n<link rel="alternate" hreflang="en" href="{SITE}/en/about/">\n<link rel="canonical"', 1)
+    html_ = html_.replace('<link rel="canonical"', f'<link rel="alternate" hreflang="ar" href="{url}">\n<link rel="alternate" hreflang="en" href="{SITE}/en/about/">\n<link rel="alternate" type="text/plain" title="LLMs.txt" href="{SITE}/llms.txt">\n<link rel="canonical"', 1)
     write("about", html_)
 
 
@@ -361,6 +361,7 @@ def en_about_page():
 <link rel="alternate" hreflang="ar" href="{SITE}/about/">
 <link rel="alternate" hreflang="en" href="{url}">
 <link rel="canonical" href="{url}">
+<link rel="alternate" type="text/plain" title="LLMs.txt" href="{SITE}/llms.txt">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="{url}">
 <meta property="og:title" content="About Dr. Millad Mikhail, PhD">
