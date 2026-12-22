@@ -154,10 +154,11 @@ def sessions_page(ba, page, write, SITE):
   <script src="/therapists/list.js" defer></script>'''
     url = f"{SITE}/sessions/"
     ld = {"@context": "https://schema.org", "@graph": [
-        {"@type": "Service", "@id": url + "#service", "name": "جلسات نفسية أونلاين", "url": url, "inLanguage": "ar",
+        {"@type": "Service", "@id": url + "#service", "name": "جلسات نفسية أونلاين", "url": url,
+         "serviceType": "جلسات نفسية أونلاين", "provider": {"@id": SITE + "/#person"},
          "areaServed": ["Egypt", "Arab world"]},
         _faq_ld(faq, url)]}
-    write("sessions", page("sessions", "جلسات نفسية أونلاين",
+    write("sessions", page("sessions", "جلسات نفسية أونلاين: احجز جلستك بسرية (فيديو أو صوت)",
                            "جلسات نفسية أونلاين لأهلنا في مصر والوطن العربي مع معالجين نفسيين متراجعة بياناتهم: فيديو أو صوت، سرية، وتواصل مع المعالج اللي تختاره على واتساب.", body, ld))
 
 
