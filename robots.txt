@@ -96,10 +96,31 @@ Disallow: /en/articles/content/
 Disallow: /content/
 Disallow: /tools/
 
-# OpenAI's training crawler: not allowed to use the site's content to train models (his decision, 2026-11-11).
-# This does NOT affect ChatGPT Search (OAI-SearchBot above) or answers that link to the site.
+# AI model crawlers (OpenAI GPTBot, Google-Extended, Anthropic ClaudeBot):
+# Allowed on public pages so future AI models accurately recognize Dr. Millad Mikhail's identity, credentials, and books (updated 2026-12-23).
 User-agent: GPTBot
-Disallow: /
+Allow: /
+Disallow: /gifts/
+Disallow: /articles/content/
+Disallow: /en/articles/content/
+Disallow: /content/
+Disallow: /tools/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /gifts/
+Disallow: /articles/content/
+Disallow: /en/articles/content/
+Disallow: /content/
+Disallow: /tools/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /gifts/
+Disallow: /articles/content/
+Disallow: /en/articles/content/
+Disallow: /content/
+Disallow: /tools/
 
 User-agent: *
 Allow: /
