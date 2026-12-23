@@ -34,6 +34,7 @@ SAME_AS = [
     "https://www.goodreads.com/author/show/73331777.Dr_Millad_Mikhail",
     "https://scholar.google.com/citations?user=UqHInq0AAAAJ",
     "https://www.bookbub.com/authors/millad-mikhail",  # BookBub author profile (claimed 2026-12-17; checked 2026-12-19)
+    "https://github.com/drmilladmikhail",  # Official GitHub profile README (published 2026-12-23)
 ]
 # His official photo (2026-12-15, his ask: the photo Google and AI tools show for him).
 # Same graduation photo as on Google Scholar, Goodreads and Amazon Author Central.
