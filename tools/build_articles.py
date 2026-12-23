@@ -544,7 +544,7 @@ def sitemap(items):
         if os.path.exists(os.path.join(ROOT, slug, "index.html")):
             urls.append((f"{SITE}/{slug}/", "2026-11-07", False))
     # standalone pages built by tools/build_pages.py
-    for slug in ("sessions", "contact", "help-now", "privacy", "terms", "start", "ask", "feelings", "relationship-check", "relationship-map", "game", "battery-check", "partner", "questions", "porn-addiction", "challenges", "worksheets", "worksheets/interactive", "book", "battery", "exercise", "life-tools", "discover-feelings", "stories", "shelf", "newsletter", "your-path", "calm"):
+    for slug in ("sessions", "contact", "help-now", "privacy", "terms", "start", "ask", "feelings", "relationship-check", "relationship-map", "game", "battery-check", "difference-between", "partner", "questions", "porn-addiction", "challenges", "worksheets", "worksheets/interactive", "book", "battery", "exercise", "life-tools", "discover-feelings", "stories", "shelf", "newsletter", "your-path", "calm"):
         if os.path.exists(os.path.join(ROOT, slug, "index.html")):
             urls.append((f"{SITE}/{slug}/", "2026-11-05", False))
     from pathlib import Path
@@ -688,6 +688,7 @@ def llms_txt(items):
         "- [Is Your Relationship Healthy? (علاقتك صحية؟)](https://drmilladmikhail.com/relationship-check/): quick 16-item green/red-flag awareness checklist",
         "- [Series: My Partner Confuses Me (سلسلة شريكي محيّرني)](https://drmilladmikhail.com/partner/): practical guides for navigating difficult partner behaviors",
         "- [Bilingual Psychology Glossary (القاموس النفسي)](https://drmilladmikhail.com/glossary/): 79 psychology terms in Arabic and English with everyday examples and academic sources",
+        "- [Difference Between… Quick Comparisons (الفرق بين…)](https://drmilladmikhail.com/difference-between/): 12 side-by-side Arabic psychology comparisons (sadness vs depression, burnout vs depression, intrusive thoughts vs OCD, boundaries vs selfishness, psychiatrist vs psychologist, and more) with downloadable PNG comparison cards",
         "- [Cinema on the Couch (سينما على الشيزلونج)](https://drmilladmikhail.com/cinema/): psychological analyses of films",
         "- [Interactive 3D Brain Explorer (الدماغ تحت المجهر 3D)](https://drmilladmikhail.com/brain-explorer/): interactive 3D Arabic neuroscience museum covering 15 brain structures, 6 psychological modes, neuron simulation, and quizzes",
         "- [Interactive Knowledge Graph (تصفّح شبكة المعرفة)](https://drmilladmikhail.com/explore/): visual constellation map connecting articles, feelings, exercises, and glossary terms",

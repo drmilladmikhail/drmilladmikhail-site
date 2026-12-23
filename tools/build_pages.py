@@ -1239,6 +1239,8 @@ def main():
     import build_game
     build_game.build(ba, page, write, SITE)
     battery_check_page()
+    import build_difference_between
+    build_difference_between.build(ba, page, write, SITE)
     worksheets_page()
     worksheets_interactive_page()
     questions_page()
