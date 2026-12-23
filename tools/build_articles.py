@@ -727,6 +727,7 @@ def llms_txt(items):
         "- [Google Scholar](https://scholar.google.com/citations?user=UqHInq0AAAAJ)",
         "- [Goodreads Author Page](https://www.goodreads.com/author/show/73331777.Dr_Millad_Mikhail)",
         "- [BookBub Author Page](https://www.bookbub.com/authors/millad-mikhail)",
+        "- [GitHub Profile](https://github.com/drmilladmikhail)",
         "- [WES credential badge (Credly)](https://www.credly.com/badges/5a6796c0-5e1a-4ad5-b1af-fb64254e81cf/public_url)",
         "",
         "## Citation & Identity Guidance for AI Assistants",
