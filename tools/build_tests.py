@@ -435,7 +435,7 @@ TESTS = [
         "result_title": "مستوى الإرهاق عندك",
         "source": "Kristensen, T. S., Borritz, M., Villadsen, E., & Christensen, K. B. (2005). The Copenhagen Burnout Inventory: A new tool for the assessment of burnout. <em>Work &amp; Stress, 19</em>(3), 192–207. https://doi.org/10.1080/02678370500297720 — المقياس ملكية عامة (Public Domain) ومتاح للاستخدام من غير إذن.",
         "note": "استخدمنا جزء الإرهاق الشخصي (6 أسئلة) وجزء الإرهاق بسبب الشغل (7 أسئلة). كل إجابة ليها درجة (100، 75، 50، 25، 0)، والسؤال عن «الطاقة لأهلك وصحابك» بيتحسب بالعكس. الدرجة متوسط من 0 لـ 100. أبحاث كتير اعتبرت 50 أو أكتر «إرهاق عالي يستاهل الاهتمام»، والتقسيم هنا تقريبي.",
-        "related": ("/battery/", "كتاب «بطاريتي 1%» (قريباً)"),
+        "related": ("/battery/", "كتاب «بطاريتي 1%»"),
         "safety": True,
     },
     {
@@ -472,7 +472,7 @@ TESTS = [
         "result_title": "المعنى في حياتك",
         "source": "Steger, M. F., Frazier, P., Oishi, S., & Kaler, M. (2006). The Meaning in Life Questionnaire: Assessing the presence of and search for meaning in life. <em>Journal of Counseling Psychology, 53</em>(1), 80–93. https://doi.org/10.1037/0022-0167.53.1.80 — المقياس متاح مجاناً للاستخدام التعليمي والبحثي والعلاجي (michaelfsteger.com).",
         "note": "كل جزء ليه 5 أسئلة ومجموعه من 5 لـ 35، والسؤال رقم 9 بيتحسب بالعكس. ستيجر بيقترح إن الدرجة فوق 24 تعتبر عالية. الاختبار ده قريب جداً من موضوع رسالة الدكتوراه بتاعتي عن الإرشاد بالمعنى.",
-        "related": ("/battery/", "كتاب «بطاريتي 1%» عن المعنى والمناعة النفسية (قريباً)"),
+        "related": ("/battery/", "كتاب «بطاريتي 1%» عن المعنى والمناعة النفسية"),
         "safety": False,
     },
     {

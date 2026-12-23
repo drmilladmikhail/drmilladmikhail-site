@@ -279,6 +279,19 @@ def publications_page(ba, page, write):
     parts = [{"@type": "Thesis", "name": t["ar"], "alternateName": t["en"], "inLanguage": "ar", "datePublished": t["year"],
               "author": {"@id": PERSON_ID}, "inSupportOf": t["degree"],
               "sourceOrganization": SCU} for t in THESES]
+    parts.append({
+        "@type": "ScholarlyArticle",
+        "name": "فعالية برنامج قائم على نظرية الإرشاد بالمعنى في تحسين مستوى المناعة النفسية لدى طلاب الجامعة",
+        "inLanguage": "ar",
+        "datePublished": "2025-09",
+        "author": {"@id": PERSON_ID},
+        "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.21608/jfes.2025.455071"},
+        "isPartOf": {"@type": "Periodical", "name": "مجلة كلية التربية بالإسماعيلية، جامعة قناة السويس"},
+        "sameAs": [
+            "https://doi.org/10.21608/jfes.2025.455071",
+            "https://search.mandumah.com/Record/1619934",
+        ],
+    })
     ld = page_ld("WebPage", url, "الرسائل العلمية والأبحاث", desc, cld, {"about": {"@id": PERSON_ID}, "hasPart": parts})
     write("about/publications", page("about/publications", "الرسائل العلمية والأبحاث", desc, body, ld))
 
@@ -396,7 +409,7 @@ def en_about_page():
         <picture><source srcset="/assets/millad-mikhail-photo.webp" type="image/webp"><img src="/assets/millad-mikhail-photo.jpg" width="160" height="160" alt="Photo of Dr. Millad Mikhail" loading="eager"></picture>
         <div>
           <p class="id-name">Dr. Millad Mikhail, PhD <span lang="ar" dir="rtl">· د. ميلاد ميخائيل</span></p>
-          <p>Also known in Arabic media as <span lang="ar" dir="rtl">د. ميلاد منير</span> (Dr. Milad Mounir).</p>
+          <p>Also known in Arabic media as <span lang="ar" dir="rtl">د. ميلاد منير</span> (Dr. Milad Mounir), and sometimes spelled Dr. Milad Mikhail in English.</p>
         </div>
       </div>
       <h2>Biography</h2>
