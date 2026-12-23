@@ -83,6 +83,17 @@ def ensure_rss_link(t):
     return t.replace("</head>", link + "</head>", 1)
 
 
+def ensure_llms_link(t, rel_dir):
+    """Advertise /llms.txt on every public page so AI assistants discover the canonical identity and site index."""
+    if rel_dir in PRIVATE_PAGES or "</head>" not in t:
+        return t
+    head = t.split("</head>", 1)[0]
+    if 'href="https://drmilladmikhail.com/llms.txt"' in head or 'title="LLMs.txt"' in head:
+        return t
+    link = '<link rel="alternate" type="text/plain" title="LLMs.txt" href="https://drmilladmikhail.com/llms.txt">\n'
+    return t.replace("</head>", link + "</head>", 1)
+
+
 def ensure_robots_meta(t, rel_dir):
     if rel_dir in PRIVATE_PAGES and 'name="robots"' not in t:
         t = re.sub(r'(<meta name="viewport"[^>]*>)', r'\1\n<meta name="robots" content="noindex, follow">', t, count=1)
@@ -242,9 +253,11 @@ def main():
             t = identity_ld.apply_page(self_host_fonts(inject_depth3d(t)))
             t = identity_ld.apply_hub(t, os.path.relpath(dirpath, ROOT).replace(os.sep, '/'))
             t = FOOTER_DUP_RE.sub("", t)
+            rel_dir = os.path.relpath(dirpath, ROOT)
             t = ensure_social(t)
             t = ensure_rss_link(t)
-            t = ensure_robots_meta(t, os.path.relpath(dirpath, ROOT))
+            t = ensure_llms_link(t, rel_dir)
+            t = ensure_robots_meta(t, rel_dir)
             # The guide for teens has no analytics; existing pages keep their current policy.
             guide_without_tracking = os.path.relpath(path, ROOT) == os.path.join("paths", "thanaweya-guide", "index.html")
             if guide_without_tracking:

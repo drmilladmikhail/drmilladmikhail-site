@@ -72,7 +72,7 @@ def home_html(text):
     import json as _json
     website = {"@context": "https://schema.org", "@type": "WebSite", "@id": "https://drmilladmikhail.com/#website",
                "url": "https://drmilladmikhail.com/", "name": "د. ميلاد ميخائيل",
-               "alternateName": ["Dr. Millad Mikhail", "د. ميلاد منير", "drmilladmikhail.com"], "inLanguage": ["ar", "en"],
+               "alternateName": ["دكتور ميلاد ميخائيل", "Dr. Millad Mikhail", "Dr. Milad Mikhail", "Millad Mikhail", "Milad Mikhail", "د. ميلاد منير", "drmilladmikhail.com"], "inLanguage": ["ar", "en"],
                "publisher": {"@id": "https://drmilladmikhail.com/#person"},
                "potentialAction": {"@type": "SearchAction",
                                    "target": {"@type": "EntryPoint",
