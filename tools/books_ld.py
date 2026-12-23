@@ -22,7 +22,7 @@ def books(author):
          "url": BOOK, "sameAs": [AMZ + "B0HPRPSPWF", AMZ + "B0HPSQM1CV"], "datePublished": "2026"},
         {"@type": "Book", "@id": BOOK + "#battery", "name": "بطاريتي 1%", "inLanguage": "ar",
          "bookFormat": "https://schema.org/EBook", "author": author, "image": SITE + "/assets/battery-cover.jpg",
-         "url": BOOK + "#battery", "sameAs": [AMZ + "B0HS9KPSRT"]},
+         "url": BOOK + "#battery", "sameAs": [AMZ + "B0HS9KPSRT"], "datePublished": "2026-11-20"},
         {"@type": "Book", "@id": BOOK + "#calm-mind", "name": "Calm Mind: Coloring Book for Adults", "inLanguage": "en",
          "bookFormat": "https://schema.org/Paperback", "author": author, "image": SITE + "/assets/calm-mind-cover.jpg",
          "url": BOOK + "#calm-mind", "sameAs": [AMZ + "B0HVXD2SD6"], "datePublished": "2026-12-10"},

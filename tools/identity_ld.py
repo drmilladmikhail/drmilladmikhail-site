@@ -47,7 +47,7 @@ PHOTO = {
     "caption": "Dr. Millad Mikhail (د. ميلاد ميخائيل)",
 }
 ALT_NAMES = [
-    "د. ميلاد ميخائيل", "دكتور ميلاد ميخائيل", "Millad Mikhail", "Milad Mikhail", "DR. Millad Mikhail",
+    "د. ميلاد ميخائيل", "دكتور ميلاد ميخائيل", "Millad Mikhail", "Milad Mikhail", "Dr. Milad Mikhail", "DR. Millad Mikhail",
     "Millad Mounir Mikhail", "Milad Mounir Mikhail", "Dr. Milad Mounir", "Milad Mounir",
     "د. ميلاد منير ميخائيل", "ميلاد منير ميخائيل", "دكتور ميلاد منير", "د. ميلاد منير", "ميلاد منير",
 ]
