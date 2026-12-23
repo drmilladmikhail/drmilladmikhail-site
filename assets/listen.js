@@ -72,9 +72,6 @@
     play.textContent = 'استمع للمقال';
     title.textContent = 'النسخة الصوتية للمقال';
     title.className = 'new-narration-label';
-    var credit = document.createElement('span');
-    credit.className = 'new-narration-credit';
-    credit.textContent = 'قراءة بصوت مولّد';
     play.addEventListener('click', function () {
       status.textContent = '';
       if (!audio.paused) { audio.pause(); return; }
@@ -86,7 +83,7 @@
     audio.addEventListener('play', function () { play.textContent = 'إيقاف مؤقت'; });
     audio.addEventListener('pause', function () { play.textContent = 'استمع للمقال'; });
     audio.addEventListener('ended', function () { play.textContent = 'استمع للمقال'; });
-    heading.append(play, credit, title);
+    heading.append(play, title);
     box.replaceChildren(heading, audio);
   } else {
     box.replaceChildren(title, audio);
