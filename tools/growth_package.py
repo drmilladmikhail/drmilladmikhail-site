@@ -65,7 +65,7 @@ def home_html(text):
         text = re.sub(r'(<meta (?:property|name)="' + key + r'" content=")[^"]*(")', lambda m: m[1] + title + m[2], text, count=1)
     desc = ('دكتور ميلاد ميخائيل (د. ميلاد ميخائيل، Dr. Millad Mikhail)، استشاري العلاج النفسي والأسري، '
             'حاصل على الدكتوراه في الصحة النفسية من جامعة قناة السويس، عضو الجمعية الأمريكية لعلم النفس (APA)، '
-            'مؤلف 7 كتب منها «ليه بنحب اللي بيوجعنا؟» و«بطاريتي 1%» و«علم الهدوء»، وصاحب قناة «جلسة شيزلونج». يُعرف أيضاً باسم د. ميلاد منير.')
+            'مؤلف 8 كتب منها «ليه بنحب اللي بيوجعنا؟» و«بطاريتي 1%» و«علم الهدوء»، وصاحب قناة «جلسة شيزلونج». يُعرف أيضاً باسم د. ميلاد منير.')
     text = re.sub(r'(<meta name="description" content=")[^"]*(")', lambda m: m[1] + desc + m[2], text, count=1)
     text = text.replace('11 اختبار نفسي علمي', 'استكشف الاختبارات النفسية')
     # 2026-11-11 SEO brief: WebSite entity (one per site, on the homepage) with SearchAction

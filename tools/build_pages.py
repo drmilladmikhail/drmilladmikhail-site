@@ -172,8 +172,10 @@ CALM_BOOK_CHAPTERS = [
     ("خطة 30 يوم", "خطة 30 يوم للهدوء", "تمرين صغير كل يوم لمدة 4 أسابيع، وجدول تتابع بيه نفسك."),
     ("الخاتمة", "مش مطلوب تكون هادي طول الوقت", ""),
 ]
-# Direct Kindle link not known yet (book went live Dec 24); the author page lists it meanwhile.
-CALM_BOOK_ASIN = ""
+# Kindle ASINs from the KDP bookshelf (both live Dec 24 2026).
+CALM_BOOK_ASIN = "B0HXLGDNZ4"
+CALM_BOOK_EN_ASIN = "B0HXMTLXDY"  # English edition: The Science of Calm
+CALM_BOOK_EN = f"https://www.amazon.com/dp/{CALM_BOOK_EN_ASIN}"
 CALM_BOOK_BUY = f"https://www.amazon.com/dp/{CALM_BOOK_ASIN}" if CALM_BOOK_ASIN else "https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN"
 CALM_BOOK_GALLERY = [("ch1-alarm", "إنفوجرافيك من الفصل الأول: الإنذار ولا الخطر؟"),
                      ("ch4-long-exhale", "إنفوجرافيك من الفصل الرابع: تمرين الزفير الطويل في 4 خطوات"),
@@ -267,9 +269,10 @@ def book_page():
           <p class="badge-soon">جديد</p>
           <h2>علم الهدوء</h2>
           <p class="sub">كيف تفهم عقلك، وتنظم مشاعرك، وتستعيد سلامك الداخلي</p>
-          <p>كتاب عملي بالعامية المصرية عن القلق والتوتر: إيه اللي بيحصل جوه دماغك وجسمك، وإزاي ترجع لهدوئك خطوة خطوة. كل فصل فيه تمرين وورقة عمل وإنفوجرافيك، وفي الآخر خطة 30 يوم للهدوء.</p>
+          <p>كتاب عملي بالعامية المصرية عن القلق والتوتر: إيه اللي بيحصل جوه دماغك وجسمك، وإزاي ترجع لهدوئك خطوة خطوة. كل فصل فيه تمرين وورقة عمل وإنفوجرافيك، وفي الآخر خطة 30 يوم للهدوء. وليه نسخة إنجليزي اسمها <span lang="en" dir="ltr">The Science of Calm</span>.</p>
           <div class="actions">
-            <a class="btn primary" href="{CALM_BOOK_BUY}" target="_blank" rel="noopener">اشتري الكتاب (Kindle)</a>
+            <a class="btn primary" href="{CALM_BOOK_BUY}" target="_blank" rel="noopener">النسخة العربي (Kindle)</a>
+            <a class="btn" href="{CALM_BOOK_EN}" target="_blank" rel="noopener" lang="en">English edition</a>
             <a class="btn" href="/science-of-calm/">اعرف أكتر</a>
           </div>
         </div>
@@ -338,7 +341,7 @@ def book_page():
       {ba.share_block(SITE + "/book/", "كتب د. ميلاد ميخائيل: ليه بنحب اللي بيوجعنا؟ وبطاريتي 1% وعلم الهدوء وCalm Mind وأجندة 2027", "شارك الصفحة")}
     </div>
   </section>'''
-    import books_ld  # all seven books, same list as the profile pages (2026-12-14)
+    import books_ld  # all eight books, same list as the profile pages (2026-12-14)
     ld = [{"@context": "https://schema.org", **b} for b in books_ld.books(
               {"@id": f"{SITE}/#person", "@type": "Person", "name": "Dr. Millad Mikhail"})] + [
           {"@context": "https://schema.org", "@type": "FAQPage",
@@ -409,9 +412,10 @@ def calm_book_page():
           <p class="sub">كيف تفهم عقلك، وتنظم مشاعرك، وتستعيد سلامك الداخلي</p>
           <p>لو بتصحى شايل همّ حاجة مش عارف اسمها، أو دماغك مش بيبطّل تفكير، الكتاب ده معمول ليك. كتاب عملي بالعامية المصرية، بيشرح ببساطة إيه اللي بيحصل جوه دماغك وجسمك وقت القلق والتوتر، وإزاي ترجع لهدوئك خطوة خطوة.</p>
           <p>كل فصل فيه شرح بسيط، ومواقف من الحياة، وتمرين، وورقة عمل، وإنفوجرافيك يلخّص الفكرة. وفي الآخر «خطة 30 يوم للهدوء» بجدول متابعة.</p>
-          <p><b>متاح دلوقتي على أمازون كيندل.</b> تقدر تقراه على تطبيق Kindle المجاني على الموبايل أو الكمبيوتر.</p>
+          <p><b>متاح دلوقتي على أمازون كيندل.</b> تقدر تقراه على تطبيق Kindle المجاني على الموبايل أو الكمبيوتر. وفيه كمان نسخة إنجليزي اسمها <span lang="en" dir="ltr">The Science of Calm</span>.</p>
           <div class="actions">
             <a class="btn primary" href="{CALM_BOOK_BUY}" target="_blank" rel="noopener">اشتري الكتاب على أمازون</a>
+            <a class="btn" href="{CALM_BOOK_EN}" target="_blank" rel="noopener" lang="en">English edition</a>
             <a class="btn" href="/book/">كل كتبي</a>
           </div>
         </div>
@@ -439,7 +443,8 @@ def calm_book_page():
           "datePublished": "2026-12-24", "bookFormat": "https://schema.org/EBook",
           "author": {"@id": f"{SITE}/#person", "@type": "Person", "name": "Dr. Millad Mikhail"},
           "image": f"{SITE}/assets/science-of-calm-cover.jpg",
-          "description": "كيف تفهم عقلك، وتنظم مشاعرك، وتستعيد سلامك الداخلي."}
+          "description": "كيف تفهم عقلك، وتنظم مشاعرك، وتستعيد سلامك الداخلي.",
+          "workTranslation": {"@id": f"{SITE}/book/#science-of-calm-en"}}
     if CALM_BOOK_ASIN:
         ld["sameAs"] = [f"https://www.amazon.com/dp/{CALM_BOOK_ASIN}"]
     write("science-of-calm", page("science-of-calm", "علم الهدوء",

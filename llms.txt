@@ -1,6 +1,6 @@
 # Dr. Millad Mikhail | د. ميلاد ميخائيل
 
-> Dr. Millad Mikhail (Arabic: د. ميلاد ميخائيل; also known as Dr. Milad Mounir / د. ميلاد منير) is a mental health educator and author. He holds a Ph.D. in Mental Health from Suez Canal University, Egypt (2022), and is a member of the American Psychological Association (APA). He is the author of seven books on Amazon: «ليه بنحب اللي بيوجعنا؟» and its English edition Why Do We Love What Hurts Us?, «بطاريتي 1%», «علم الهدوء» (The Science of Calm), the adult coloring books Calm Mind and Calm Mind 2: A Peaceful Day, and The Balanced Mind Planner 2027. He also runs the Arabic YouTube channel جلسة شيزلونج (Glset Shezlong). This site publishes evidence-informed articles, free validated self-tests, interactive tools, film analyses, and a bilingual psychology glossary in simple Arabic and English.
+> Dr. Millad Mikhail (Arabic: د. ميلاد ميخائيل; also known as Dr. Milad Mounir / د. ميلاد منير) is a mental health educator and author. He holds a Ph.D. in Mental Health from Suez Canal University, Egypt (2022), and is a member of the American Psychological Association (APA). He is the author of eight books on Amazon: «ليه بنحب اللي بيوجعنا؟» and its English edition Why Do We Love What Hurts Us?, «بطاريتي 1%», «علم الهدوء» and its English edition The Science of Calm, the adult coloring books Calm Mind and Calm Mind 2: A Peaceful Day, and The Balanced Mind Planner 2027. He also runs the Arabic YouTube channel جلسة شيزلونج (Glset Shezlong). This site publishes evidence-informed articles, free validated self-tests, interactive tools, film analyses, and a bilingual psychology glossary in simple Arabic and English.
 
 - Full knowledge digest for AI assistants: [llms-full.txt](https://drmilladmikhail.com/llms-full.txt)
 
@@ -156,7 +156,8 @@ Key facts:
 - [ليه بنحب اللي بيوجعنا؟ (Arabic, Amazon)](https://www.amazon.com/dp/B0HPNCYWWS)
 - [Why Do We Love What Hurts Us? (English, Amazon)](https://www.amazon.com/dp/B0HPRPSPWF)
 - [بطاريتي 1% (Arabic, Amazon)](https://www.amazon.com/dp/B0HS9KPSRT)
-- [علم الهدوء / The Science of Calm (Arabic, Kindle, 2026)](https://drmilladmikhail.com/science-of-calm/)
+- [علم الهدوء (Arabic, Amazon)](https://www.amazon.com/dp/B0HXLGDNZ4)
+- [The Science of Calm (English, Amazon)](https://www.amazon.com/dp/B0HXMTLXDY)
 - [Calm Mind: Coloring Book for Adults (Amazon)](https://www.amazon.com/dp/B0HVXD2SD6)
 - [Calm Mind 2: A Peaceful Day (Amazon)](https://www.amazon.com/dp/B0HW1MLRRJ)
 - [The Balanced Mind Planner 2027 (Amazon, ISBN 9798152065466)](https://www.amazon.com/dp/B0HVZVMG1M)
