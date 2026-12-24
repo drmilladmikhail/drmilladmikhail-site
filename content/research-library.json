@@ -2101,5 +2101,68 @@
       "https://pubmed.ncbi.nlm.nih.gov/43210759/"
     ],
     "added": "2026-12-19"
+  },
+  {
+    "pmid": "43231691",
+    "doi": "10.1371/journal.pone.0363986",
+    "title": "Real-world emotion measurement in autistic adults: A pilot study combining smart wearables and ecological momentary assessments",
+    "title_ar": "قياس الانفعالات في الحياة اليومية لدى البالغين ذوي التوحّد: دراسة استطلاعية تجمع بين الأجهزة الذكية القابلة للارتداء والتقييم اللحظي في البيئة الطبيعية",
+    "abstract": "Emotion classification using physiological measurements offers a promising aid to support emotional regulation, particularly for autistic individuals with a high prevalence of alexithymia. However, progress is hampered by the paucity of emotion classification research engaging with autistic participants, despite distinctive emotional experiences, and the lack of accurate measurement tools for real-world data capture. This research addresses these challenges with a new measurement tool for out-of-lab physiological and emotion data using ecological momentary assessment (EMA). The tool combines an Empatica E4 smart wearable—collecting heart rate, skin conductivity, and temperature—with a smartphone application for user-reported emotion labelling via short EMA surveys. These are prompted randomly or by detecting physiological changes indicative of a strong emotional response, enabling emotion measurement at times of changing emotional state. We also detail the co-design process for this tool, ensuring its accessibility for our target autistic groups. The measurement tool was evaluated in a study of 10 neurotypical and 6 autistic adults. We found that EMA surveys in the autistic group experienced a higher rate of physiological triggered responses for their wear time than in the neurotypical groups (73% of surveys vs. 40%). Both groups exhibited high survey completion rates with an average of 77% completed within 30 minutes of the first prompt. The dropout rate from removing missing sensor data was found to be low (14.6%). These findings confirm the tool’s feasibility for collecting accurate, authentic, and in-the-moment datasets for future modelling and research.",
+    "abstract_ar": "يُعدّ تصنيف الانفعالات باستخدام القياسات الفسيولوجية وسيلة واعدة لدعم تنظيم الانفعالات، ولا سيما لدى الأشخاص ذوي التوحّد، حيث يشيع تعذّر التعرّف على المشاعر ووصفها (الألكسيثيميا). إلا أن التقدّم في هذا المجال يحدّه قلّة بحوث تصنيف الانفعالات التي تُشرك مشاركين من ذوي التوحّد، رغم خصوصية تجاربهم الانفعالية، إلى جانب نقص أدوات القياس الدقيقة لجمع البيانات في الحياة اليومية. ويتناول هذا البحث هذه التحديات بأداة جديدة لجمع البيانات الفسيولوجية والانفعالية خارج المختبر باستخدام التقييم اللحظي في البيئة الطبيعية (EMA). وتجمع الأداة بين جهاز Empatica E4 الذكي القابل للارتداء، الذي يسجّل معدل ضربات القلب والتوصيل الكهربائي للجلد ودرجة الحرارة، وتطبيق للهواتف الذكية يسمّي فيه المستخدم انفعالاته عبر استبيانات لحظية قصيرة. ويُطلب من المستخدم الإجابة إما في أوقات عشوائية أو عند رصد تغيّرات فسيولوجية تشير إلى استجابة انفعالية قوية، مما يتيح قياس الانفعالات وقت تغيّر الحالة الانفعالية. ونوضّح أيضًا كيف صُمّمت الأداة بصورة تشاركية لضمان سهولة استخدامها لدى الفئات المستهدفة من ذوي التوحّد. وقُيّمت الأداة في دراسة شملت 10 بالغين ذوي نمو عصبي نمطي و6 بالغين من ذوي التوحّد. ووجدنا أن الاستجابات لاستبيانات التقييم اللحظي المُفعَّلة بتغيّرات فسيولوجية كانت أكثر شيوعًا خلال مدة ارتداء الجهاز لدى مجموعة ذوي التوحّد مقارنةً بالمجموعة ذات النمو العصبي النمطي (73% من الاستبيانات مقابل 40%). وحقّقت المجموعتان معدلات إكمال مرتفعة، إذ أُكمل في المتوسط 77% من الاستبيانات خلال 30 دقيقة من أول تنبيه. وكانت نسبة الاستبعاد بسبب غياب بيانات المستشعرات منخفضة (14.6%). وتؤكد هذه النتائج جدوى الأداة في جمع بيانات دقيقة تعكس التجربة الفعلية لحظة وقوعها، لاستخدامها في النمذجة والبحوث المستقبلية.",
+    "authors": [
+      "Charis Whyte",
+      "Alexander J. Casson",
+      "Emma Gowen",
+      "Michael D. O’Toole"
+    ],
+    "journal": "PLOS One",
+    "journal_ar": "بلوس وان",
+    "volume": "21",
+    "issue": "12",
+    "issue_ar": "ديسمبر 2026",
+    "issue_en": "December 2026",
+    "pages": "e0363986",
+    "published": "2026-12-23",
+    "license": "CC BY 4.0",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "copyright": "© 2026 Whyte et al. This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+    "source_urls": [
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363986",
+      "https://pubmed.ncbi.nlm.nih.gov/43231691/"
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "pmid": "43210763",
+    "doi": "10.1371/journal.pone.0364354",
+    "title": "A longitudinal investigation of burnout and depression in paramedicine students in the United Kingdom and the Kingdom of Saudi Arabia",
+    "title_ar": "دراسة طولية للاحتراق النفسي والاكتئاب لدى طلاب الخدمات الطبية الطارئة في المملكة المتحدة والمملكة العربية السعودية",
+    "abstract": "Background: Paramedicine students face a higher risk of mental health challenges compared to both qualified paramedics and the general population. While cross-sectional studies have reported the prevalence rates of depression and burnout, no research has examined how these conditions change over time. This leaves a significant gap in understanding how depression and burnout vary over time during paramedicine education, particularly in relation to clinical experiences and psychosocial factors such as perceived demand, control, and support (DCS). This study aimed to assess whether burnout, depression, and DCS levels increase during the course of a paramedicine degree, and whether baseline measures predict burnout and depression at follow-up.\n\nMethod: A prospective longitudinal design was employed to track changes in depression and burnout among paramedicine students. A total of 105 participants (55 KSA, 50 UK) completed the longitudinal study. Data collection occurred at two time points about six months apart throughout academic progression to capture changes and developmental trends in mental health outcomes. Participants completed validated measures of perceived demand, control, and support, alongside clinical experience questionnaires documenting exposure to different healthcare settings and patient encounters. Data were analysed using descriptive statistics, T-tests, correlations, and hierarchical regression.\n\nResults: Longitudinal analyses demonstrated significant increases in depression, disengagement, demand, and control over the first six months of paramedicine education (p < .05), whilst exhaustion showed a non-significant upward trend. Support levels remained relatively stable. Hierarchical regression models revealed that baseline (Time 1) scores were the strongest predictors of Time 2 outcomes for depression (β = .61, p < .001), disengagement (β = .47, p < .001), and exhaustion (β = .48, p < .001). Notably, disengagement at Time 2 was additionally predicted by two clinical experience factors: patient volume during training, which was positively associated with disengagement (β = .43, p = .040), and hours spent in hospital clinical placements, which demonstrated a protective effect (β = −.47, p = .008). DCS factors did not independently predict mental health outcomes when controlling for baseline scores and clinical experiences.\n\nConclusion: The findings demonstrate progressive deterioration in mental health throughout paramedicine education, with significant increases in depression and disengagement. Students’ baseline mental health strongly predicted their wellbeing six months later, highlighting the need for early identification of at-risk students. Consequently, universities could consider implementing regular wellbeing checks, restructuring clinical placements to balance experience with workload, and developing tailored support systems. These changes could help reduce burnout and depression, ultimately improving student retention, professional development, and patient care quality. Early support for students facing challenges represents a vital investment in the future paramedicine workforce.",
+    "abstract_ar": "الخلفية: يواجه طلاب الخدمات الطبية الطارئة خطرًا أعلى للتعرّض لصعوبات في الصحة النفسية مقارنةً بالمسعفين المؤهّلين وعامة السكان. وقد أفادت دراسات مقطعية بمعدلات انتشار الاكتئاب والاحتراق النفسي، لكن الأبحاث لم تدرس كيف تتغيّر هاتان الحالتان بمرور الوقت. ويترك ذلك فجوة مهمة في فهم تغيّر الاكتئاب والاحتراق النفسي خلال دراسة هذا التخصص، خصوصًا فيما يتعلق بالخبرات السريرية والعوامل النفسية الاجتماعية، مثل المتطلبات والتحكم والدعم كما يدركها الطلاب (DCS). وهدفت الدراسة إلى تقييم ما إذا كانت مستويات الاحتراق النفسي والاكتئاب والمتطلبات والتحكّم والدعم ترتفع خلال برنامج دراسة الخدمات الطبية الطارئة، وما إذا كانت القياسات الأولية تتنبّأ بالاحتراق النفسي والاكتئاب عند المتابعة.\n\nالمنهجية: استُخدم تصميم طولي استباقي لتتبّع تغيّرات الاكتئاب والاحتراق النفسي لدى طلاب الخدمات الطبية الطارئة. وأكمل الدراسة 105 مشاركين (55 من السعودية و50 من المملكة المتحدة). وجُمعت البيانات في نقطتين زمنيتين تفصل بينهما نحو ستة أشهر خلال تقدّم الطلاب في الدراسة، لرصد التغيّرات ومسارات تطوّر مؤشرات الصحة النفسية. وأجاب المشاركون عن مقاييس متحقّق من صدقها للمتطلبات والتحكّم والدعم المُدرَكة، إلى جانب استبيانات وثّقت خبراتهم السريرية في بيئات رعاية صحية مختلفة وتعاملهم مع المرضى. وحُلّلت البيانات باستخدام الإحصاءات الوصفية، واختبارات ت، وتحليلات الارتباط، والانحدار الهرمي.\n\nالنتائج: أظهرت التحليلات الطولية زيادات ذات دلالة إحصائية في الاكتئاب وتراجع الانخراط والمتطلبات والتحكّم خلال الأشهر الستة الأولى من الدراسة (p < .05). أما الإنهاك فأظهر اتجاهًا نحو الارتفاع لم يبلغ الدلالة الإحصائية، وبقيت مستويات الدعم مستقرة نسبيًا. وأظهرت نماذج الانحدار الهرمي أن درجات القياس الأول كانت أقوى المتنبّئات بنتائج القياس الثاني لكلّ من الاكتئاب (β = .61، p < .001)، وتراجع الانخراط (β = .47، p < .001)، والإنهاك (β = .48، p < .001). كما تنبّأ عاملان من الخبرة السريرية بتراجع الانخراط في القياس الثاني: عدد المرضى خلال التدريب، الذي ارتبط بزيادة تراجع الانخراط (β = .43، p = .040)، وساعات التدريب السريري في المستشفيات، التي أظهرت أثرًا وقائيًا (β = −.47، p = .008). ولم تتنبّأ عوامل المتطلبات والتحكّم والدعم بنتائج الصحة النفسية بشكل مستقل عند ضبط درجات القياس الأول والخبرات السريرية.\n\nالاستنتاج: تُظهر النتائج تراجعًا تدريجيًا في الصحة النفسية خلال دراسة الخدمات الطبية الطارئة، مع زيادات ذات دلالة إحصائية في الاكتئاب وتراجع الانخراط. وكانت الصحة النفسية للطلاب عند القياس الأول مؤشرًا قويًا على مستوى عافيتهم بعد ستة أشهر، مما يبرز الحاجة إلى التعرّف المبكر على الطلاب المعرّضين للخطر. وبناءً على ذلك، يمكن للجامعات النظر في إجراء تقييمات دورية للعافية النفسية، وإعادة تنظيم التدريب السريري لتحقيق التوازن بين اكتساب الخبرة وعبء العمل، ووضع أنظمة دعم تتناسب مع احتياجات الطلاب. وقد تساعد هذه التغييرات على الحدّ من الاحتراق النفسي والاكتئاب، بما يعزّز استمرار الطلاب في الدراسة وتطوّرهم المهني وجودة رعاية المرضى. ويُعدّ دعم الطلاب الذين يواجهون صعوبات في وقت مبكر استثمارًا مهمًا في مستقبل الكوادر العاملة في الخدمات الطبية الطارئة.",
+    "authors": [
+      "Adnan Atiah Alzahrani",
+      "Chris Keyworth",
+      "Naif Alqurashi",
+      "Rayan Alkhelaifi",
+      "Omar A. Alzahrani",
+      "Caitlin Wilson",
+      "Judith Johnson"
+    ],
+    "journal": "PLOS One",
+    "journal_ar": "بلوس وان",
+    "volume": "21",
+    "issue": "12",
+    "issue_ar": "ديسمبر 2026",
+    "issue_en": "December 2026",
+    "pages": "e0364354",
+    "published": "2026-12-18",
+    "license": "CC BY 4.0",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "copyright": "© 2026 Alzahrani et al. This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+    "source_urls": [
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364354",
+      "https://pubmed.ncbi.nlm.nih.gov/43210763/"
+    ],
+    "added": "2026-12-24"
   }
 ]

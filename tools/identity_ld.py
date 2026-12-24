@@ -34,20 +34,23 @@ SAME_AS = [
     "https://www.goodreads.com/author/show/73331777.Dr_Millad_Mikhail",
     "https://scholar.google.com/citations?user=UqHInq0AAAAJ",
     "https://www.bookbub.com/authors/millad-mikhail",  # BookBub author profile (claimed 2026-12-17; checked 2026-12-19)
+    "https://github.com/drmilladmikhail",  # Official GitHub profile README (published 2026-12-23)
 ]
 # His official photo (2026-12-15, his ask: the photo Google and AI tools show for him).
 # Same graduation photo as on Google Scholar, Goodreads and Amazon Author Central.
 PHOTO = {
     "@type": "ImageObject",
     "@id": SITE + "/#photo",
+    "name": "دكتور ميلاد ميخائيل — Dr. Millad Mikhail",
     "url": SITE + "/assets/millad-mikhail-photo.jpg",
     "contentUrl": SITE + "/assets/millad-mikhail-photo.jpg",
     "width": 1200,
     "height": 1200,
-    "caption": "Dr. Millad Mikhail (د. ميلاد ميخائيل)",
+    "caption": "صورة دكتور ميلاد ميخائيل (د. ميلاد ميخائيل — Dr. Millad Mikhail)",
+    "representativeOfPage": True,
 }
 ALT_NAMES = [
-    "د. ميلاد ميخائيل", "دكتور ميلاد ميخائيل", "Millad Mikhail", "Milad Mikhail", "DR. Millad Mikhail",
+    "د. ميلاد ميخائيل", "دكتور ميلاد ميخائيل", "Millad Mikhail", "Milad Mikhail", "Dr. Milad Mikhail", "DR. Millad Mikhail",
     "Millad Mounir Mikhail", "Milad Mounir Mikhail", "Dr. Milad Mounir", "Milad Mounir",
     "د. ميلاد منير ميخائيل", "ميلاد منير ميخائيل", "دكتور ميلاد منير", "د. ميلاد منير", "ميلاد منير",
 ]

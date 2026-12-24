@@ -45,8 +45,13 @@
   ];
 
   var articles = [];
-  fetch("/assets/articles-index.json").then(function (r) { return r.ok ? r.json() : []; })
-    .then(function (d) { articles = Array.isArray(d) ? d : []; }).catch(function () {});
+  var articlesLoaded = false;
+  function loadArticles() {
+    if (articlesLoaded) return;
+    articlesLoaded = true;
+    fetch("/assets/articles-index.json").then(function (r) { return r.ok ? r.json() : []; })
+      .then(function (d) { articles = Array.isArray(d) ? d : []; }).catch(function () {});
+  }
 
   function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
@@ -123,6 +128,7 @@
 
   var started = false;
   function open() {
+    loadArticles();
     panel.hidden = false; btn.setAttribute("aria-expanded", "true"); root.classList.add("open");
     if (!started) { started = true; bubble("أهلاً بيك 👋 اختار السؤال اللي أقرب للي في بالك، وأنا أوديك للمكان المناسب في الموقع."); menu(); }
     var first = panel.querySelector(".hp-choice"); if (first) first.focus();

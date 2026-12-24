@@ -186,53 +186,65 @@
     run();
   });
 
-  /* ---------- 2. tilting / pressing cards ---------- */
-  var SEL = '[data-d3="card"], .card > a, .concern-card, .weekly, .test-card, .vcard, .g-card, .platform-card, .story-card, ' +
-            '.ws-card, .path-card, .xt-card, .fw-card, .c-card, .myth-card';
-  var cards = Array.prototype.filter.call(document.querySelectorAll(SEL), function (el) {
-    if (el.matches('.df-station, .meta, .df-urgent') || el.closest('.h3d-stage')) return false;
-    if (el.matches('a, button, [data-d3="card"]')) return true;
-    /* only small link cards: big panels, forms and step lists stay flat */
-    if (el.querySelector('input, textarea, select, details, ol, form')) return false;
-    if (el.getBoundingClientRect().height > 460) return false;
-    return !!el.querySelector('a, button');
-  });
-  cards.forEach(function (el) {
-    el.classList.add('d3-tilt');
-    var raf = 0, next = '';
-    var set = function (t) { next = t; if (!raf) raf = requestAnimationFrame(function () { raf = 0; el.style.transform = next; }); };
-    var reset = function () { el.classList.remove('d3-active'); set(''); };
-    el.addEventListener('pointermove', function (e) {
-      if (e.pointerType !== 'mouse' && e.pointerType !== 'pen') return;
-      var r = el.getBoundingClientRect();
-      if (r.width > 760) return;
-      var px = (e.clientX - r.left) / r.width - 0.5, py = (e.clientY - r.top) / r.height - 0.5;
-      var max = r.width > 420 ? 4 : 7;
-      el.classList.add('d3-active');
-      set('perspective(900px) rotateX(' + (-py * max).toFixed(2) + 'deg) rotateY(' + (px * max).toFixed(2) + 'deg) translateZ(14px)');
+  /* ---------- 2 & 3. tilting / pressing cards + unfold on scroll ---------- */
+  /* Run after load/idle and batch all DOM reads before writes to avoid forced reflows (TBT). */
+  whenIdle(function () {
+    var SEL = '[data-d3="card"], .card > a, .concern-card, .weekly, .test-card, .vcard, .g-card, .platform-card, .story-card, ' +
+              '.ws-card, .path-card, .xt-card, .fw-card, .c-card, .myth-card';
+    var candidates = Array.prototype.slice.call(document.querySelectorAll(SEL));
+    var cards = candidates.filter(function (el) {
+      if (el.matches('.df-station, .meta, .df-urgent') || el.closest('.h3d-stage')) return false;
+      if (el.matches('a, button, [data-d3="card"]')) return true;
+      /* only small link cards: big panels, forms and step lists stay flat */
+      if (el.querySelector('input, textarea, select, details, ol, form')) return false;
+      if (el.getBoundingClientRect().height > 460) return false;
+      return !!el.querySelector('a, button');
     });
-    el.addEventListener('pointerleave', reset);
-    el.addEventListener('pointerdown', function (e) {
-      if (e.pointerType === 'touch') set('perspective(900px) translateZ(-10px) scale(.985)');
-    });
-    ['pointerup', 'pointercancel'].forEach(function (t) {
-      el.addEventListener(t, function (e) { if (e.pointerType === 'touch') reset(); });
-    });
-  });
 
-  /* ---------- 3. unfold on scroll ---------- */
-  if (!('IntersectionObserver' in window)) return;
-  var fold = window.innerHeight;
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (en) {
-      if (en.isIntersecting) { en.target.classList.add('d3-in'); io.unobserve(en.target); }
+    /* Batch all below-the-fold measurements BEFORE any classList mutations */
+    var fold = window.innerHeight;
+    var belowFold = [];
+    if ('IntersectionObserver' in window) {
+      cards.forEach(function (el) {
+        var unit = el.parentElement && el.parentElement.tagName === 'LI' ? el.parentElement : el;
+        if (unit.getBoundingClientRect().top >= fold) belowFold.push(unit);
+      });
+    }
+
+    cards.forEach(function (el) {
+      el.classList.add('d3-tilt');
+      var raf = 0, next = '';
+      var set = function (t) { next = t; if (!raf) raf = requestAnimationFrame(function () { raf = 0; el.style.transform = next; }); };
+      var reset = function () { el.classList.remove('d3-active'); set(''); };
+      el.addEventListener('pointermove', function (e) {
+        if (e.pointerType !== 'mouse' && e.pointerType !== 'pen') return;
+        var r = el.getBoundingClientRect();
+        if (r.width > 760) return;
+        var px = (e.clientX - r.left) / r.width - 0.5, py = (e.clientY - r.top) / r.height - 0.5;
+        var max = r.width > 420 ? 4 : 7;
+        el.classList.add('d3-active');
+        set('perspective(900px) rotateX(' + (-py * max).toFixed(2) + 'deg) rotateY(' + (px * max).toFixed(2) + 'deg) translateZ(14px)');
+      });
+      el.addEventListener('pointerleave', reset);
+      el.addEventListener('pointerdown', function (e) {
+        if (e.pointerType === 'touch') set('perspective(900px) translateZ(-10px) scale(.985)');
+      });
+      ['pointerup', 'pointercancel'].forEach(function (t) {
+        el.addEventListener(t, function (e) { if (e.pointerType === 'touch') reset(); });
+      });
     });
-  }, { rootMargin: '0px 0px -8% 0px' });
-  cards.forEach(function (el) {
-    var unit = el.parentElement && el.parentElement.tagName === 'LI' ? el.parentElement : el;
-    if (unit.getBoundingClientRect().top < fold) return;
-    if (unit.parentElement) unit.parentElement.classList.add('d3-stage');
-    unit.classList.add('d3-reveal');
-    io.observe(unit);
+
+    if (belowFold.length) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) { en.target.classList.add('d3-in'); io.unobserve(en.target); }
+        });
+      }, { rootMargin: '0px 0px -8% 0px' });
+      belowFold.forEach(function (unit) {
+        if (unit.parentElement) unit.parentElement.classList.add('d3-stage');
+        unit.classList.add('d3-reveal');
+        io.observe(unit);
+      });
+    }
   });
 })();

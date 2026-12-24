@@ -47,7 +47,7 @@ SESSION_3D = '''<figure class="sessions-visual s3d" data-d3="card">
 
 
 OWNER_CARD = '''<article class="tl-card">
-        <a class="tl-head" href="/therapists/millad-mikhail/"><img class="tl-photo" src="/assets/millad.jpg" alt="" width="72" height="72" loading="lazy"><span class="tl-id"><b class="tl-name">د. ميلاد ميخائيل</b><span class="tl-title">استشاري العلاج النفسي والأسري</span></span></a>
+        <a class="tl-head" href="/therapists/millad-mikhail/"><picture><source srcset="/assets/millad-mikhail-photo.webp" type="image/webp"><img class="tl-photo" src="/assets/millad-mikhail-photo.jpg" alt="صورة دكتور ميلاد ميخائيل" width="72" height="72" loading="lazy" decoding="async"></picture><span class="tl-id"><b class="tl-name">د. ميلاد ميخائيل</b><span class="tl-title">استشاري العلاج النفسي والأسري</span></span></a>
         <ul class="tl-tags"><li>العلاقات والتعلّق</li><li>القلق والضغوط</li><li>الفراغ وفقدان المعنى</li><li>تقدير الذات</li></ul>
         <p class="tl-price"><span>الجلسة</span><b>ساعة كاملة · 1000 جنيه مصري</b></p>
         <div class="tl-actions"><a class="tl-btn tl-primary" href="{book}" target="_blank" rel="noopener">تواصل على واتساب</a><a class="tl-btn" href="/therapists/millad-mikhail/">البروفايل</a></div>
