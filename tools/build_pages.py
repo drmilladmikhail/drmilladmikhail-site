@@ -172,8 +172,8 @@ CALM_BOOK_CHAPTERS = [
     ("خطة 30 يوم", "خطة 30 يوم للهدوء", "تمرين صغير كل يوم لمدة 4 أسابيع، وجدول تتابع بيه نفسك."),
     ("الخاتمة", "مش مطلوب تكون هادي طول الوقت", ""),
 ]
-# Direct Kindle link not known yet (book went live Dec 24); the author page lists it meanwhile.
-CALM_BOOK_ASIN = ""
+# Kindle edition (link from Millad, Dec 24 2026).
+CALM_BOOK_ASIN = "B0HXLGDNZ4"
 CALM_BOOK_BUY = f"https://www.amazon.com/dp/{CALM_BOOK_ASIN}" if CALM_BOOK_ASIN else "https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN"
 CALM_BOOK_GALLERY = [("ch1-alarm", "إنفوجرافيك من الفصل الأول: الإنذار ولا الخطر؟"),
                      ("ch4-long-exhale", "إنفوجرافيك من الفصل الرابع: تمرين الزفير الطويل في 4 خطوات"),
