@@ -130,7 +130,7 @@ GPRECONNECT_RE = re.compile(r'<link rel="preconnect" href="https://fonts\.(?:goo
 FONT_PRELOAD = {
     "ar": ("ibm-plex-sans-arabic-arabic-400-normal.woff2", "noto-naskh-arabic-arabic-700-normal.woff2"),
     "en": ("ibm-plex-sans-latin-400-normal.woff2", "newsreader-latin-opsz-normal.woff2"),
-    "home": ("amiri-arabic-700-normal.woff2", "ibm-plex-sans-arabic-arabic-400-normal.woff2", "ibm-plex-sans-arabic-arabic-600-normal.woff2", "noto-naskh-arabic-arabic-700-normal.woff2"),
+    "home": ("amiri-arabic-700-normal.woff2", "ibm-plex-sans-arabic-arabic-400-normal.woff2"),
 }
 
 
