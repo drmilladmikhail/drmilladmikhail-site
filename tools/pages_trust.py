@@ -54,6 +54,55 @@ OWNER_CARD = '''<article class="tl-card">
       </article>'''
 
 
+def _therapist_cards(ba, book):
+    """Static fallback cards for every published therapist (site owner first), so Googlebot
+    discovers every published /therapists/<slug>/ page without waiting for Supabase JS."""
+    from pathlib import Path
+    import re
+    esc = ba.esc
+    cards = [OWNER_CARD.format(book=book)]
+    tdir = Path(__file__).resolve().parents[1] / "content" / "therapists"
+    if not tdir.is_dir():
+        return "\n".join(cards)
+    for jf in sorted(tdir.glob("*.json")):
+        if jf.stem == "millad-mikhail":
+            continue
+        try:
+            t = json.loads(jf.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        if t.get("preview"):
+            continue
+        slug = t.get("slug") or jf.stem
+        name = t.get("name") or ""
+        title = t.get("title") or "معالج نفسي"
+        profile = f"/therapists/{slug}/"
+        initial = (re.sub(r"^(?:د\.?\s*|دكتور(?:ة)?\s*|أ\.?\s*)", "", name).strip()[:1] or "م")
+        tags = "".join(f"<li>{esc(s)}</li>" for s in (t.get("specialties") or [])[:4] if s)
+        tags_html = f'<ul class="tl-tags">{tags}</ul>' if tags else ""
+        priced = [s for s in (t.get("sessions") or []) if isinstance(s, dict) and s.get("price")]
+        price_html = ""
+        if priced:
+            p0 = priced[0]
+            lbl = (f"{p0['length']} · " if p0.get("length") else "") + str(p0["price"])
+            price_html = f'<p class="tl-price"><span>الجلسة</span><b>{esc(lbl)}</b></p>'
+        wa_num = re.sub(r"[^0-9]", "", str(t.get("contact_whatsapp") or ""))
+        wa_btn = ""
+        if wa_num:
+            msg = f"أهلًا {name}، أنا جاي من الموقع وعايز أحجز جلسة نفسية أونلاين. أنا مقيم في: "
+            wa_btn = f'<a class="tl-btn tl-primary" href="https://wa.me/{wa_num}?text={quote(msg)}" target="_blank" rel="noopener">تواصل على واتساب</a>'
+        cards.append(
+            f'<article class="tl-card">\n'
+            f'        <a class="tl-head" href="{profile}"><span class="tl-photo tl-initial" aria-hidden="true">{esc(initial)}</span>'
+            f'<span class="tl-id"><b class="tl-name">{esc(name)}</b><span class="tl-title">{esc(title)}</span></span></a>\n'
+            f'        {tags_html}\n'
+            f'        {price_html}\n'
+            f'        <div class="tl-actions">{wa_btn}<a class="tl-btn" href="{profile}">البروفايل</a></div>\n'
+            f'      </article>'
+        )
+    return "\n      ".join(cards)
+
+
 def sessions_page(ba, page, write, SITE):
     book = wa("أهلًا د. ميلاد، أنا جاي من الموقع وعايز أحجز جلسة نفسية أونلاين. أنا مقيم في: ")
     faq = [
@@ -109,7 +158,7 @@ def sessions_page(ba, page, write, SITE):
       <h2 class="sec-h" id="choose">اختار المعالج</h2>
       <p class="tl-intro">كل المعالجين هنا متراجعة بياناتهم. اختار الأقرب للي انت محتاجه، وتواصل معاه مباشرة على واتساب.</p>
       <link rel="stylesheet" href="/therapists/list.css">
-      <div id="tp-list" class="tl-grid" aria-live="polite">{OWNER_CARD.format(book=book)}</div>
+      <div id="tp-list" class="tl-grid" aria-live="polite">{_therapist_cards(ba, book)}</div>
 
       <h2 class="sec-h">الحجز بيمشي إزاي؟</h2>
       <ol class="how">

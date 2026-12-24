@@ -102,27 +102,50 @@ def ensure_robots_meta(t, rel_dir):
 
 
 def ensure_social(t):
-    """Open Graph + Twitter card for pages that were built without them."""
-    head = t.split("</head>", 1)[0]
-    if "</head>" not in t or ("og:title" in head and "twitter:card" in head):
+    """Open Graph + Twitter card for pages that were built without them, plus image dimensions."""
+    if "</head>" not in t:
         return t
-    import html as _h
+    head, rest = t.split("</head>", 1)
     title = re.search(r"<title>([^<]*)</title>", head)
     desc = re.search(r'<meta name="description" content="([^"]*)"', head)
     canon = re.search(r'<link rel="canonical" href="([^"]+)"[^>]*>', head)
-    if not (title and canon):
-        return t
-    tt, dd, uu = title.group(1), (desc.group(1) if desc else ""), canon.group(1)
+    lang_en = 'lang="en"' in head[:400]
+    tt = title.group(1) if title else ""
+    dd = desc.group(1) if desc else ""
+    uu = canon.group(1) if canon else ""
     img = "https://drmilladmikhail.com/assets/og/home.jpg"
-    tags = []
-    if "og:title" not in head:
-        tags += [f'<meta property="og:type" content="website">', f'<meta property="og:url" content="{uu}">',
-                 f'<meta property="og:title" content="{tt}">', f'<meta property="og:description" content="{dd}">',
-                 f'<meta property="og:image" content="{img}">']
-    if "twitter:card" not in head:
-        tags += ['<meta name="twitter:card" content="summary_large_image">', f'<meta name="twitter:title" content="{tt}">',
-                 f'<meta name="twitter:description" content="{dd}">', f'<meta name="twitter:image" content="{img}">']
-    return t.replace(canon.group(0), canon.group(0) + "\n" + "\n".join(tags), 1)
+    site_name = "Dr. Millad Mikhail" if lang_en else "د. ميلاد ميخائيل"
+    locale = "en_US" if lang_en else "ar_EG"
+    if canon and ("og:title" not in head or "twitter:card" not in head):
+        tags = []
+        if "og:title" not in head:
+            tags += [f'<meta property="og:site_name" content="{site_name}">',
+                     f'<meta property="og:locale" content="{locale}">',
+                     '<meta property="og:type" content="website">', f'<meta property="og:url" content="{uu}">',
+                     f'<meta property="og:title" content="{tt}">', f'<meta property="og:description" content="{dd}">',
+                     f'<meta property="og:image" content="{img}">',
+                     '<meta property="og:image:width" content="1200">',
+                     '<meta property="og:image:height" content="630">',
+                     f'<meta property="og:image:alt" content="{tt}">']
+        if "twitter:card" not in head:
+            tags += ['<meta name="twitter:card" content="summary_large_image">', f'<meta name="twitter:title" content="{tt}">',
+                     f'<meta name="twitter:description" content="{dd}">', f'<meta name="twitter:image" content="{img}">']
+        head = head.replace(canon.group(0), canon.group(0) + "\n" + "\n".join(tags), 1)
+    # Ensure pages that already had og:image also declare dimensions & site metadata for first-share previews.
+    og_img = re.search(r'<meta property="og:image" content="([^"]+)"[^>]*>', head)
+    if og_img and 'property="og:image:width"' not in head:
+        og_url = og_img.group(1)
+        w, h = ("1000", "667") if "/assets/book/" in og_url else ("1200", "630")
+        extra = [f'<meta property="og:image:width" content="{w}">',
+                 f'<meta property="og:image:height" content="{h}">']
+        if 'property="og:image:alt"' not in head and tt:
+            extra.append(f'<meta property="og:image:alt" content="{tt}">')
+        if 'property="og:site_name"' not in head:
+            extra.append(f'<meta property="og:site_name" content="{site_name}">')
+        if 'property="og:locale"' not in head:
+            extra.append(f'<meta property="og:locale" content="{locale}">')
+        head = head.replace(og_img.group(0), og_img.group(0) + "\n" + "\n".join(extra), 1)
+    return head + "</head>" + rest
 
 
 GFONT_RE = re.compile(r'<link\b(?=[^>]*href="https://fonts\.googleapis\.com/css2[^"]*")[^>]*>\n?')
@@ -155,19 +178,57 @@ def self_host_fonts(t):
     return t.replace("</head>", tags + "\n</head>", 1)
 
 
+SYNC_D3_RE = re.compile(r'class="[^"]*\b(?:s3d|price-card|ses-pills|bf-cover|book-cover)\b')
+D3_LINK_RE = re.compile(r'<link rel="stylesheet" href="/assets/depth3d\.css(?:\?v=[0-9a-f]+)?">')
+D3_SCRIPT_RE = re.compile(r'<script src="/assets/depth3d\.js(?:\?v=[0-9a-f]+)?"(?: data-css="/assets/depth3d\.css(?:\?v=[0-9a-f]+)?")? defer></script>')
+NAV_CSS_RE = re.compile(r'<link rel="stylesheet" id="nav-layout-fix" href="/assets/nav-layout\.css(?:\?v=[0-9a-f]+)?">\n?')
+
+
 def inject_depth3d(t):
-    """Add the light 3D layer (assets/depth3d.css + depth3d.js) to pages that use site.css."""
+    """Add the light 3D layer (assets/depth3d.css + depth3d.js) to pages that use site.css.
+    Pages without above-the-fold 3D blocks load depth3d.css non-blockingly via depth3d.js
+    so mobile FCP/LCP are never blocked by decorative CSS."""
     if "/assets/site.css" not in t or "</body>" not in t:
         return t
-    if "/assets/depth3d.css" not in t:
-        t = re.sub(r'(<link rel="stylesheet" href="/assets/site\.css[^"]*">)',
-                   lambda m: m.group(1) + '<link rel="stylesheet" href="/assets/depth3d.css">', t, count=1)
-    if 'id="nav-layout-fix"' not in t and 'lang="ar"' in t[:400] and "</head>" in t:
-        # Arabic header layout as a real stylesheet, so the header has its final size on first paint (no CLS).
-        t = t.replace("</head>", '<link rel="stylesheet" id="nav-layout-fix" href="/assets/nav-layout.css">\n</head>', 1)
-    if "/assets/depth3d.js" not in t:
-        i = t.rfind("</body>")
-        t = t[:i] + '<script src="/assets/depth3d.js" defer></script>\n' + t[i:]
+    # Keep synchronous depth3d.css only on pages with visible 3D session/book widgets (not homepage, where they sit far below the fold).
+    needs_sync = bool(SYNC_D3_RE.search(t)) and "clarity-hero" not in t
+    if needs_sync:
+        if not D3_LINK_RE.search(t):
+            t = re.sub(r'(<link rel="stylesheet" href="/assets/site\.css[^"]*">)',
+                       lambda m: m.group(1) + '<link rel="stylesheet" href="/assets/depth3d.css">', t, count=1)
+        if not D3_SCRIPT_RE.search(t):
+            i = t.rfind("</body>")
+            t = t[:i] + '<script src="/assets/depth3d.js" defer></script>\n' + t[i:]
+        else:
+            t = D3_SCRIPT_RE.sub(lambda m: re.sub(r' data-css="[^"]*"', '', m.group(0)), t, count=1)
+    else:
+        t = D3_LINK_RE.sub("", t)
+        if not D3_SCRIPT_RE.search(t):
+            i = t.rfind("</body>")
+            t = t[:i] + '<script src="/assets/depth3d.js" data-css="/assets/depth3d.css" defer></script>\n' + t[i:]
+        else:
+            def _ensure_data_css(m):
+                s = m.group(0)
+                return s if 'data-css=' in s else s.replace(' defer></script>', ' data-css="/assets/depth3d.css" defer></script>')
+            t = D3_SCRIPT_RE.sub(_ensure_data_css, t, count=1)
+    if 'lang="ar"' in t[:400] and "</head>" in t:
+        # Arabic header layout as a real stylesheet placed early in <head> (ahead of JSON-LD) so it loads on first packet with no CLS.
+        existing_nav = NAV_CSS_RE.search(t)
+        nav_tag = existing_nav.group(0).strip() if existing_nav else '<link rel="stylesheet" id="nav-layout-fix" href="/assets/nav-layout.css">'
+        anchor = (re.search(r'<link rel="stylesheet" href="/assets/home-clarity\.css(?:\?v=[0-9a-f]+)?">', t)
+                  or re.search(r'<link rel="stylesheet" href="/assets/depth3d\.css(?:\?v=[0-9a-f]+)?">', t)
+                  or re.search(r'<link rel="stylesheet" href="/assets/site\.css(?:\?v=[0-9a-f]+)?">', t))
+        if anchor:
+            if existing_nav and existing_nav.start() != anchor.end() + 1:
+                t = t[:existing_nav.start()] + t[existing_nav.end():]
+                anchor = (re.search(r'<link rel="stylesheet" href="/assets/home-clarity\.css(?:\?v=[0-9a-f]+)?">', t)
+                          or re.search(r'<link rel="stylesheet" href="/assets/depth3d\.css(?:\?v=[0-9a-f]+)?">', t)
+                          or re.search(r'<link rel="stylesheet" href="/assets/site\.css(?:\?v=[0-9a-f]+)?">', t))
+                t = t[:anchor.end()] + "\n" + nav_tag + t[anchor.end():]
+            elif not existing_nav:
+                t = t[:anchor.end()] + "\n" + nav_tag + t[anchor.end():]
+        elif not existing_nav:
+            t = t.replace("</head>", nav_tag + "\n</head>", 1)
     return t
 
 
