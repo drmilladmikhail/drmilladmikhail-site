@@ -1,8 +1,75 @@
 {
   "version": 1,
   "articles": {
-    "people-pleasing-saying-no": {"id":"FhLUYskt4MY","channelId":"UCTR2Y82KQ3743gUk6GgsIgA","title":"إرضاء الناس وقول لأ","seconds":56,"notBefore":"2026-12-18T22:27:11Z","verifiedAt":"2026-12-19T08:10:11Z","privacyStatus":"public","embeddable":true},
-    "perfectionism-never-good-enough": {"id":"B_1giAqecRQ","channelId":"UCTR2Y82KQ3743gUk6GgsIgA","title":"المثالية: ليه مفيش حاجة كفاية؟","seconds":72,"notBefore":"2026-12-18T22:26:25Z","verifiedAt":"2026-12-19T08:10:11Z","privacyStatus":"public","embeddable":true},
-    "overthinking-before-sleep": {"id":"Kj0aOKhQUnY","channelId":"UCTR2Y82KQ3743gUk6GgsIgA","title":"التفكير قبل النوم","seconds":59,"notBefore":"2026-12-19T18:00:00Z","verifiedAt":"2026-12-19T18:24:58Z","privacyStatus":"public","embeddable":true}
+    "people-pleasing-saying-no": {
+      "id": "FhLUYskt4MY",
+      "channelId": "UCTR2Y82KQ3743gUk6GgsIgA",
+      "title": "إرضاء الناس وقول لأ",
+      "seconds": 56,
+      "notBefore": "2026-12-18T22:27:11Z",
+      "verifiedAt": "2026-12-19T08:10:11Z",
+      "privacyStatus": "public",
+      "embeddable": true
+    },
+    "perfectionism-never-good-enough": {
+      "id": "B_1giAqecRQ",
+      "channelId": "UCTR2Y82KQ3743gUk6GgsIgA",
+      "title": "المثالية: ليه مفيش حاجة كفاية؟",
+      "seconds": 72,
+      "notBefore": "2026-12-18T22:26:25Z",
+      "verifiedAt": "2026-12-19T08:10:11Z",
+      "privacyStatus": "public",
+      "embeddable": true
+    },
+    "overthinking-before-sleep": {
+      "id": "Kj0aOKhQUnY",
+      "channelId": "UCTR2Y82KQ3743gUk6GgsIgA",
+      "title": "التفكير قبل النوم",
+      "seconds": 59,
+      "notBefore": "2026-12-19T18:00:00Z",
+      "verifiedAt": "2026-12-19T18:24:58Z",
+      "privacyStatus": "public",
+      "embeddable": true
+    },
+    "comparing-yourself-to-others": {
+      "id": "pTgQ2dzRXTU",
+      "channelId": "UCTR2Y82KQ3743gUk6GgsIgA",
+      "title": "مقارنة نفسك بالناس",
+      "seconds": 59,
+      "notBefore": "2026-12-21T18:00:25Z",
+      "verifiedAt": "2026-12-24T22:25:07Z",
+      "privacyStatus": "public",
+      "embeddable": true
+    },
+    "family-interference-marriage": {
+      "id": "CWTh1MhjV98",
+      "channelId": "UCTR2Y82KQ3743gUk6GgsIgA",
+      "title": "تدخل الأهل في الجواز",
+      "seconds": 47,
+      "notBefore": "2026-12-22T18:00:35Z",
+      "verifiedAt": "2026-12-24T22:25:07Z",
+      "privacyStatus": "public",
+      "embeddable": true
+    },
+    "sadness-vs-depression": {
+      "id": "14OjSbn30PQ",
+      "channelId": "UCTR2Y82KQ3743gUk6GgsIgA",
+      "title": "الحزن ولا الاكتئاب؟",
+      "seconds": 51,
+      "notBefore": "2026-12-23T18:00:30Z",
+      "verifiedAt": "2026-12-24T22:25:07Z",
+      "privacyStatus": "public",
+      "embeddable": true
+    },
+    "yelling-at-kids-regret": {
+      "id": "yMeTHwOX6lQ",
+      "channelId": "UCTR2Y82KQ3743gUk6GgsIgA",
+      "title": "بعد ما تزعق لابنك",
+      "seconds": 66,
+      "notBefore": "2026-12-24T18:00:07Z",
+      "verifiedAt": "2026-12-24T22:25:07Z",
+      "privacyStatus": "public",
+      "embeddable": true
+    }
   }
 }
