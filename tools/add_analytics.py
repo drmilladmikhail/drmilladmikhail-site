@@ -95,9 +95,10 @@ def ensure_llms_link(t, rel_dir):
 
 
 def ensure_robots_meta(t, rel_dir):
-    if rel_dir in PRIVATE_PAGES and 'name="robots"' not in t:
-        t = re.sub(r'(<meta name="viewport"[^>]*>)', r'\1\n<meta name="robots" content="noindex, follow">', t, count=1)
-    return t
+    if 'name="robots"' in t:
+        return t
+    content = "noindex, follow" if rel_dir in PRIVATE_PAGES else "index, follow, max-image-preview:large"
+    return re.sub(r'(<meta name="viewport"[^>]*>)', rf'\1\n<meta name="robots" content="{content}">', t, count=1)
 
 
 def ensure_social(t):

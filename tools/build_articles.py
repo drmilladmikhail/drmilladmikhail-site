@@ -319,7 +319,7 @@ def article_page(a, prev_items, en_slugs=frozenset()):
         <p>مش لازم تشيله لوحدك. فيه <a href="/sessions/">جلسات نفسية أونلاين لأهلنا في مصر والوطن العربي</a>، ساعة فيديو أو صوت، والحجز برسالة واتساب.</p>
       </aside>
       <div class="author-box">
-        <img src="/assets/millad.jpg" width="96" height="96" alt="د. ميلاد ميخائيل" loading="lazy">
+        <picture><source srcset="/assets/millad-mikhail-photo.webp" type="image/webp"><img src="/assets/millad-mikhail-photo.jpg" width="96" height="96" alt="صورة دكتور ميلاد ميخائيل (د. ميلاد ميخائيل — Dr. Millad Mikhail)" loading="lazy" decoding="async"></picture>
         <p><strong><a href="/about/" rel="author">د. ميلاد ميخائيل</a></strong><br>حاصل على الدكتوراه في الصحة النفسية من جامعة قناة السويس، وعضو الجمعية الأمريكية لعلم النفس (APA).<br><a href="/about/">السيرة المهنية</a> · <a href="/about/qualifications/">المؤهلات</a> · <a href="/about/publications/">الأبحاث</a> · <a href="/book/">كتاب «ليه بنحب اللي بيوجعنا؟»</a></p>
       </div>
       {share_block(url, a["title"])}
@@ -672,6 +672,7 @@ def llms_txt(items):
         "- Master's in Education (Mental Health), Suez Canal University, 2018. Specialized Diploma in Counseling and Clinical Psychology, Tanta University, 2021.",
         "- Credentials evaluated by World Education Services (WES). Visiting graduate student, JFK School of Psychology, National University (USA).",
         "- ORCID: 0009-0002-9254-367X",
+        "- Official portrait photo: https://drmilladmikhail.com/assets/millad-mikhail-photo.jpg",
         "- Topics: attachment styles, relationships, anxiety, depression, burnout, grief, logotherapy (meaning in life), psychological immunity, self-esteem, parenting.",
         "",
         "## About & Interactive Tools",

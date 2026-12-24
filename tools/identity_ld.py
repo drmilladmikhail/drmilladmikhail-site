@@ -41,11 +41,13 @@ SAME_AS = [
 PHOTO = {
     "@type": "ImageObject",
     "@id": SITE + "/#photo",
+    "name": "دكتور ميلاد ميخائيل — Dr. Millad Mikhail",
     "url": SITE + "/assets/millad-mikhail-photo.jpg",
     "contentUrl": SITE + "/assets/millad-mikhail-photo.jpg",
     "width": 1200,
     "height": 1200,
-    "caption": "Dr. Millad Mikhail (د. ميلاد ميخائيل)",
+    "caption": "صورة دكتور ميلاد ميخائيل (د. ميلاد ميخائيل — Dr. Millad Mikhail)",
+    "representativeOfPage": True,
 }
 ALT_NAMES = [
     "د. ميلاد ميخائيل", "دكتور ميلاد ميخائيل", "Millad Mikhail", "Milad Mikhail", "Dr. Milad Mikhail", "DR. Millad Mikhail",
