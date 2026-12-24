@@ -4,6 +4,7 @@
   start/index.html    «ابدأ من هنا» — a guide to everything free on the site
   book/index.html     «الكتب» — a calm library page for both books (not a sales page)
   battery/index.html  «بطاريتي 1%» — coming-soon page for the next book
+  science-of-calm/index.html  «علم الهدوء» — book page with its chapters
 
 Run:  python3 tools/build_pages.py   (build_articles.py also calls it)
 Lists (latest articles, tests, video topics) are read from the site's data files,
@@ -158,6 +159,25 @@ BATTERY_CHAPTERS = [
     ("الفصل التامن", "خطة الطوارئ: لما البطارية تفضى تاني", "علامات الإنذار بتاعتك، وخطة ترجعلها في أي وقت."),
     ("الخاتمة", "عهد مع نفسي", ""),
 ]
+# «علم الهدوء» (Kindle, Dec 24 2026). Chapter titles as in the book's manuscript.
+CALM_BOOK_CHAPTERS = [
+    ("الفصل الأول", "عقلك جهاز إنذار بيشتغل زيادة عن اللزوم", "الفرق بين الخطر الحقيقي والإحساس بالخطر."),
+    ("الفصل التاني", "الفكرة اللي بتتكرر في دماغك", "إزاي تمسك الفكرة اللي بتلف بيك وفخاخ التفكير، وتلاقي تفسير أعدل."),
+    ("الفصل التالت", "المشاعر مش عدوّك", "المشاعر رسايل، وتسميتها بتهدّيها."),
+    ("الفصل الرابع", "جسمك بيقول الحاجة اللي عقلك مش بيقولها", "تهدّي جسمك بالزفير الطويل وتفهم إشاراته."),
+    ("الفصل الخامس", "الزحمة الخارجية وأثرها على الداخل", "تقلل زحمة الموبايل والمعلومات وتدّي دماغك فرصة يهدى."),
+    ("الفصل السادس", "الحدود وقول «لأ» من غير ذنب", "تقول «لأ» بهدوء وتحط حدودك."),
+    ("الفصل السابع", "اللطف مع النفس", "تكلم نفسك بلطف بدل القسوة."),
+    ("الفصل التامن", "الهدوء كعادة يومية", "روتين صغير للصبح وجوه اليوم وآخره."),
+    ("خطة 30 يوم", "خطة 30 يوم للهدوء", "تمرين صغير كل يوم لمدة 4 أسابيع، وجدول تتابع بيه نفسك."),
+    ("الخاتمة", "مش مطلوب تكون هادي طول الوقت", ""),
+]
+# Direct Kindle link not known yet (book went live Dec 24); the author page lists it meanwhile.
+CALM_BOOK_ASIN = ""
+CALM_BOOK_BUY = f"https://www.amazon.com/dp/{CALM_BOOK_ASIN}" if CALM_BOOK_ASIN else "https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN"
+CALM_BOOK_GALLERY = [("ch1-alarm", "إنفوجرافيك من الفصل الأول: الإنذار ولا الخطر؟"),
+                     ("ch4-long-exhale", "إنفوجرافيك من الفصل الرابع: تمرين الزفير الطويل في 4 خطوات"),
+                     ("ch7-self-compassion", "إنفوجرافيك من الفصل السابع: اللطف مع النفس")]
 
 
 def chapters_html(chapters):
@@ -238,6 +258,24 @@ def book_page():
       </article>
       <h3 class="sec-h">جوه الكتاب</h3>
       <ol class="chapters">{chapters_html(BATTERY_CHAPTERS)}</ol>
+      <article class="book-row book-soon" id="science-of-calm">
+        <picture class="book-cover">
+          <source srcset="/assets/science-of-calm-cover.webp" type="image/webp">
+          <img src="/assets/science-of-calm-cover.jpg" width="480" height="766" alt="غلاف كتاب علم الهدوء" loading="lazy">
+        </picture>
+        <div>
+          <p class="badge-soon">جديد</p>
+          <h2>علم الهدوء</h2>
+          <p class="sub">كيف تفهم عقلك، وتنظم مشاعرك، وتستعيد سلامك الداخلي</p>
+          <p>كتاب عملي بالعامية المصرية عن القلق والتوتر: إيه اللي بيحصل جوه دماغك وجسمك، وإزاي ترجع لهدوئك خطوة خطوة. كل فصل فيه تمرين وورقة عمل وإنفوجرافيك، وفي الآخر خطة 30 يوم للهدوء.</p>
+          <div class="actions">
+            <a class="btn primary" href="{CALM_BOOK_BUY}" target="_blank" rel="noopener">اشتري الكتاب (Kindle)</a>
+            <a class="btn" href="/science-of-calm/">اعرف أكتر</a>
+          </div>
+        </div>
+      </article>
+      <h3 class="sec-h">جوه الكتاب</h3>
+      <ol class="chapters">{chapters_html(CALM_BOOK_CHAPTERS)}</ol>
       <article class="book-row book-soon" id="calm-mind">
         <picture class="book-cover">
           <source srcset="/assets/calm-mind-cover.webp" type="image/webp">
@@ -297,15 +335,15 @@ def book_page():
           </div>
         </div>
       </article>
-      {ba.share_block(SITE + "/book/", "كتب د. ميلاد ميخائيل: ليه بنحب اللي بيوجعنا؟ وبطاريتي 1% وCalm Mind وأجندة 2027", "شارك الصفحة")}
+      {ba.share_block(SITE + "/book/", "كتب د. ميلاد ميخائيل: ليه بنحب اللي بيوجعنا؟ وبطاريتي 1% وعلم الهدوء وCalm Mind وأجندة 2027", "شارك الصفحة")}
     </div>
   </section>'''
-    import books_ld  # all six books, same list as the profile pages (2026-12-14)
+    import books_ld  # all seven books, same list as the profile pages (2026-12-14)
     ld = [{"@context": "https://schema.org", **b} for b in books_ld.books(
               {"@id": f"{SITE}/#person", "@type": "Person", "name": "Dr. Millad Mikhail"})] + [
           {"@context": "https://schema.org", "@type": "FAQPage",
            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}]
-    write("book", page("book", "الكتب", "كتب د. ميلاد ميخائيل: «ليه بنحب اللي بيوجعنا؟» عن نمط التعلق واختيار شريك الحياة، و«بطاريتي 1%» عن الإرهاق النفسي والمعنى، وكتب التلوين Calm Mind، وأجندة 2027 للتوازن النفسي.", body, ld))
+    write("book", page("book", "الكتب", "كتب د. ميلاد ميخائيل: «ليه بنحب اللي بيوجعنا؟» عن نمط التعلق واختيار شريك الحياة، و«بطاريتي 1%» عن الإرهاق النفسي والمعنى، و«علم الهدوء» عن القلق والتوتر، وكتب التلوين Calm Mind، وأجندة 2027 للتوازن النفسي.", body, ld))
 
 
 # ------------------------------------------------------------------ battery
@@ -350,6 +388,63 @@ def battery_page():
           "author": {"@id": f"{SITE}/#person", "@type": "Person", "name": "Dr. Millad Mikhail"},
           "image": f"{SITE}/assets/battery-cover.jpg", "description": "إزاي تشحن نفسك من جديد وتلاقي معنى لحياتك."}
     write("battery", page("battery", "بطاريتي 1%", "«بطاريتي 1%»: كتاب جديد لـ د. ميلاد ميخائيل عن إزاي تشحن نفسك من جديد وتلاقي معنى لحياتك. متاح على أمازون كيندل.", body, ld))
+
+
+# ------------------------------------------------------------------ science of calm («علم الهدوء»)
+def calm_book_page():
+    gallery = "\n".join(
+        f'<figure><picture><source srcset="/assets/science-of-calm-{n}.webp" type="image/webp">'
+        f'<img src="/assets/science-of-calm-{n}.jpg" width="600" height="849" alt="{esc(a)}" loading="lazy" decoding="async" '
+        f'style="aspect-ratio:auto;object-fit:contain"></picture></figure>' for n, a in CALM_BOOK_GALLERY)
+    body = f'''  <section class="section">
+    <div class="wrap">
+      <article class="book-row book-soon">
+        <picture class="book-cover">
+          <source srcset="/assets/science-of-calm-cover.webp" type="image/webp">
+          <img src="/assets/science-of-calm-cover.jpg" width="480" height="766" alt="غلاف كتاب علم الهدوء لـ د. ميلاد ميخائيل">
+        </picture>
+        <div>
+          <p class="badge-soon">جديد</p>
+          <h1>علم الهدوء</h1>
+          <p class="sub">كيف تفهم عقلك، وتنظم مشاعرك، وتستعيد سلامك الداخلي</p>
+          <p>لو بتصحى شايل همّ حاجة مش عارف اسمها، أو دماغك مش بيبطّل تفكير، الكتاب ده معمول ليك. كتاب عملي بالعامية المصرية، بيشرح ببساطة إيه اللي بيحصل جوه دماغك وجسمك وقت القلق والتوتر، وإزاي ترجع لهدوئك خطوة خطوة.</p>
+          <p>كل فصل فيه شرح بسيط، ومواقف من الحياة، وتمرين، وورقة عمل، وإنفوجرافيك يلخّص الفكرة. وفي الآخر «خطة 30 يوم للهدوء» بجدول متابعة.</p>
+          <p><b>متاح دلوقتي على أمازون كيندل.</b> تقدر تقراه على تطبيق Kindle المجاني على الموبايل أو الكمبيوتر.</p>
+          <div class="actions">
+            <a class="btn primary" href="{CALM_BOOK_BUY}" target="_blank" rel="noopener">اشتري الكتاب على أمازون</a>
+            <a class="btn" href="/book/">كل كتبي</a>
+          </div>
+        </div>
+      </article>
+      <h2 class="sec-h">جوه الكتاب</h2>
+      <ol class="chapters">{chapters_html(CALM_BOOK_CHAPTERS)}</ol>
+      <h2 class="sec-h">من إنفوجرافيك الكتاب</h2>
+      <div class="gallery">{gallery}</div>
+      <h2 class="sec-h">وكمان جرّب دول</h2>
+      <ul class="link-grid">
+        <li><a href="/calm/"><b>دقايق هدوء</b><span>موسيقى هادية وكتابة لنفسك وانت بتسمع.</span></a></li>
+        <li><a href="/tests/anxiety-gad7/"><b>مقياس القلق (GAD-7)</b><span>قلقك عامل إيه آخر أسبوعين؟</span></a></li>
+        <li><a href="/life-tools/overthinking-path/"><b>مسار التفكير الزائد</b><span>تمرين تفاعلي للأفكار اللي بتلف في دماغك.</span></a></li>
+        <li><a href="/life-tools/before-i-say-yes/"><b>قبل ما أقول «أيوه»</b><span>تمرين يساعدك تحط حدودك.</span></a></li>
+        <li><a href="/articles/"><b>المقالات</b><span>مقال جديد كل اتنين وخميس.</span></a></li>
+      </ul>
+      <div class="safety-note" role="note">
+        <p><b>الكتاب للتوعية ومش بديل عن متخصص.</b> لو القلق مأثّر على نومك أو شغلك أو علاقاتك بشكل كبير، كلّم متخصص. ولو عندك أفكار تأذي بيها نفسك، كلّم حد فورًا: مصر <a href="tel:16328">16328</a> · أمريكا <a href="tel:988">988</a>.</p>
+      </div>
+      {ba.share_block(SITE + "/science-of-calm/", "علم الهدوء — كتاب جديد لـ د. ميلاد ميخائيل", "شارك الصفحة")}
+    </div>
+  </section>'''
+    ld = {"@context": "https://schema.org", "@type": "Book", "@id": f"{SITE}/book/#science-of-calm", "name": "علم الهدوء",
+          "alternateName": "The Science of Calm", "inLanguage": "ar", "url": f"{SITE}/science-of-calm/",
+          "datePublished": "2026-12-24", "bookFormat": "https://schema.org/EBook",
+          "author": {"@id": f"{SITE}/#person", "@type": "Person", "name": "Dr. Millad Mikhail"},
+          "image": f"{SITE}/assets/science-of-calm-cover.jpg",
+          "description": "كيف تفهم عقلك، وتنظم مشاعرك، وتستعيد سلامك الداخلي."}
+    if CALM_BOOK_ASIN:
+        ld["sameAs"] = [f"https://www.amazon.com/dp/{CALM_BOOK_ASIN}"]
+    write("science-of-calm", page("science-of-calm", "علم الهدوء",
+                                  "«علم الهدوء»: كتاب جديد لـ د. ميلاد ميخائيل بالعامية المصرية عن القلق والتوتر، وإزاي تفهم عقلك وتنظم مشاعرك وترجع لهدوئك خطوة خطوة، مع خطة 30 يوم. متاح على أمازون كيندل.",
+                                  body, ld, og=f"{SITE}/assets/og/science-of-calm.jpg"))
 
 
 # ------------------------------------------------------------------ questions
@@ -1253,6 +1348,7 @@ def main():
     start_page()
     book_page()
     battery_page()
+    calm_book_page()
     print("pages: exercise, stories, shelf, sessions, contact, help-now, privacy, terms, feelings, relationship-check, battery-check, worksheets, worksheets/interactive, questions, porn-addiction, challenges, start, book, battery")
 
 
