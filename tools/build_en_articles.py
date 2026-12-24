@@ -278,7 +278,7 @@ def article_page(a, others):
       </div>
       {refs}
       <div class="author-box">
-        <img src="/assets/millad.jpg" width="96" height="96" alt="Dr. Millad Mikhail" loading="lazy">
+        <picture><source srcset="/assets/millad-mikhail-photo.webp" type="image/webp"><img src="/assets/millad-mikhail-photo.jpg" width="96" height="96" alt="Photo of Dr. Millad Mikhail (دكتور ميلاد ميخائيل)" loading="lazy" decoding="async"></picture>
         <p><strong><a href="/en/about/" rel="author">Dr. Millad Mikhail</a></strong><br>Mental Health Educator / Author. Ph.D. in Mental Health, Suez Canal University.<br><a href="/en/about/">About</a> · <a href="/en/#book">Books</a></p>
       </div>
       {more_block}
