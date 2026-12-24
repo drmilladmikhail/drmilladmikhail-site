@@ -116,7 +116,7 @@ def apply_page(t):
 
 # ---- Links between the profile pages, books and articles ("who wrote this?" in one click) ----
 HUB_PAGES = {"about": "/about/", "about/qualifications": "/about/qualifications/",
-             "about/publications": "/about/publications/", "book": "/book/", "battery": "/book/",
+             "about/publications": "/about/publications/", "book": "/book/", "battery": "/book/", "science-of-calm": "/book/",
              "articles": "/articles/", "family": "/family/"}
 HUB_LINKS = [("/about/", "النبذة والسيرة المهنية"), ("/about/qualifications/", "المؤهلات العلمية"),
              ("/about/publications/", "الرسائل والأبحاث"), ("/book/", "الكتب"),
