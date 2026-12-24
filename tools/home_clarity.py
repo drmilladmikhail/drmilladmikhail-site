@@ -28,7 +28,7 @@ HERO = """<section class="hero hero-dark clarity-hero">
 
     <div class="hero-cinema" aria-labelledby="reel-h">
       <figure class="hero-video-frame">
-        <video controls playsinline preload="metadata" width="720" height="1280" poster="/assets/home/site-reel-poster.jpg" aria-label="فيديو تعريفي: جولة سريعة في موقع د. ميلاد ميخائيل">
+        <video controls playsinline preload="none" width="720" height="1280" poster="/assets/home/site-reel-poster.jpg" aria-label="فيديو تعريفي: جولة سريعة في موقع د. ميلاد ميخائيل">
           <source src="/assets/home/site-reel.mp4" type="video/mp4">
           متصفحك مش بيدعم تشغيل الفيديو. <a href="/assets/home/site-reel.mp4">حمّل الفيديو</a>
         </video>

@@ -901,6 +901,15 @@ html[lang="ar"] body.home-redesign footer.footer a:hover {
 }
 
 @media (max-width: 900px) {
+  html[lang="ar"] body.home-redesign .topbar.topbar-dark {
+    background: rgba(16, 29, 50, 0.98) !important;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  .hero-arc.arc-1 {
+    animation: none;
+    box-shadow: none;
+  }
   html[lang="ar"] body.home-redesign .concern-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
