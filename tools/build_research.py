@@ -59,12 +59,52 @@ def build_library(root=ROOT):
     (root / 'assets/research-library-data.js').write_text(
         'window.RESEARCH_LIBRARY_DATA = ' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n',
         encoding='utf-8')
+    lib_ld = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "CollectionPage",
+                "@id": "https://drmilladmikhail.com/research/library/#page",
+                "url": "https://drmilladmikhail.com/research/library/",
+                "name": "مكتبة الأكاديميين والباحثين",
+                "description": "مكتبة أبحاث نفسية محكّمة من دوريات الجمعية الأمريكية لعلم النفس APA وغيرها، مع الملخص الأصلي بالإنجليزية وترجمته العربية الكاملة وروابط المصادر، وبحث يدعم اللغتين، وإضافات يومية.",
+                "inLanguage": ["ar", "en"],
+                "isPartOf": {"@id": "https://drmilladmikhail.com/#website"},
+                "author": {"@id": "https://drmilladmikhail.com/#person"},
+                "publisher": {"@id": "https://drmilladmikhail.com/#person"},
+                "mainEntity": {
+                    "@type": "ItemList",
+                    "name": "أبحاث نفسية محكّمة مترجمة الملخصات",
+                    "numberOfItems": len(data)
+                }
+            },
+            {
+                "@type": "Book",
+                "name": "دليل علاج الاكتئاب الجسيم للممارسين",
+                "inLanguage": "ar",
+                "bookFormat": "https://schema.org/EBook",
+                "numberOfPages": 51,
+                "url": "https://drmilladmikhail.com/research/library/clinical-reference/depression-guide.pdf",
+                "author": {"@id": "https://drmilladmikhail.com/#person"}
+            },
+            {
+                "@type": "Book",
+                "name": "دليل شامل للـ DSM-5-TR",
+                "inLanguage": "ar",
+                "bookFormat": "https://schema.org/EBook",
+                "numberOfPages": 154,
+                "url": "https://drmilladmikhail.com/research/library/books/dsm-5-tr-guide.pdf",
+                "author": {"@id": "https://drmilladmikhail.com/#person"}
+            }
+        ]
+    }
     head = ('<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">' + SECURITY +
             '<meta name="viewport" content="width=device-width,initial-scale=1">' +
             '<title>مكتبة الأكاديميين والباحثين | د. ميلاد ميخائيل</title>' +
             '<meta name="description" content="مكتبة أبحاث نفسية محكّمة من دوريات الجمعية الأمريكية لعلم النفس APA وغيرها، مع الملخص الأصلي بالإنجليزية وترجمته العربية الكاملة وروابط المصادر، وبحث يدعم اللغتين، وإضافات يومية.">' +
             '<link rel="canonical" href="https://drmilladmikhail.com/research/library/">' +
-            '<link rel="stylesheet" href="/assets/site.css"><style>' + LIB_CSS + '</style></head><body>')
+            '<link rel="stylesheet" href="/assets/site.css"><style>' + LIB_CSS + '</style>' +
+            '<script type="application/ld+json">' + json.dumps(lib_ld, ensure_ascii=False) + '</script></head><body>')
     body = ('<main id="main" class="library-page">' +
             '<p><a href="/">الرئيسية</a> / <a href="/research/">مرصد الأبحاث النفسية</a> / <span data-ar="مكتبة الأكاديميين والباحثين" data-en="Researchers Library">مكتبة الأكاديميين والباحثين</span></p>' +
             '<h1 data-ar="مكتبة الأكاديميين والباحثين" data-en="The Researchers Library">مكتبة الأكاديميين والباحثين</h1>' +
@@ -113,7 +153,25 @@ def build(root=ROOT):
     root = Path(root)
     body = (root / 'content/research-body.html').read_text(encoding='utf-8')
     assert body.count('<h1>') == 1 and 'id="main"' in body
-    head = '<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">' + SECURITY + '<meta name="viewport" content="width=device-width,initial-scale=1"><title>مرصد الأبحاث النفسية | د. ميلاد ميخائيل</title><meta name="description" content="أبحاث علم النفس بعرض أكاديمي نقدي وشرح مبسط، مع المصدر الإنجليزي والترجمة العربية وحدود الاستنتاج."><link rel="canonical" href="https://drmilladmikhail.com/research/"><link rel="stylesheet" href="/assets/site.css"><style>' + CSS + '</style></head><body>'
+    res_ld = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "@id": "https://drmilladmikhail.com/research/#page",
+        "url": "https://drmilladmikhail.com/research/",
+        "name": "مرصد الأبحاث النفسية",
+        "description": "أبحاث علم النفس بعرض أكاديمي نقدي وشرح مبسط، مع المصدر الإنجليزي والترجمة العربية وحدود الاستنتاج.",
+        "inLanguage": "ar",
+        "isPartOf": {"@id": "https://drmilladmikhail.com/#website"},
+        "author": {"@id": "https://drmilladmikhail.com/#person"},
+        "publisher": {"@id": "https://drmilladmikhail.com/#person"}
+    }
+    head = ('<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">' + SECURITY +
+            '<meta name="viewport" content="width=device-width,initial-scale=1">' +
+            '<title>مرصد الأبحاث النفسية | د. ميلاد ميخائيل</title>' +
+            '<meta name="description" content="أبحاث علم النفس بعرض أكاديمي نقدي وشرح مبسط، مع المصدر الإنجليزي والترجمة العربية وحدود الاستنتاج.">' +
+            '<link rel="canonical" href="https://drmilladmikhail.com/research/">' +
+            '<link rel="stylesheet" href="/assets/site.css"><style>' + CSS + '</style>' +
+            '<script type="application/ld+json">' + json.dumps(res_ld, ensure_ascii=False) + '</script></head><body>')
     page = head + header_for('research/index.html') + body + '<footer class="footer"><div class="wrap"><a href="/articles/">المقالات</a> · <a href="/contact/">تواصل</a></div></footer>' + NAV_JS + SNIPPET + GA4_TAG + '</body></html>'
     output = root / 'research/index.html'
     output.parent.mkdir(parents=True, exist_ok=True)

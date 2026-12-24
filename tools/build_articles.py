@@ -264,6 +264,8 @@ def article_page(a, prev_items, en_slugs=frozenset()):
                   '<p class="refs-note">مصادر علمية وموثوقة لو حابب تقرا أكتر عن الموضوع (أغلبها بالإنجليزي).</p><ol>'
                   + "".join(f'<li><a href="{esc(r["url"])}" target="_blank" rel="noopener" lang="{("ar" if r.get("lang") == "ar" else "en")}" dir="{("rtl" if r.get("lang") == "ar" else "ltr")}">{esc(r["title"])}</a></li>' for r in refs)
                   + "</ol></section>")
+    hero_preload = ("" if a["image"].startswith("cat-") else
+                    f'<link rel="preload" as="image" type="image/webp" imagesrcset="/assets/book/{a["image"]}-600.webp 600w, /assets/book/{a["image"]}.webp 1000w" imagesizes="(max-width: 700px) 100vw, 700px" fetchpriority="high">\n')
     return f'''<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
@@ -275,8 +277,9 @@ def article_page(a, prev_items, en_slugs=frozenset()):
 {hreflang}<link rel="canonical" href="{url}">
 {social(url, a["title"], a["description"], og, a["title"])}
 <meta property="article:published_time" content="{a["date"]}">
+<meta property="article:modified_time" content="{a.get("updated", a["date"])}">
 <meta name="theme-color" content="#2f6f62">
-{FONTS}
+{hero_preload}{FONTS}
 <script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False, indent=2)}
 </script>
@@ -442,6 +445,10 @@ def listing_page(items, all_items, category=None):
     ld_json = json.dumps(ld, ensure_ascii=False, indent=2)
     # an empty section isn't worth indexing yet (thin page); it opens to search engines with its first article
     robots = "" if items else '\n<meta name="robots" content="noindex, follow">'
+    hreflang = ("" if category else
+                f'<link rel="alternate" hreflang="ar" href="{SITE}/articles/">\n'
+                f'<link rel="alternate" hreflang="en" href="{SITE}/en/articles/">\n'
+                f'<link rel="alternate" hreflang="x-default" href="{SITE}/articles/">\n')
     return f"""<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
@@ -449,7 +456,7 @@ def listing_page(items, all_items, category=None):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
-<link rel="canonical" href="{url}">{robots}
+{hreflang}<link rel="canonical" href="{url}">{robots}
 {social(url, title.split(" | ")[0], desc, SITE + "/assets/og/articles.jpg", "مقالات د. ميلاد ميخائيل", "website")}
 <meta name="theme-color" content="#2f6f62">
 {FONTS}
@@ -559,10 +566,11 @@ def sitemap(items):
         urls.append((f"{SITE}/{slug}/", "2026-11-08", False))
     import build_cinema  # «سينما ونفس»: only reviewed films
     urls += build_cinema.sitemap_urls()
-    # English adaptations (/en/articles/): each pair links ar <-> en
+    # English adaptations (/en/articles/): each pair links ar <-> en (+ x-default)
     pairs = {}
     if en_items:
         urls.append((f"{SITE}/en/articles/", max(a["date"] for a in en_items), False))
+        pairs[f"{SITE}/articles/"] = pairs[f"{SITE}/en/articles/"] = (f"{SITE}/articles/", f"{SITE}/en/articles/")
         for e in en_items:
             ar_u, en_u = f"{SITE}/articles/{e['slug']}/", f"{SITE}/en/articles/{e['slug']}/"
             urls.append((en_u, e.get("updated", e["date"]), False))
@@ -572,10 +580,12 @@ def sitemap(items):
         alts = ""
         if loc in pairs:
             alts = (f'\n    <xhtml:link rel="alternate" hreflang="ar" href="{pairs[loc][0]}"/>'
-                    f'\n    <xhtml:link rel="alternate" hreflang="en" href="{pairs[loc][1]}"/>')
+                    f'\n    <xhtml:link rel="alternate" hreflang="en" href="{pairs[loc][1]}"/>'
+                    f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{pairs[loc][0]}"/>')
         if alt:
             alts = (f'\n    <xhtml:link rel="alternate" hreflang="ar" href="{SITE}/"/>'
-                    f'\n    <xhtml:link rel="alternate" hreflang="en" href="{SITE}/en/"/>')
+                    f'\n    <xhtml:link rel="alternate" hreflang="en" href="{SITE}/en/"/>'
+                    f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}/"/>')
         parts.append(f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{mod}</lastmod>{alts}\n  </url>")
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'

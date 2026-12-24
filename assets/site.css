@@ -13,10 +13,10 @@
   --amber-text: #8a6214; /* darker gold for small text on light backgrounds (WCAG AA 4.5:1) */
   --focus: #2f6f62;
 
-  --body-ar: "IBM Plex Sans Arabic", "IBM Plex Sans", system-ui, sans-serif;
-  --body-en: "IBM Plex Sans", "IBM Plex Sans Arabic", system-ui, sans-serif;
-  --display-ar: "Noto Naskh Arabic", "Newsreader", Georgia, serif;
-  --display-en: "Newsreader", "Noto Naskh Arabic", Georgia, serif;
+  --body-ar: "IBM Plex Sans Arabic", "IBM Plex Sans Arabic Fallback", "IBM Plex Sans", system-ui, sans-serif;
+  --body-en: "IBM Plex Sans", "IBM Plex Sans Fallback", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --display-ar: "Noto Naskh Arabic", "Noto Naskh Arabic Fallback", "Newsreader", Georgia, serif;
+  --display-en: "Newsreader", "Noto Naskh Arabic", "Noto Naskh Arabic Fallback", Georgia, serif;
 }
 
 @media (prefers-color-scheme: dark) {
