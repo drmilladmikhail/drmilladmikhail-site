@@ -54,8 +54,10 @@ def build_library(root=ROOT):
     data = json.loads((root / 'content/research-library.json').read_text(encoding='utf-8'))
     assert len(data) >= 50, 'library must hold at least the 50 seed papers'
     for r in data:
-        for k in ('doi', 'title', 'title_ar', 'abstract', 'abstract_ar', 'authors', 'journal', 'journal_ar', 'volume', 'issue'):
+        for k in ('doi', 'title', 'title_ar', 'abstract', 'abstract_ar', 'authors', 'journal', 'journal_ar', 'volume'):
             assert r.get(k), 'missing field ' + k + ' in ' + str(r.get('doi'))
+        # Volume-only journals have no issue number; keep the field explicit.
+        assert isinstance(r.get('issue'), str), 'missing or invalid issue field in ' + r['doi']
     (root / 'assets/research-library-data.js').write_text(
         'window.RESEARCH_LIBRARY_DATA = ' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n',
         encoding='utf-8')
