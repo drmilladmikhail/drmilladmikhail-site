@@ -2,7 +2,7 @@
 """All of Dr. Millad Mikhail's books as schema.org Book entities (2026-12-14).
 
 One list, used by the books page (/book/) and the profile pages (/about/, /en/about/),
-so search engines and AI assistants see the same six books, each with its own Amazon
+so search engines and AI assistants see the same eight books, each with its own Amazon
 link and the author pointing to https://drmilladmikhail.com/#person.
 Titles and links match the visible books page.
 """
@@ -23,6 +23,15 @@ def books(author):
         {"@type": "Book", "@id": BOOK + "#battery", "name": "بطاريتي 1%", "inLanguage": "ar",
          "bookFormat": "https://schema.org/EBook", "author": author, "image": SITE + "/assets/battery-cover.jpg",
          "url": BOOK + "#battery", "sameAs": [AMZ + "B0HS9KPSRT"], "datePublished": "2026-11-20"},
+        {"@type": "Book", "@id": BOOK + "#science-of-calm", "name": "علم الهدوء", "alternateName": "The Science of Calm",
+         "inLanguage": "ar", "bookFormat": "https://schema.org/EBook", "author": author,
+         "image": SITE + "/assets/science-of-calm-cover.jpg", "url": SITE + "/science-of-calm/", "sameAs": [AMZ + "B0HXLGDNZ4"],
+         "workTranslation": {"@id": BOOK + "#science-of-calm-en"}, "datePublished": "2026-12-24"},
+        {"@type": "Book", "@id": BOOK + "#science-of-calm-en", "name": "The Science of Calm",
+         "alternateName": "The Science of Calm: How to Understand Your Mind, Manage Your Emotions, and Find Your Inner Peace",
+         "inLanguage": "en", "bookFormat": "https://schema.org/EBook", "author": author,
+         "translationOfWork": {"@id": BOOK + "#science-of-calm"}, "image": SITE + "/assets/science-of-calm-cover-en.jpg",
+         "url": BOOK + "#science-of-calm", "sameAs": [AMZ + "B0HXMTLXDY"], "datePublished": "2026-12-24"},
         {"@type": "Book", "@id": BOOK + "#calm-mind", "name": "Calm Mind: Coloring Book for Adults", "inLanguage": "en",
          "bookFormat": "https://schema.org/Paperback", "author": author, "image": SITE + "/assets/calm-mind-cover.jpg",
          "url": BOOK + "#calm-mind", "sameAs": [AMZ + "B0HVXD2SD6"], "datePublished": "2026-12-10"},
