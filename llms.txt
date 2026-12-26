@@ -151,6 +151,7 @@ Key facts:
 - [اختبار الوحدة (3 أسئلة): قد إيه بتحس إنك لوحدك؟](https://drmilladmikhail.com/tests/loneliness-3item/)
 - [اختبار أثر الصدمة (PC-PTSD-5): حدث صعب لسه مأثر عليك؟](https://drmilladmikhail.com/tests/trauma-pc-ptsd5/)
 - [اختبار الدعم الاجتماعي (MSPSS): حاسس إن فيه ناس في ضهرك؟](https://drmilladmikhail.com/tests/social-support-mspss/)
+- [اختبار المرونة النفسية (BRS): بتقوم بسرعة بعد الوقعة؟](https://drmilladmikhail.com/tests/resilience-brs/)
 
 ## Books
 - [ليه بنحب اللي بيوجعنا؟ (Arabic, Amazon)](https://www.amazon.com/dp/B0HPNCYWWS)
