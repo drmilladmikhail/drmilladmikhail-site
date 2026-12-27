@@ -84,6 +84,18 @@ def apply(root):
                 entry = ET.SubElement(urls, f"{{{NS}}}url")
                 ET.SubElement(entry, f"{{{NS}}}loc").text = target
                 locations.add(target)
+    for entry in urls.findall(f"{{{NS}}}url"):
+        loc_node = entry.find(f"{{{NS}}}loc")
+        if loc_node is None:
+            continue
+        if loc_node.text in (f"{SITE}/about/", f"{SITE}/en/about/"):
+            xhtml_ns = "http://www.w3.org/1999/xhtml"
+            if not entry.findall(f"{{{xhtml_ns}}}link"):
+                for lang, href in (("ar", f"{SITE}/about/"), ("en", f"{SITE}/en/about/"), ("x-default", f"{SITE}/about/")):
+                    link = ET.SubElement(entry, f"{{{xhtml_ns}}}link")
+                    link.set("rel", "alternate")
+                    link.set("hreflang", lang)
+                    link.set("href", href)
     output = serialize(tree)
     if output == original:
         return False

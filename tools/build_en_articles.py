@@ -170,7 +170,8 @@ def card(a, heading="h2"):
       </li>'''
 
 
-def head(title, desc, url, ar_url, og, og_alt, kind):
+def head(title, desc, url, ar_url, og, og_alt, kind, extra_head=""):
+    og_w, og_h = ("1000", "667") if "/assets/book/" in og else ("1200", "630")
     return f'''<!doctype html>
 <html lang="en" dir="ltr">
 <head>
@@ -189,14 +190,17 @@ def head(title, desc, url, ar_url, og, og_alt, kind):
 <meta property="og:title" content="{esc(title.split(' | ')[0])}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:image" content="{og}">
+<meta property="og:image:width" content="{og_w}">
+<meta property="og:image:height" content="{og_h}">
 <meta property="og:image:alt" content="{esc(og_alt)}">
 <meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_EG">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(title.split(' | ')[0])}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{og}">
 <meta name="theme-color" content="#2f6f62">
-{FONTS}'''
+{extra_head}{FONTS}'''
 
 
 def article_page(a, others):
@@ -239,8 +243,10 @@ def article_page(a, others):
     recording = os.path.join(ROOT, "assets", "article-audio", f"en-{s}.mp3")
     listen = '<script src="/assets/listen.js" defer></script>\n' if os.path.isfile(recording) else ""
     media = '<script src="/assets/article-short.js" defer></script>\n' if listen else ""
-    return head(f'{a["title"]} | Dr. Millad Mikhail', a["description"], url, ar_url, img, a["image_alt"], "article") + f'''
+    hero_preload = f'<link rel="preload" as="image" type="image/webp" imagesrcset="/assets/book/{a["image"]}-600.webp 600w, /assets/book/{a["image"]}.webp 1000w" imagesizes="(max-width: 700px) 100vw, 700px" fetchpriority="high">\n'
+    return head(f'{a["title"]} | Dr. Millad Mikhail', a["description"], url, ar_url, img, a["image_alt"], "article", hero_preload) + f'''
 <meta property="article:published_time" content="{a["date"]}">
+<meta property="article:modified_time" content="{a.get("updated", a["date"])}">
 <script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False, indent=2)}
 </script>
