@@ -189,7 +189,7 @@ def about_page(ba, page, write):
         <li><a href="{BLOG}" rel="me noopener" target="_blank">مدونة «راحة البال»</a></li>
         <li><a href="/en/about/" hreflang="en" lang="en">About Dr. Millad Mikhail (English)</a></li>
       </ul>
-      <p class="id-updated">آخر تحديث للصفحة: <time datetime="{ABOUT_UPDATED}">24 ديسمبر 2026</time></p>
+      <p class="id-updated">آخر تحديث للصفحة: <time datetime="{ABOUT_UPDATED}">27 ديسمبر 2026</time></p>
     </div>
   </section>'''
     ld = page_ld("ProfilePage", url, "عن د. ميلاد ميخائيل", desc, cld, {
@@ -451,7 +451,7 @@ def en_about_page():
         <li><a href="{ORCID}" rel="me noopener" target="_blank">ORCID</a></li>
         <li><a href="/about/" hreflang="ar" lang="ar">عن د. ميلاد ميخائيل (العربية)</a></li>
       </ul>
-      <p class="id-updated">Last updated: <time datetime="{ABOUT_UPDATED}">December 24, 2026</time></p>
+      <p class="id-updated">Last updated: <time datetime="{ABOUT_UPDATED}">December 27, 2026</time></p>
     </div>
   </section>
 </main>
