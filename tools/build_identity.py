@@ -432,7 +432,7 @@ def en_about_page():
         <li><a href="https://www.amazon.com/dp/B0HW1MLRRJ" target="_blank" rel="noopener">Calm Mind 2: A Peaceful Day</a>: the second Calm Mind coloring book (paperback).</li>
         <li><a href="https://www.amazon.com/dp/B0HVZVMG1M" target="_blank" rel="noopener">The Balanced Mind Planner 2027</a>: a weekly and monthly planner for mental well-being (paperback).</li>
       </ul>
-      <p>See them all on the <a href="https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN" target="_blank" rel="noopener">Amazon author page</a> or the <a href="/book/" hreflang="ar">books page</a> (Arabic).</p>
+      <p>See them all on the <a href="https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN" target="_blank" rel="noopener">Amazon author page</a>, the <a href="/book/" hreflang="ar">books page</a> (Arabic), or month by month on <a href="/en/year-2026/">2026 in Review</a>.</p>
       <h2>Education</h2>
       <ol class="q-timeline">
 {rows}
