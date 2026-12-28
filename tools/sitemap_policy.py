@@ -64,7 +64,7 @@ def apply(root):
             entry = ET.SubElement(urls, f"{{{NS}}}url")
             ET.SubElement(entry, f"{{{NS}}}loc").text = target
             locations.add(target)
-    for extra_slug in ("myth-fact", "explore", "brain-explorer", "relationship-map"):
+    for extra_slug in ("myth-fact", "explore", "brain-explorer", "relationship-map", "year-2026", "en/year-2026"):
         target = SITE + "/" + extra_slug + "/"
         if (root / extra_slug / "index.html").is_file() and target not in locations:
             entry = ET.SubElement(urls, f"{{{NS}}}url")
