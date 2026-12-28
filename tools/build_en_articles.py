@@ -74,7 +74,7 @@ FOOTER = '''<footer class="footer">
       <h2>Follow</h2>
       <ul>
         <li><a href="https://www.youtube.com/@DrMilladMikhail" target="_blank" rel="noopener">YouTube</a></li>
-        <li><a href="https://www.amazon.com/stores/author/B0HQ931MJP" target="_blank" rel="noopener">Amazon</a></li>
+        <li><a href="https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN" target="_blank" rel="noopener">Amazon</a></li>
         <li><a href="https://www.linkedin.com/in/dr-millad-mikhail-a57b0b215" target="_blank" rel="noopener">LinkedIn</a></li>
         <li><a href="https://orcid.org/0009-0002-9254-367X" target="_blank" rel="me noopener">ORCID</a></li>
         <li><a href="/" hreflang="ar" lang="ar">العربية</a></li>
@@ -170,7 +170,8 @@ def card(a, heading="h2"):
       </li>'''
 
 
-def head(title, desc, url, ar_url, og, og_alt, kind):
+def head(title, desc, url, ar_url, og, og_alt, kind, extra_head=""):
+    og_w, og_h = ("1000", "667") if "/assets/book/" in og else ("1200", "630")
     return f'''<!doctype html>
 <html lang="en" dir="ltr">
 <head>
@@ -189,14 +190,17 @@ def head(title, desc, url, ar_url, og, og_alt, kind):
 <meta property="og:title" content="{esc(title.split(' | ')[0])}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:image" content="{og}">
+<meta property="og:image:width" content="{og_w}">
+<meta property="og:image:height" content="{og_h}">
 <meta property="og:image:alt" content="{esc(og_alt)}">
 <meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_EG">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(title.split(' | ')[0])}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{og}">
 <meta name="theme-color" content="#2f6f62">
-{FONTS}'''
+{extra_head}{FONTS}'''
 
 
 def article_page(a, others):
@@ -239,8 +243,10 @@ def article_page(a, others):
     recording = os.path.join(ROOT, "assets", "article-audio", f"en-{s}.mp3")
     listen = '<script src="/assets/listen.js" defer></script>\n' if os.path.isfile(recording) else ""
     media = '<script src="/assets/article-short.js" defer></script>\n' if listen else ""
-    return head(f'{a["title"]} | Dr. Millad Mikhail', a["description"], url, ar_url, img, a["image_alt"], "article") + f'''
+    hero_preload = f'<link rel="preload" as="image" type="image/webp" imagesrcset="/assets/book/{a["image"]}-600.webp 600w, /assets/book/{a["image"]}.webp 1000w" imagesizes="(max-width: 700px) 100vw, 700px" fetchpriority="high">\n'
+    return head(f'{a["title"]} | Dr. Millad Mikhail', a["description"], url, ar_url, img, a["image_alt"], "article", hero_preload) + f'''
 <meta property="article:published_time" content="{a["date"]}">
+<meta property="article:modified_time" content="{a.get("updated", a["date"])}">
 <script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False, indent=2)}
 </script>
@@ -278,7 +284,7 @@ def article_page(a, others):
       </div>
       {refs}
       <div class="author-box">
-        <img src="/assets/millad.jpg" width="96" height="96" alt="Dr. Millad Mikhail" loading="lazy">
+        <picture><source srcset="/assets/millad-mikhail-photo.webp" type="image/webp"><img src="/assets/millad-mikhail-photo.jpg" width="96" height="96" alt="Photo of Dr. Millad Mikhail (دكتور ميلاد ميخائيل)" loading="lazy" decoding="async"></picture>
         <p><strong><a href="/en/about/" rel="author">Dr. Millad Mikhail</a></strong><br>Mental Health Educator / Author. Ph.D. in Mental Health, Suez Canal University.<br><a href="/en/about/">About</a> · <a href="/en/#book">Books</a></p>
       </div>
       {more_block}
@@ -331,9 +337,9 @@ def build():
     for i, a in enumerate(items):
         d = os.path.join(ROOT, "en", "articles", a["slug"])
         os.makedirs(d, exist_ok=True)
-        with open(os.path.join(d, "index.html"), "w", encoding="utf-8") as f:
-            f.write(article_page(a, items[:i] + items[i + 1:]))
-    with open(os.path.join(ROOT, "en", "articles", "index.html"), "w", encoding="utf-8") as f:
+        with open(os.path.join(d, "index.html"), "w", encoding="utf-8", newline="\n") as f:
+            f.write(article_page(a, items[i + 1:] + items[:i]))
+    with open(os.path.join(ROOT, "en", "articles", "index.html"), "w", encoding="utf-8", newline="\n") as f:
         f.write(index_page(items))
     print(f"built {len(items)} English article(s): " + ", ".join(a["slug"] for a in items))
     return items

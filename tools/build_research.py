@@ -5,7 +5,7 @@ import json
 import hashlib
 import xml.etree.ElementTree as ET
 from site_header import header_for, NAV_JS
-from add_analytics import SECURITY, SNIPPET, GA4_TAG, inject_depth3d, ensure_social, self_host_fonts
+from add_analytics import SECURITY, SNIPPET, GA4_TAG, inject_depth3d, ensure_social, ensure_llms_link, ensure_robots_meta, self_host_fonts
 import build_news
 import identity_ld
 from breadcrumbs import process as add_breadcrumbs, auto_ld
@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def version_shared_assets(page, root):
     """Match the shared asset versioner so rebuilding creates no stale diffs."""
-    page = identity_ld.apply_page(ensure_social(build_news.inject(self_host_fonts(inject_depth3d(page)))))
+    page = identity_ld.apply_page(ensure_robots_meta(ensure_llms_link(ensure_social(build_news.inject(self_host_fonts(inject_depth3d(page)))), "research"), "research"))
     for name in ('site.css', 'nav.js', 'depth3d.css', 'depth3d.js', 'nav-layout.css', 'fonts.css'):
         path = Path(root) / 'assets' / name
         if path.is_file():
@@ -54,17 +54,57 @@ def build_library(root=ROOT):
     data = json.loads((root / 'content/research-library.json').read_text(encoding='utf-8'))
     assert len(data) >= 50, 'library must hold at least the 50 seed papers'
     for r in data:
-        for k in ('doi', 'title', 'title_ar', 'abstract', 'abstract_ar', 'authors', 'journal', 'journal_ar', 'volume', 'issue'):
+        for k in ('doi', 'title', 'title_ar', 'abstract', 'abstract_ar', 'authors', 'journal', 'journal_ar', 'volume'):
             assert r.get(k), 'missing field ' + k + ' in ' + str(r.get('doi'))
+        # Volume-only journals have no issue number; keep the field explicit.
+        assert isinstance(r.get('issue'), str), 'missing or invalid issue field in ' + r['doi']
     (root / 'assets/research-library-data.js').write_text(
         'window.RESEARCH_LIBRARY_DATA = ' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n',
         encoding='utf-8')
+    lib_ld = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "CollectionPage",
+                "@id": "https://drmilladmikhail.com/research/library/#page",
+                "url": "https://drmilladmikhail.com/research/library/",
+                "name": "مكتبة الأكاديميين والباحثين",
+                "alternateName": "The Researchers Library",
+                "description": "مكتبة أبحاث نفسية محكّمة من دوريات الجمعية الأمريكية لعلم النفس APA وغيرها، مع الملخص الأصلي بالإنجليزية وترجمته العربية الكاملة وروابط المصادر، وبحث يدعم اللغتين، وإضافات يومية.",
+                "inLanguage": ["ar", "en"],
+                "isPartOf": {"@id": "https://drmilladmikhail.com/#website"},
+                "author": {"@id": "https://drmilladmikhail.com/#person"},
+                "publisher": {"@id": "https://drmilladmikhail.com/#person"}
+            },
+            {
+                "@type": "Book",
+                "@id": "https://drmilladmikhail.com/research/library/#depression-guide",
+                "name": "دليل علاج الاكتئاب الجسيم للممارسين",
+                "inLanguage": "ar",
+                "numberOfPages": 51,
+                "bookFormat": "https://schema.org/EBook",
+                "url": "https://drmilladmikhail.com/research/library/clinical-reference/depression-guide.pdf",
+                "author": {"@id": "https://drmilladmikhail.com/#person"}
+            },
+            {
+                "@type": "Book",
+                "@id": "https://drmilladmikhail.com/research/library/#dsm-5-tr-guide",
+                "name": "دليل شامل للـDSM-5-TR",
+                "inLanguage": "ar",
+                "numberOfPages": 154,
+                "bookFormat": "https://schema.org/EBook",
+                "url": "https://drmilladmikhail.com/research/library/books/dsm-5-tr-guide.pdf",
+                "author": {"@id": "https://drmilladmikhail.com/#person"}
+            }
+        ]
+    }
     head = ('<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">' + SECURITY +
             '<meta name="viewport" content="width=device-width,initial-scale=1">' +
             '<title>مكتبة الأكاديميين والباحثين | د. ميلاد ميخائيل</title>' +
             '<meta name="description" content="مكتبة أبحاث نفسية محكّمة من دوريات الجمعية الأمريكية لعلم النفس APA وغيرها، مع الملخص الأصلي بالإنجليزية وترجمته العربية الكاملة وروابط المصادر، وبحث يدعم اللغتين، وإضافات يومية.">' +
             '<link rel="canonical" href="https://drmilladmikhail.com/research/library/">' +
-            '<link rel="stylesheet" href="/assets/site.css"><style>' + LIB_CSS + '</style></head><body>')
+            '<link rel="stylesheet" href="/assets/site.css"><style>' + LIB_CSS + '</style>' +
+            '<script type="application/ld+json">' + json.dumps(lib_ld, ensure_ascii=False) + '</script></head><body>')
     body = ('<main id="main" class="library-page">' +
             '<p><a href="/">الرئيسية</a> / <a href="/research/">مرصد الأبحاث النفسية</a> / <span data-ar="مكتبة الأكاديميين والباحثين" data-en="Researchers Library">مكتبة الأكاديميين والباحثين</span></p>' +
             '<h1 data-ar="مكتبة الأكاديميين والباحثين" data-en="The Researchers Library">مكتبة الأكاديميين والباحثين</h1>' +
@@ -113,7 +153,25 @@ def build(root=ROOT):
     root = Path(root)
     body = (root / 'content/research-body.html').read_text(encoding='utf-8')
     assert body.count('<h1>') == 1 and 'id="main"' in body
-    head = '<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">' + SECURITY + '<meta name="viewport" content="width=device-width,initial-scale=1"><title>مرصد الأبحاث النفسية | د. ميلاد ميخائيل</title><meta name="description" content="أبحاث علم النفس بعرض أكاديمي نقدي وشرح مبسط، مع المصدر الإنجليزي والترجمة العربية وحدود الاستنتاج."><link rel="canonical" href="https://drmilladmikhail.com/research/"><link rel="stylesheet" href="/assets/site.css"><style>' + CSS + '</style></head><body>'
+    res_ld = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "@id": "https://drmilladmikhail.com/research/#page",
+        "url": "https://drmilladmikhail.com/research/",
+        "name": "مرصد الأبحاث النفسية",
+        "description": "أبحاث علم النفس بعرض أكاديمي نقدي وشرح مبسط، مع المصدر الإنجليزي والترجمة العربية وحدود الاستنتاج.",
+        "inLanguage": "ar",
+        "isPartOf": {"@id": "https://drmilladmikhail.com/#website"},
+        "author": {"@id": "https://drmilladmikhail.com/#person"},
+        "publisher": {"@id": "https://drmilladmikhail.com/#person"}
+    }
+    head = ('<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">' + SECURITY +
+            '<meta name="viewport" content="width=device-width,initial-scale=1">' +
+            '<title>مرصد الأبحاث النفسية | د. ميلاد ميخائيل</title>' +
+            '<meta name="description" content="أبحاث علم النفس بعرض أكاديمي نقدي وشرح مبسط، مع المصدر الإنجليزي والترجمة العربية وحدود الاستنتاج.">' +
+            '<link rel="canonical" href="https://drmilladmikhail.com/research/">' +
+            '<link rel="stylesheet" href="/assets/site.css"><style>' + CSS + '</style>' +
+            '<script type="application/ld+json">' + json.dumps(res_ld, ensure_ascii=False) + '</script></head><body>')
     page = head + header_for('research/index.html') + body + '<footer class="footer"><div class="wrap"><a href="/articles/">المقالات</a> · <a href="/contact/">تواصل</a></div></footer>' + NAV_JS + SNIPPET + GA4_TAG + '</body></html>'
     output = root / 'research/index.html'
     output.parent.mkdir(parents=True, exist_ok=True)

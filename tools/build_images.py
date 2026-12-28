@@ -152,7 +152,7 @@ def main():
         kicker = ("من كتاب «ليه بنحب اللي بيوجعنا؟»" if a.get("chapter")
                   else CATEGORIES.get(a.get("category"), ("مقال",))[0])
         jobs.append((os.path.join(OG, a["slug"] + ".jpg"), src, kicker, a["title"], me, True))
-    portrait = os.path.join(ROOT, "assets", "millad.jpg")
+    portrait = os.path.join(ROOT, "assets", "millad-mikhail-photo.jpg")
     jobs += [
         (os.path.join(OG, "home.jpg"), portrait, "حاصل على الدكتوراه في الصحة النفسية",
          "د. ميلاد ميخائيل: مقالات واختبارات وكتب عن الحب والعلاقات والصحة النفسية", "جامعة قناة السويس · عضو APA", True),

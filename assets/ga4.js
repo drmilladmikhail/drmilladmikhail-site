@@ -27,8 +27,16 @@
       a.closest('.result') ? 'test' : a.closest('.footer') ? 'footer' : 'page';
     gtag('event', ev, { place: place, transport_type: 'beacon' });
   }, true);
-  var s = document.createElement('script');
-  s.async = true;
-  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(id);
-  document.head.appendChild(s);
+  function loadGtag() {
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(id);
+    document.head.appendChild(s);
+  }
+  function schedule() {
+    if (window.requestIdleCallback) window.requestIdleCallback(loadGtag, { timeout: 2000 });
+    else setTimeout(loadGtag, 400);
+  }
+  if (document.readyState === 'complete') schedule();
+  else window.addEventListener('load', schedule, { once: true });
 })();

@@ -11,6 +11,49 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = ba.SITE
 esc = ba.esc
 CATEGORIES = ["المشاعر", "التفكير", "علاقتك بنفسك", "العلاقات"]
+READING_MAP = {
+    "intrusive-thoughts": ["/articles/intrusive-thoughts-vs-ocd/", "اقرأ المقال الكامل: الفرق بين الفكرة المزعجة والوسواس القهري"],
+    "procrastination": ["/articles/procrastination-not-laziness/", "اقرأ المقال الكامل: التسويف مش كسل — ليه بأجّل وإزاي أبدأ؟"],
+    "anxious-attachment": ["/articles/four-attachment-styles/", "اقرأ المقال الكامل: أنماط التعلّق الأربعة وتأثيرها على العلاقات"],
+    "avoidant-attachment": ["/articles/four-attachment-styles/", "اقرأ المقال الكامل: أنماط التعلّق الأربعة وتأثيرها على العلاقات"],
+    "attachment": ["/articles/four-attachment-styles/", "اقرأ المقال الكامل: أنماط التعلّق الأربعة وتأثيرها على العلاقات"],
+    "secure-attachment": ["/articles/four-attachment-styles/", "اقرأ المقال الكامل: أنماط التعلّق الأربعة وتأثيرها على العلاقات"],
+    "fearful-avoidant-attachment": ["/articles/four-attachment-styles/", "اقرأ المقال الكامل: أنماط التعلّق الأربعة وتأثيرها على العلاقات"],
+    "burnout": ["/articles/burnout-signs-recovery/", "اقرأ المقال الكامل: علامات الاحتراق النفسي وإزاي تتعافى"],
+    "panic-attack": ["/articles/panic-attack-what-to-do/", "اقرأ المقال الكامل: نوبة الهلع — تعمل إيه وقتها؟"],
+    "perfectionism": ["/articles/perfectionism-never-good-enough/", "اقرأ المقال الكامل: الكمالية وإحساس إني مش كفاية"],
+    "self-criticism": ["/articles/self-criticism-harsh-inner-voice/", "اقرأ المقال الكامل: جلد الذات والصوت القاسي جواك"],
+    "grief": ["/articles/grief-after-losing-loved-one/", "اقرأ المقال الكامل: الحزن بعد فقد شخص غالي"],
+    "anger": ["/articles/quick-temper-anger/", "اقرأ المقال الكامل: العصبية الزيادة وإزاي تهدى؟"],
+    "jealousy": ["/articles/dealing-with-jealous-partner/", "اقرأ المقال الكامل: التعامل مع الشريك الغيور"],
+    "stonewalling": ["/articles/marital-silence/", "اقرأ المقال الكامل: الصمت الزوجي وإزاي تكسره؟"],
+    "conflict-resolution": ["/relationship-map/", "جرّب خريطة العلاقة: اختبار التوافق للاتنين"],
+    "emotional-intimacy": ["/relationship-map/", "جرّب خريطة العلاقة: اختبار التوافق للاتنين"],
+    "trust": ["/relationship-map/", "جرّب خريطة العلاقة: اختبار التوافق للاتنين"],
+    "resilience": ["/articles/build-resilience/", "اقرأ المقال الكامل: إزاي تبني مرونتك النفسية؟"],
+    "rumination": ["/articles/overthinking-before-sleep/", "اقرأ المقال الكامل: التفكير الزايد قبل النوم وإزاي تهدّي دماغك"],
+    "social-support": ["/tests/social-support-mspss/", "جرّب اختبار الدعم الاجتماعي (MSPSS)"],
+    "loneliness": ["/tests/loneliness-3item/", "جرّب اختبار الوحدة"],
+    "self-compassion": ["/tests/self-compassion-scs/", "جرّب اختبار التعاطف مع الذات (SCS-SF)"],
+    "self-esteem": ["/tests/self-esteem-rosenberg/", "جرّب اختبار تقدير الذات (روزنبرغ)"],
+    "mindfulness": ["/tests/mindfulness-maas/", "جرّب اختبار اليقظة الذهنية (MAAS)"],
+    "depression": ["/articles/sadness-vs-depression/", "اقرأ المقال الكامل: الفرق بين الحزن والاكتئاب"],
+    "sadness": ["/articles/sadness-vs-depression/", "اقرأ المقال الكامل: الفرق بين الحزن والاكتئاب"],
+    "cognitive-reframing": ["/articles/cbt-explained/", "اقرأ المقال الكامل: العلاج المعرفي السلوكي (CBT) ببساطة"],
+    "cognitive-distortions": ["/articles/cbt-explained/", "اقرأ المقال الكامل: العلاج المعرفي السلوكي (CBT) ببساطة"],
+    "all-or-nothing-thinking": ["/articles/cbt-explained/", "اقرأ المقال الكامل: العلاج المعرفي السلوكي (CBT) ببساطة"],
+    "catastrophizing": ["/articles/cbt-explained/", "اقرأ المقال الكامل: العلاج المعرفي السلوكي (CBT) ببساطة"],
+    "overgeneralization": ["/articles/cbt-explained/", "اقرأ المقال الكامل: العلاج المعرفي السلوكي (CBT) ببساطة"],
+    "mind-reading": ["/articles/cbt-explained/", "اقرأ المقال الكامل: العلاج المعرفي السلوكي (CBT) ببساطة"],
+    "boundaries": ["/articles/people-pleasing-saying-no/", "اقرأ المقال الكامل: إرضاء الناس وإزاي تقول لأ من غير ذنب"],
+    "assertiveness": ["/articles/people-pleasing-saying-no/", "اقرأ المقال الكامل: إرضاء الناس وإزاي تقول لأ من غير ذنب"],
+    "gaslighting": ["/articles/emotionally-abusive-partner/", "اقرأ المقال الكامل: التعامل مع الشريك المؤذي نفسياً"],
+    "social-comparison": ["/articles/comparing-yourself-to-others/", "اقرأ المقال الكامل: ليه بنقارن نفسنا بالناس وإزاي نوقف؟"],
+    "anxiety": ["/tests/anxiety-gad7/", "جرّب اختبار القلق (GAD-7)"],
+    "fear": ["/tests/anxiety-gad7/", "جرّب اختبار القلق (GAD-7)"],
+    "stress": ["/articles/psychological-immune-system/", "اقرأ المقال الكامل: المناعة النفسية وإزاي تقوّيها"],
+    "coping": ["/articles/psychological-immune-system/", "اقرأ المقال الكامل: المناعة النفسية وإزاي تقوّيها"],
+}
 
 
 def load(root=ROOT):
@@ -24,7 +67,7 @@ def load(root=ROOT):
         if "help" not in term:
             term["help"] = "لو الموضوع بقى متكرر وبيتعبك أو مأثر على حياتك وعلاقاتك، تقدر تتكلم مع مختص. طلب الدعم مش محتاج إنك تشخّص نفسك الأول."
             term["general_help"] = True
-        term.setdefault("reading", ["/exercise/", "جرّب تمرينًا عمليًا للعناية بنفسك"])
+        term.setdefault("reading", READING_MAP.get(term["slug"], ["/exercise/", "جرّب تمرينًا عمليًا للعناية بنفسك"]))
         slug = term["slug"]
         if not re.fullmatch(r"[a-z]+(?:-[a-z]+)*", slug) or slug in seen:
             raise ValueError("Invalid or duplicate glossary slug")
@@ -163,7 +206,7 @@ def term_page(term, data):
     ld = {"@context": "https://schema.org", "@type": "DefinedTerm",
           "name": term["title"], "alternateName": term["english"], "description": term["summary"],
           "url": url, "inDefinedTermSet": SITE + "/glossary/"}
-    return shell(slug, term["title"] + ": المعنى والفرق والمثال", term["summary"] + " افهم المعنى بمثال توضيحي، واعرف المفاهيم الشائعة وإمتى تطلب مساعدة، مع مرجع أصلي.", body, ld)
+    return shell(slug, f'{term["title"]} ({term["english"]}): المعنى والمثال', f'معنى {term["title"]} ({term["english"]}): {term["summary"]} افهم المعنى بمثال توضيحي، والفرق عن المفاهيم الشائعة، مع مرجع أصلي.', body, ld)
 
 
 def build(root=ROOT):
@@ -175,7 +218,7 @@ def build(root=ROOT):
         path = root / slug / "index.html"
         path.parent.mkdir(parents=True, exist_ok=True)
         if not path.exists() or path.read_text(encoding="utf-8") != html:
-            path.write_text(html, encoding="utf-8")
+            path.write_text(html, encoding="utf-8", newline="\n")
     return list(pages)
 
 

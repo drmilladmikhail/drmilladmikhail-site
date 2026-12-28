@@ -5,6 +5,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' https://*.google-analytics.com https://www.googletagmanager.com data: https://images.unsplash.com https://i.ytimg.com https://putqeswsycwyxxrdcmyh.supabase.co; frame-src https://www.youtube-nocookie.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://cloudflareinsights.com https://putqeswsycwyxxrdcmyh.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <title>عجلة المشاعر: سمّي إحساسك | د. ميلاد ميخائيل</title>
 <meta name="description" content="مش عارف تسمّي إحساسك؟ عجلة المشاعر بالمصري: اختار اللون، وبعدين الكلمة، واعرف الإحساس ده بيقولك إيه وتعمل إيه دلوقتي.">
 <link rel="canonical" href="https://drmilladmikhail.com/feelings/">
@@ -23,8 +24,9 @@
 <meta name="twitter:description" content="مش عارف تسمّي إحساسك؟ عجلة المشاعر بالمصري: اختار اللون، وبعدين الكلمة، واعرف الإحساس ده بيقولك إيه وتعمل إيه دلوقتي.">
 <meta name="twitter:image" content="https://drmilladmikhail.com/assets/og/home.jpg">
 <meta name="theme-color" content="#2f6f62">
-<link rel="preload" href="/assets/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/noto-naskh-arabic-arabic-700-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/assets/fonts.css?v=256db9ca">
-<link rel="stylesheet" href="/assets/site.css?v=2e6ea733"><link rel="stylesheet" href="/assets/depth3d.css?v=94601c30">
+<link rel="preload" href="/assets/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/noto-naskh-arabic-arabic-700-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/assets/fonts.css?v=fa9321c8">
+<link rel="stylesheet" href="/assets/site.css?v=df824f85">
+<link rel="stylesheet" id="nav-layout-fix" href="/assets/nav-layout.css?v=2a371b35">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -38,8 +40,8 @@
   "description": "أداة تفاعلية بالعامية المصرية تساعدك تسمّي إحساسك بالظبط وتعرف رسالته وتعمل خطوة صغيرة."
 }
 </script>
-<link rel="stylesheet" id="nav-layout-fix" href="/assets/nav-layout.css?v=d7f7e621">
 <link rel="alternate" type="application/rss+xml" title="مقالات د. ميلاد ميخائيل" href="https://drmilladmikhail.com/feed.xml">
+<link rel="alternate" type="text/plain" title="LLMs.txt" href="https://drmilladmikhail.com/llms.txt">
 <script type="application/ld+json" id="breadcrumb-ld-auto">
 {
   "@context": "https://schema.org",
@@ -88,6 +90,7 @@
           <a href="/exercise/">تمرين الأسبوع</a>
           <a href="/challenges/">تحديات قصيرة</a>
           <a href="/feelings/" aria-current="page">عجلة المشاعر</a>
+          <a href="/battery-check/">بطاريتك كام %؟ (كارت للستوري)</a>
           <a href="/game/">لعبة بطاريتي 1%</a>
           <a href="/relationship-check/">علاقتك صحية؟</a>
           <a href="/relationship-map/">خريطة العلاقة: اختبار للاتنين</a>
@@ -108,6 +111,7 @@
           <a href="/shelf/">رفّ الترشيحات</a>
           <a href="/book/">كتبي</a>
           <a href="/glossary/">القاموس النفسي</a>
+          <a href="/difference-between/">الفرق بين… (مقارنات)</a>
           <a href="/research/">مرصد الأبحاث النفسية</a>
         </div>
       </details>
@@ -145,6 +149,7 @@
         <a href="/shelf/">رفّ الترشيحات</a>
         <a href="/book/">كتبي</a>
         <a href="/glossary/">القاموس النفسي</a>
+        <a href="/difference-between/">الفرق بين… (مقارنات)</a>
         <a href="/research/">مرصد الأبحاث النفسية</a>
         <a href="/family/">التوعية الأسرية والزوجية</a>
         <a href="https://blog.drmilladmikhail.com/">المدونة</a>
@@ -158,6 +163,7 @@
         <a href="/exercise/">تمرين الأسبوع</a>
         <a href="/challenges/">تحديات قصيرة</a>
         <a href="/feelings/" aria-current="page">عجلة المشاعر</a>
+        <a href="/battery-check/">بطاريتك كام %؟ (كارت للستوري)</a>
         <a href="/game/">لعبة بطاريتي 1%</a>
         <a href="/relationship-check/">علاقتك صحية؟</a>
         <a href="/relationship-map/">خريطة العلاقة: اختبار للاتنين</a>
@@ -175,7 +181,7 @@
     </details>
   </div>
 </header>
-<aside class="site-announcement" data-k="article:intrusive-thoughts-vs-ocd" aria-label="الجديد على الموقع"><span class="site-announcement-label">جديد</span><div class="site-announcement-viewport"><div class="site-announcement-track" style="animation-duration:54s"><a class="site-announcement-link" href="/articles/intrusive-thoughts-vs-ocd/">مقال جديد: الفرق بين الفكرة المزعجة والوسواس القهري</a><a class="site-announcement-link" href="/questions/#feeling-unreal">سؤال جديد: ساعات بحس إن الدنيا مش حقيقية، وكأني بتفرج على نفسي من بره… أنا كده بتجنن؟</a><a class="site-announcement-link" href="/research/library/#p43210830">بحث جديد في مكتبة الأبحاث: تحيّزات إزاحة التوقيت عند تذكّر تاريخ أول إصابة بكوفيد-19 في البلد: الآليات المعرف…</a><a class="site-announcement-link" href="/articles/intrusive-thoughts-vs-ocd/" aria-hidden="true" tabindex="-1">مقال جديد: الفرق بين الفكرة المزعجة والوسواس القهري</a><a class="site-announcement-link" href="/questions/#feeling-unreal" aria-hidden="true" tabindex="-1">سؤال جديد: ساعات بحس إن الدنيا مش حقيقية، وكأني بتفرج على نفسي من بره… أنا كده بتجنن؟</a><a class="site-announcement-link" href="/research/library/#p43210830" aria-hidden="true" tabindex="-1">بحث جديد في مكتبة الأبحاث: تحيّزات إزاحة التوقيت عند تذكّر تاريخ أول إصابة بكوفيد-19 في البلد: الآليات المعرف…</a></div></div><button class="site-announcement-close" type="button" aria-label="إخفاء الإعلان">×</button></aside>
+<aside class="site-announcement" data-k="test:resilience-brs" aria-label="الجديد على الموقع"><span class="site-announcement-label">جديد</span><div class="site-announcement-viewport"><div class="site-announcement-track" style="animation-duration:50s"><a class="site-announcement-link" href="/tests/resilience-brs/">اختبار جديد: المرونة النفسية (BRS)</a><a class="site-announcement-link" href="/questions/#year-end-nothing-achieved">سؤال جديد: السنة خلصت وأنا حاسس إني مأنجزتش أي حاجة… وكل الناس ماشية قدامي إلا أنا</a><a class="site-announcement-link" href="/research/library/#p43227174">بحث جديد في مكتبة الأبحاث: تدوين الامتنان والرفاه لدى البالغين العاملين: دراسة تدخلية استطلاعية بقياسات متكررة</a><a class="site-announcement-link" href="/tests/resilience-brs/" aria-hidden="true" tabindex="-1">اختبار جديد: المرونة النفسية (BRS)</a><a class="site-announcement-link" href="/questions/#year-end-nothing-achieved" aria-hidden="true" tabindex="-1">سؤال جديد: السنة خلصت وأنا حاسس إني مأنجزتش أي حاجة… وكل الناس ماشية قدامي إلا أنا</a><a class="site-announcement-link" href="/research/library/#p43227174" aria-hidden="true" tabindex="-1">بحث جديد في مكتبة الأبحاث: تدوين الامتنان والرفاه لدى البالغين العاملين: دراسة تدخلية استطلاعية بقياسات متكررة</a></div></div><button class="site-announcement-close" type="button" aria-label="إخفاء الإعلان">×</button></aside>
 <main id="main">
   <section class="page-hero">
     <div class="wrap narrow">
@@ -510,7 +516,7 @@
       <h2>تابعني</h2>
       <ul>
         <li><a href="https://www.youtube.com/@DrMilladMikhail" target="_blank" rel="noopener">يوتيوب</a></li>
-        <li><a href="https://www.amazon.com/stores/author/B0HQ931MJP" target="_blank" rel="noopener">أمازون</a></li>
+        <li><a href="https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN" target="_blank" rel="noopener">أمازون</a></li>
         <li><a href="https://www.facebook.com/millad.mounir" target="_blank" rel="me noopener">فيسبوك</a></li>
         <li><a href="https://www.linkedin.com/in/dr-millad-mikhail-a57b0b215" target="_blank" rel="noopener">LinkedIn</a></li>
         <li><a href="https://orcid.org/0009-0002-9254-367X" target="_blank" rel="me noopener">ORCID</a></li>
@@ -521,11 +527,11 @@
 </footer>
 <script src="/assets/feelings.js" defer></script>
 <script src="/assets/share.js?v=f681aeb8" defer></script>
-<script src="/assets/helper.js?v=8916c70c" defer></script>
-<script type="application/json" id="site-news">[{"k": "article:intrusive-thoughts-vs-ocd", "t": "مقال جديد: الفرق بين الفكرة المزعجة والوسواس القهري", "u": "/articles/intrusive-thoughts-vs-ocd/"}, {"k": "question:feeling-unreal", "t": "سؤال جديد: ساعات بحس إن الدنيا مش حقيقية، وكأني بتفرج على نفسي من بره… أنا كده بتجنن؟", "u": "/questions/#feeling-unreal"}, {"k": "research:43210830", "t": "بحث جديد في مكتبة الأبحاث: تحيّزات إزاحة التوقيت عند تذكّر تاريخ أول إصابة بكوفيد-19 في البلد: الآليات المعرف…", "u": "/research/library/#p43210830"}]</script>
+<script src="/assets/helper.js?v=cc61cf3b" defer></script>
+<script type="application/json" id="site-news">[{"k": "test:resilience-brs", "t": "اختبار جديد: المرونة النفسية (BRS)", "u": "/tests/resilience-brs/"}, {"k": "question:year-end-nothing-achieved", "t": "سؤال جديد: السنة خلصت وأنا حاسس إني مأنجزتش أي حاجة… وكل الناس ماشية قدامي إلا أنا", "u": "/questions/#year-end-nothing-achieved"}, {"k": "research:43227174", "t": "بحث جديد في مكتبة الأبحاث: تدوين الامتنان والرفاه لدى البالغين العاملين: دراسة تدخلية استطلاعية بقياسات متكررة", "u": "/research/library/#p43227174"}]</script>
 <script src="/assets/nav.js?v=7446c87b" defer></script>
-<script src="/assets/depth3d.js?v=22e39f2b" defer></script>
+<script src="/assets/depth3d.js?v=79e2078b" data-css="/assets/depth3d.css?v=94601c30" defer></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "49dc5ec3f58f4825b6e04626f92dd475"}'></script><!-- End Cloudflare Web Analytics -->
-<script src="/assets/ga4.js?v=e4571aff" data-ga4="G-SGZ53QSWQJ" defer></script>
+<script src="/assets/ga4.js?v=2f9f0240" data-ga4="G-SGZ53QSWQJ" defer></script>
 </body>
 </html>

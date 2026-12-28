@@ -47,11 +47,60 @@ SESSION_3D = '''<figure class="sessions-visual s3d" data-d3="card">
 
 
 OWNER_CARD = '''<article class="tl-card">
-        <a class="tl-head" href="/therapists/millad-mikhail/"><img class="tl-photo" src="/assets/millad.jpg" alt="" width="72" height="72" loading="lazy"><span class="tl-id"><b class="tl-name">د. ميلاد ميخائيل</b><span class="tl-title">استشاري العلاج النفسي والأسري</span></span></a>
+        <a class="tl-head" href="/therapists/millad-mikhail/"><picture><source srcset="/assets/millad-mikhail-photo.webp" type="image/webp"><img class="tl-photo" src="/assets/millad-mikhail-photo.jpg" alt="صورة دكتور ميلاد ميخائيل" width="72" height="72" loading="lazy" decoding="async"></picture><span class="tl-id"><b class="tl-name">د. ميلاد ميخائيل</b><span class="tl-title">استشاري العلاج النفسي والأسري</span></span></a>
         <ul class="tl-tags"><li>العلاقات والتعلّق</li><li>القلق والضغوط</li><li>الفراغ وفقدان المعنى</li><li>تقدير الذات</li></ul>
         <p class="tl-price"><span>الجلسة</span><b>ساعة كاملة · 1000 جنيه مصري</b></p>
         <div class="tl-actions"><a class="tl-btn tl-primary" href="{book}" target="_blank" rel="noopener">تواصل على واتساب</a><a class="tl-btn" href="/therapists/millad-mikhail/">البروفايل</a></div>
       </article>'''
+
+
+def _therapist_cards(ba, book):
+    """Static fallback cards for every published therapist (site owner first), so Googlebot
+    discovers every published /therapists/<slug>/ page without waiting for Supabase JS."""
+    from pathlib import Path
+    import re
+    esc = ba.esc
+    cards = [OWNER_CARD.format(book=book)]
+    tdir = Path(__file__).resolve().parents[1] / "content" / "therapists"
+    if not tdir.is_dir():
+        return "\n".join(cards)
+    for jf in sorted(tdir.glob("*.json")):
+        if jf.stem == "millad-mikhail":
+            continue
+        try:
+            t = json.loads(jf.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        if t.get("preview"):
+            continue
+        slug = t.get("slug") or jf.stem
+        name = t.get("name") or ""
+        title = t.get("title") or "معالج نفسي"
+        profile = f"/therapists/{slug}/"
+        initial = (re.sub(r"^(?:د\.?\s*|دكتور(?:ة)?\s*|أ\.?\s*)", "", name).strip()[:1] or "م")
+        tags = "".join(f"<li>{esc(s)}</li>" for s in (t.get("specialties") or [])[:4] if s)
+        tags_html = f'<ul class="tl-tags">{tags}</ul>' if tags else ""
+        priced = [s for s in (t.get("sessions") or []) if isinstance(s, dict) and s.get("price")]
+        price_html = ""
+        if priced:
+            p0 = priced[0]
+            lbl = (f"{p0['length']} · " if p0.get("length") else "") + str(p0["price"])
+            price_html = f'<p class="tl-price"><span>الجلسة</span><b>{esc(lbl)}</b></p>'
+        wa_num = re.sub(r"[^0-9]", "", str(t.get("contact_whatsapp") or ""))
+        wa_btn = ""
+        if wa_num:
+            msg = f"أهلًا {name}، أنا جاي من الموقع وعايز أحجز جلسة نفسية أونلاين. أنا مقيم في: "
+            wa_btn = f'<a class="tl-btn tl-primary" href="https://wa.me/{wa_num}?text={quote(msg)}" target="_blank" rel="noopener">تواصل على واتساب</a>'
+        cards.append(
+            f'<article class="tl-card">\n'
+            f'        <a class="tl-head" href="{profile}"><span class="tl-photo tl-initial" aria-hidden="true">{esc(initial)}</span>'
+            f'<span class="tl-id"><b class="tl-name">{esc(name)}</b><span class="tl-title">{esc(title)}</span></span></a>\n'
+            f'        {tags_html}\n'
+            f'        {price_html}\n'
+            f'        <div class="tl-actions">{wa_btn}<a class="tl-btn" href="{profile}">البروفايل</a></div>\n'
+            f'      </article>'
+        )
+    return "\n      ".join(cards)
 
 
 def sessions_page(ba, page, write, SITE):
@@ -109,7 +158,7 @@ def sessions_page(ba, page, write, SITE):
       <h2 class="sec-h" id="choose">اختار المعالج</h2>
       <p class="tl-intro">كل المعالجين هنا متراجعة بياناتهم. اختار الأقرب للي انت محتاجه، وتواصل معاه مباشرة على واتساب.</p>
       <link rel="stylesheet" href="/therapists/list.css">
-      <div id="tp-list" class="tl-grid" aria-live="polite">{OWNER_CARD.format(book=book)}</div>
+      <div id="tp-list" class="tl-grid" aria-live="polite">{_therapist_cards(ba, book)}</div>
 
       <h2 class="sec-h">الحجز بيمشي إزاي؟</h2>
       <ol class="how">
@@ -154,23 +203,24 @@ def sessions_page(ba, page, write, SITE):
   <script src="/therapists/list.js" defer></script>'''
     url = f"{SITE}/sessions/"
     ld = {"@context": "https://schema.org", "@graph": [
-        {"@type": "Service", "@id": url + "#service", "name": "جلسات نفسية أونلاين", "url": url, "inLanguage": "ar",
+        {"@type": "Service", "@id": url + "#service", "name": "جلسات نفسية أونلاين", "url": url,
+         "serviceType": "جلسات نفسية أونلاين", "provider": {"@id": SITE + "/#person"},
          "areaServed": ["Egypt", "Arab world"]},
         _faq_ld(faq, url)]}
-    write("sessions", page("sessions", "جلسات نفسية أونلاين",
+    write("sessions", page("sessions", "جلسات نفسية أونلاين: احجز جلستك بسرية (فيديو أو صوت)",
                            "جلسات نفسية أونلاين لأهلنا في مصر والوطن العربي مع معالجين نفسيين متراجعة بياناتهم: فيديو أو صوت، سرية، وتواصل مع المعالج اللي تختاره على واتساب.", body, ld))
 
 
 # ------------------------------------------------------------------ contact
 def contact_page(ba, page, write, SITE):
     cards = [
-        ("واتساب", f'للحجز أو أي سؤال. <bdi dir="ltr">{WA_SHOW}</bdi>', wa("أهلًا د. ميلاد، أنا جاي من الموقع و"), "ابعت رسالة"),
+        ("واتساب", f'للحجز أو أي سؤال. <bdi dir="ltr" style="white-space:nowrap">{WA_SHOW}</bdi>', wa("أهلًا د. ميلاد، أنا جاي من الموقع و"), "ابعت رسالة"),
         ("محاضرات وورش وتعاون", "جامعة، أو مدرسة، أو كنيسة، أو جمعية، أو برنامج عايز يستضيفك؟", wa("أهلًا د. ميلاد، عايز أتكلم معاك عن محاضرة/ورشة/تعاون: "), "اطلب محاضرة"),
         ("سؤال من غير اسمك", "لو مكسوف تسأل، ابعت سؤالك من غير اسم، وممكن نجاوبه في الموقع.", "/ask/", "اسأل من غير اسمك"),
     ]
     cl = "\n".join(f'''<li class="c-card"><h2>{t}</h2><p>{d}</p><a class="btn{' primary' if i == 0 else ''}" href="{h}"{' target="_blank" rel="noopener"' if h.startswith('http') else ''}>{b}</a></li>''' for i, (t, d, h, b) in enumerate(cards))
     socials = [("قناة «جلسة شيزلونج» على يوتيوب", "https://www.youtube.com/@DrMilladMikhail"), ("مدونة «راحة البال»", "https://blog.drmilladmikhail.com/"),
-               ("صفحة المؤلف على أمازون", "https://www.amazon.com/stores/author/B0HQ931MJP"), ("فيسبوك", "https://www.facebook.com/millad.mounir"), ("LinkedIn", "https://www.linkedin.com/in/dr-millad-mikhail-a57b0b215"),
+               ("صفحة المؤلف على أمازون", "https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN"), ("فيسبوك", "https://www.facebook.com/millad.mounir"), ("LinkedIn", "https://www.linkedin.com/in/dr-millad-mikhail-a57b0b215"),
                ("ORCID (الأبحاث)", "https://orcid.org/0009-0002-9254-367X")]
     sl = "\n".join(f'<li><a href="{u}" target="_blank" rel="me noopener">{n}</a></li>' for n, u in socials)
     body = f'''  <section class="page-hero">

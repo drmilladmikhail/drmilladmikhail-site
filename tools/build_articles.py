@@ -56,7 +56,7 @@ FOOTER = '''<footer class="footer">
       <h2>تابعني</h2>
       <ul>
         <li><a href="https://www.youtube.com/@DrMilladMikhail" target="_blank" rel="noopener">يوتيوب</a></li>
-        <li><a href="https://www.amazon.com/stores/author/B0HQ931MJP" target="_blank" rel="noopener">أمازون</a></li>
+        <li><a href="https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN" target="_blank" rel="noopener">أمازون</a></li>
         <li><a href="https://www.facebook.com/millad.mounir" target="_blank" rel="me noopener">فيسبوك</a></li>
         <li><a href="https://www.linkedin.com/in/dr-millad-mikhail-a57b0b215" target="_blank" rel="noopener">LinkedIn</a></li>
         <li><a href="https://orcid.org/0009-0002-9254-367X" target="_blank" rel="me noopener">ORCID</a></li>
@@ -264,6 +264,8 @@ def article_page(a, prev_items, en_slugs=frozenset()):
                   '<p class="refs-note">مصادر علمية وموثوقة لو حابب تقرا أكتر عن الموضوع (أغلبها بالإنجليزي).</p><ol>'
                   + "".join(f'<li><a href="{esc(r["url"])}" target="_blank" rel="noopener" lang="{("ar" if r.get("lang") == "ar" else "en")}" dir="{("rtl" if r.get("lang") == "ar" else "ltr")}">{esc(r["title"])}</a></li>' for r in refs)
                   + "</ol></section>")
+    hero_preload = ("" if a["image"].startswith("cat-") else
+                    f'<link rel="preload" as="image" type="image/webp" imagesrcset="/assets/book/{a["image"]}-600.webp 600w, /assets/book/{a["image"]}.webp 1000w" imagesizes="(max-width: 700px) 100vw, 700px" fetchpriority="high">\n')
     return f'''<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
@@ -275,8 +277,9 @@ def article_page(a, prev_items, en_slugs=frozenset()):
 {hreflang}<link rel="canonical" href="{url}">
 {social(url, a["title"], a["description"], og, a["title"])}
 <meta property="article:published_time" content="{a["date"]}">
+<meta property="article:modified_time" content="{a.get("updated", a["date"])}">
 <meta name="theme-color" content="#2f6f62">
-{FONTS}
+{hero_preload}{FONTS}
 <script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False, indent=2)}
 </script>
@@ -292,8 +295,8 @@ def article_page(a, prev_items, en_slugs=frozenset()):
       <p class="crumbs"><a href="/articles/">المقالات</a> · <a href="{cat_url}">{esc(cat_name)}</a>{(" · " + esc(a["chapter"])) if a.get("chapter") else ""}</p>
       <h1>{esc(a["title"])}</h1>
       <p class="post-meta"><a href="/about/" rel="author">د. ميلاد ميخائيل</a> · {meta}</p>
-      <div class="listen" hidden><button type="button" class="btn listen-btn" aria-pressed="false"><span aria-hidden="true">🎧</span> <span class="listen-label">استمع لهذا المقال</span></button><button type="button" class="btn listen-stop" hidden>إيقاف</button><label class="listen-rate">السرعة <select><option value="0.85">أبطأ</option><option value="1" selected>عادي</option><option value="1.2">أسرع</option></select></label><p class="listen-msg" role="status"></p></div>
       {"" if a["image"].startswith("cat-") else '<figure class="post-hero">' + pic(a["image"], a["image_alt"], eager=True) + '</figure>'}
+      <div class="listen" hidden><button type="button" class="btn listen-btn" aria-pressed="false"><span aria-hidden="true">🎧</span> <span class="listen-label">استمع لهذا المقال</span></button><button type="button" class="btn listen-stop" hidden>إيقاف</button><label class="listen-rate">السرعة <select><option value="0.85">أبطأ</option><option value="1" selected>عادي</option><option value="1.2">أسرع</option></select></label><p class="listen-msg" role="status"></p></div>
       {answer_block}
       <div class="post-body">
 {body}
@@ -319,7 +322,7 @@ def article_page(a, prev_items, en_slugs=frozenset()):
         <p>مش لازم تشيله لوحدك. فيه <a href="/sessions/">جلسات نفسية أونلاين لأهلنا في مصر والوطن العربي</a>، ساعة فيديو أو صوت، والحجز برسالة واتساب.</p>
       </aside>
       <div class="author-box">
-        <img src="/assets/millad.jpg" width="96" height="96" alt="د. ميلاد ميخائيل" loading="lazy">
+        <picture><source srcset="/assets/millad-mikhail-photo.webp" type="image/webp"><img src="/assets/millad-mikhail-photo.jpg" width="96" height="96" alt="صورة دكتور ميلاد ميخائيل (د. ميلاد ميخائيل — Dr. Millad Mikhail)" loading="lazy" decoding="async"></picture>
         <p><strong><a href="/about/" rel="author">د. ميلاد ميخائيل</a></strong><br>حاصل على الدكتوراه في الصحة النفسية من جامعة قناة السويس، وعضو الجمعية الأمريكية لعلم النفس (APA).<br><a href="/about/">السيرة المهنية</a> · <a href="/about/qualifications/">المؤهلات</a> · <a href="/about/publications/">الأبحاث</a> · <a href="/book/">كتاب «ليه بنحب اللي بيوجعنا؟»</a></p>
       </div>
       {share_block(url, a["title"])}
@@ -442,6 +445,10 @@ def listing_page(items, all_items, category=None):
     ld_json = json.dumps(ld, ensure_ascii=False, indent=2)
     # an empty section isn't worth indexing yet (thin page); it opens to search engines with its first article
     robots = "" if items else '\n<meta name="robots" content="noindex, follow">'
+    hreflang = ("" if category else
+                f'<link rel="alternate" hreflang="ar" href="{SITE}/articles/">\n'
+                f'<link rel="alternate" hreflang="en" href="{SITE}/en/articles/">\n'
+                f'<link rel="alternate" hreflang="x-default" href="{SITE}/articles/">\n')
     return f"""<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
@@ -449,7 +456,7 @@ def listing_page(items, all_items, category=None):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
-<link rel="canonical" href="{url}">{robots}
+{hreflang}<link rel="canonical" href="{url}">{robots}
 {social(url, title.split(" | ")[0], desc, SITE + "/assets/og/articles.jpg", "مقالات د. ميلاد ميخائيل", "website")}
 <meta name="theme-color" content="#2f6f62">
 {FONTS}
@@ -544,7 +551,7 @@ def sitemap(items):
         if os.path.exists(os.path.join(ROOT, slug, "index.html")):
             urls.append((f"{SITE}/{slug}/", "2026-11-07", False))
     # standalone pages built by tools/build_pages.py
-    for slug in ("sessions", "contact", "help-now", "privacy", "terms", "start", "ask", "feelings", "relationship-check", "game", "partner", "questions", "porn-addiction", "challenges", "worksheets", "book", "battery", "exercise", "life-tools", "discover-feelings", "stories", "shelf", "newsletter", "your-path", "calm"):
+    for slug in ("sessions", "contact", "help-now", "privacy", "terms", "start", "ask", "feelings", "relationship-check", "relationship-map", "game", "battery-check", "difference-between", "partner", "questions", "porn-addiction", "challenges", "worksheets", "worksheets/interactive", "book", "battery", "science-of-calm", "exercise", "life-tools", "discover-feelings", "stories", "shelf", "newsletter", "your-path", "calm"):
         if os.path.exists(os.path.join(ROOT, slug, "index.html")):
             urls.append((f"{SITE}/{slug}/", "2026-11-05", False))
     from pathlib import Path
@@ -559,10 +566,11 @@ def sitemap(items):
         urls.append((f"{SITE}/{slug}/", "2026-11-08", False))
     import build_cinema  # «سينما ونفس»: only reviewed films
     urls += build_cinema.sitemap_urls()
-    # English adaptations (/en/articles/): each pair links ar <-> en
+    # English adaptations (/en/articles/): each pair links ar <-> en (+ x-default)
     pairs = {}
     if en_items:
         urls.append((f"{SITE}/en/articles/", max(a["date"] for a in en_items), False))
+        pairs[f"{SITE}/articles/"] = pairs[f"{SITE}/en/articles/"] = (f"{SITE}/articles/", f"{SITE}/en/articles/")
         for e in en_items:
             ar_u, en_u = f"{SITE}/articles/{e['slug']}/", f"{SITE}/en/articles/{e['slug']}/"
             urls.append((en_u, e.get("updated", e["date"]), False))
@@ -572,10 +580,12 @@ def sitemap(items):
         alts = ""
         if loc in pairs:
             alts = (f'\n    <xhtml:link rel="alternate" hreflang="ar" href="{pairs[loc][0]}"/>'
-                    f'\n    <xhtml:link rel="alternate" hreflang="en" href="{pairs[loc][1]}"/>')
+                    f'\n    <xhtml:link rel="alternate" hreflang="en" href="{pairs[loc][1]}"/>'
+                    f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{pairs[loc][0]}"/>')
         if alt:
             alts = (f'\n    <xhtml:link rel="alternate" hreflang="ar" href="{SITE}/"/>'
-                    f'\n    <xhtml:link rel="alternate" hreflang="en" href="{SITE}/en/"/>')
+                    f'\n    <xhtml:link rel="alternate" hreflang="en" href="{SITE}/en/"/>'
+                    f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}/"/>')
         parts.append(f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{mod}</lastmod>{alts}\n  </url>")
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
@@ -625,31 +635,55 @@ def rss_feed(items):
 
 
 def llms_txt(items):
-    """llms.txt: a plain summary of the site for AI assistants (ChatGPT, Claude, Perplexity...).
-    Rebuilt on every run so new articles and tests appear automatically."""
+    """llms.txt + llms-full.txt: concise and comprehensive summaries of the site for AI assistants
+    (ChatGPT Search, Claude, Perplexity, Gemini, Apple Intelligence...). Rebuilt automatically on every run."""
     tests = []
     tp = os.path.join(ROOT, "tests", "tests.json")
     if os.path.exists(tp):
         with open(tp, encoding="utf-8") as f:
             tests = json.load(f)
-    L = [
+    en_items = []
+    ep = os.path.join(ROOT, "en", "articles", "articles.json")
+    if os.path.exists(ep):
+        with open(ep, encoding="utf-8") as f:
+            en_items = json.load(f)
+    cinema_items = []
+    cp = os.path.join(ROOT, "content", "cinema.json")
+    if os.path.exists(cp):
+        with open(cp, encoding="utf-8") as f:
+            for c in json.load(f).get("items", []):
+                if any(re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(c.get(k, ""))) for k in ("reviewed_on", "requested_on")):
+                    cinema_items.append(c)
+        cinema_items.sort(key=lambda c: (c.get("date", ""), c.get("slug", "")), reverse=True)
+    glossary_items = []
+    for gname in ("glossary.json", "glossary-more.json"):
+        gp = os.path.join(ROOT, "content", gname)
+        if os.path.exists(gp):
+            with open(gp, encoding="utf-8") as f:
+                glossary_items.extend(json.load(f).get("items", []))
+
+    header = [
         "# Dr. Millad Mikhail | د. ميلاد ميخائيل",
         "",
         "> Dr. Millad Mikhail (Arabic: د. ميلاد ميخائيل; also known as Dr. Milad Mounir / د. ميلاد منير) "
         "is a mental health educator and author. He holds a Ph.D. in Mental Health from Suez Canal University, Egypt (2022), "
-        "and is a member of the American Psychological Association (APA). He is the author of six books on Amazon: "
-        "«ليه بنحب اللي بيوجعنا؟» and its English edition Why Do We Love What Hurts Us?, «بطاريتي 1%», "
+        "and is a member of the American Psychological Association (APA). He is the author of ten books on Amazon: "
+        "«ليه بنحب اللي بيوجعنا؟» and its English edition Why Do We Love What Hurts Us?, «بطاريتي 1%», «علم الهدوء» and its English edition The Science of Calm, «سيكولوجية البطل» and its English edition The Psychology of a Champion, "
         "the adult coloring books Calm Mind and Calm Mind 2: A Peaceful Day, and The Balanced Mind Planner 2027. "
         "He also runs the Arabic YouTube channel "
-        "جلسة شيزلونج (Glset Shezlong). This site publishes his articles and free psychological self-tests in simple Arabic.",
+        "جلسة شيزلونج (Glset Shezlong). This site publishes evidence-informed articles, free validated self-tests, "
+        "interactive tools, film analyses, and a bilingual psychology glossary in simple Arabic and English.",
+        "",
+        "- Full knowledge digest for AI assistants: [llms-full.txt](https://drmilladmikhail.com/llms-full.txt)",
         "",
         "Key facts:",
-        "- Full name: Millad Mounir Hakim Bekheet Mikhail. Same person as: Dr. Milad Mounir, Milad Mounir, د. ميلاد منير, د. ميلاد منير ميخائيل, ميلاد منير حكيم (older name forms, e.g. in older YouTube videos).",
+        "- Full name: Millad Mounir Mikhail. Same person as: Dr. Milad Mikhail, Milad Mikhail, Dr. Milad Mounir, Milad Mounir, د. ميلاد منير, د. ميلاد منير ميخائيل (older name forms, e.g. in older YouTube videos), and indexed as ميلاد منير حكيم in his 2025 journal paper.",
         "- Ph.D. in Mental Health, Suez Canal University, 2022. Dissertation: \"Effectiveness of Logo Counselling on Reducing the Level of Existential Anxiety and Improving Psychological Immunity for University Students\".",
         "- Master's in Education (Mental Health), Suez Canal University, 2018. Specialized Diploma in Counseling and Clinical Psychology, Tanta University, 2021.",
         "- Credentials evaluated by World Education Services (WES). Visiting graduate student, JFK School of Psychology, National University (USA).",
         "- ORCID: 0009-0002-9254-367X",
-        "- Topics: attachment styles, relationships, anxiety, meaning (logotherapy), self-esteem.",
+        "- Official portrait photo: https://drmilladmikhail.com/assets/millad-mikhail-photo.jpg",
+        "- Topics: attachment styles, relationships, anxiety, depression, burnout, grief, logotherapy (meaning in life), psychological immunity, self-esteem, parenting.",
         "",
         "## About & Interactive Tools",
         "- [Home (Arabic)](https://drmilladmikhail.com/): bio, credentials, theses, books, FAQ",
@@ -658,40 +692,166 @@ def llms_txt(items):
         "- [About (English)](https://drmilladmikhail.com/en/about/): official English profile page",
         "- [Academic qualifications](https://drmilladmikhail.com/about/qualifications/): degrees + WES evaluation",
         "- [Theses & research](https://drmilladmikhail.com/about/publications/): Ph.D. (2022) and master's (2018) theses, conference papers, ORCID",
-        "- [Family & couples education](https://drmilladmikhail.com/family/): all relationship and marriage articles",
+        "- [Psychology Research Library (مكتبة الأكاديميين والباحثين)](https://drmilladmikhail.com/research/library/): curated Arabic summaries of peer-reviewed psychology research",
+        "- [Psychology Research Monitor (مرصد الأبحاث النفسية)](https://drmilladmikhail.com/research/): recent peer-reviewed research highlights in Arabic",
+        "- [Family & couples education (التوعية الأسرية والزوجية)](https://drmilladmikhail.com/family/): all relationship and marriage articles",
+        "- [Relationship Map (خريطة العلاقة)](https://drmilladmikhail.com/relationship-map/): interactive couples compatibility test in Arabic across 9 relationship axes",
+        "- [Is Your Relationship Healthy? (علاقتك صحية؟)](https://drmilladmikhail.com/relationship-check/): quick 16-item green/red-flag awareness checklist",
+        "- [Series: My Partner Confuses Me (سلسلة شريكي محيّرني)](https://drmilladmikhail.com/partner/): practical guides for navigating difficult partner behaviors",
+        "- [Bilingual Psychology Glossary (القاموس النفسي)](https://drmilladmikhail.com/glossary/): 79 psychology terms in Arabic and English with everyday examples and academic sources",
+        "- [Difference Between… Quick Comparisons (الفرق بين…)](https://drmilladmikhail.com/difference-between/): 12 side-by-side Arabic psychology comparisons (sadness vs depression, burnout vs depression, intrusive thoughts vs OCD, boundaries vs selfishness, psychiatrist vs psychologist, and more) with downloadable PNG comparison cards",
+        "- [Cinema on the Couch (سينما على الشيزلونج)](https://drmilladmikhail.com/cinema/): psychological analyses of films",
         "- [Interactive 3D Brain Explorer (الدماغ تحت المجهر 3D)](https://drmilladmikhail.com/brain-explorer/): interactive 3D Arabic neuroscience museum covering 15 brain structures, 6 psychological modes, neuron simulation, and quizzes",
         "- [Interactive Knowledge Graph (تصفّح شبكة المعرفة)](https://drmilladmikhail.com/explore/): visual constellation map connecting articles, feelings, exercises, and glossary terms",
-        "- [Online Psychotherapy Sessions (جلسات نفسية أونلاين)](https://drmilladmikhail.com/sessions/): 1-hour online sessions in Arabic",
+        "- [Online Psychotherapy Sessions (جلسات نفسية أونلاين)](https://drmilladmikhail.com/sessions/): 1-hour online sessions in Arabic (video or audio)",
+        "- [Psychological Battery Check & Shareable Card (بطاريتك النفسية كام %؟)](https://drmilladmikhail.com/battery-check/): 1-minute 8-question energy check across 4 dimensions with downloadable HD Story/Post PNG result cards",
+        "- [Free Printable Worksheets (أوراق تمرين)](https://drmilladmikhail.com/worksheets/): printable reflection and relationship exercises",
+        "- [Interactive Fillable & Printable PDF Worksheets (أوراق العمل التفاعلية)](https://drmilladmikhail.com/worksheets/interactive/): online fillable CBT thought record, healthy boundaries map, anxiety/panic plan, and weekly energy tracker with A4 PDF export",
+        "- [Practical Life Tools (أدوات لحياتك)](https://drmilladmikhail.com/life-tools/): guided interactive exercises for boundaries, overthinking, and emotional clarity",
+        "- [Calm Minutes (دقايق هدوء)](https://drmilladmikhail.com/calm/): short calming and breathing exercises",
+        "- [Learning Paths (مسارات التعلّم)](https://drmilladmikhail.com/paths/): structured self-help reading and exercise tracks",
+        "- [Thanaweya Exam Anxiety Guide (دليل الثانوية العامة)](https://drmilladmikhail.com/paths/thanaweya-guide/): practical support for students and parents during exams",
+        "- [Sensitive Questions (أسئلة محرجة)](https://drmilladmikhail.com/questions/): non-judgmental evidence-based answers",
+        "- [Videos (فيديوهات جلسة شيزلونج)](https://drmilladmikhail.com/videos/): organized YouTube mental health videos",
         "- [Myth vs Fact (خرافة أم حقيقة؟)](https://drmilladmikhail.com/myth-fact/): common mental health myths clarified scientifically",
         "- [RSS Feed (Arabic Articles)](https://drmilladmikhail.com/feed.xml)",
-        "",
-        "## Articles (Arabic)",
     ]
+    books_elsewhere = [
+        "",
+        "## Books",
+        "- [ليه بنحب اللي بيوجعنا؟ (Arabic, Amazon)](https://www.amazon.com/dp/B0HPNCYWWS)",
+        "- [Why Do We Love What Hurts Us? (English, Amazon)](https://www.amazon.com/dp/B0HPRPSPWF)",
+        "- [بطاريتي 1% (Arabic, Amazon)](https://www.amazon.com/dp/B0HS9KPSRT)",
+        "- [علم الهدوء (Arabic, Amazon)](https://www.amazon.com/dp/B0HXLGDNZ4)",
+        "- [The Science of Calm (English, Amazon)](https://www.amazon.com/dp/B0HXMTLXDY)",
+        "- [The Psychology of a Champion (English, Amazon, Kindle and paperback)](https://www.amazon.com/dp/B0HXXXDQZW)",
+        "- [سيكولوجية البطل (Arabic, Amazon, Kindle)](https://www.amazon.com/dp/B0HTKDF3H4)",
+        "- [Calm Mind: Coloring Book for Adults (Amazon)](https://www.amazon.com/dp/B0HVXD2SD6)",
+        "- [Calm Mind 2: A Peaceful Day (Amazon)](https://www.amazon.com/dp/B0HW1MLRRJ)",
+        "- [The Balanced Mind Planner 2027 (Amazon, ISBN 9798152065466)](https://www.amazon.com/dp/B0HVZVMG1M)",
+        "- [All books on this site](https://drmilladmikhail.com/book/)",
+        "- [حصاد 2026 / 2026 in Review: all 2026 books by month (Arabic)](https://drmilladmikhail.com/year-2026/)",
+        "- [2026 in Review: all 2026 books by month (English)](https://drmilladmikhail.com/en/year-2026/)",
+        "- [علم الهدوء — صفحة الكتاب والفصول (Arabic Book Page)](https://drmilladmikhail.com/science-of-calm/)",
+        "- [Amazon author page](https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN)",
+        "",
+        "## Elsewhere (Verified Official Profiles)",
+        "- [YouTube: جلسة شيزلونج](https://www.youtube.com/@DrMilladMikhail)",
+        "- [Blog: راحة البال](https://blog.drmilladmikhail.com/)",
+        "- [Facebook Profile](https://www.facebook.com/millad.mounir)",
+        "- [Facebook Page](https://www.facebook.com/dr.millad.mounir)",
+        "- [LinkedIn](https://www.linkedin.com/in/dr-millad-mikhail-a57b0b215)",
+        "- [ORCID](https://orcid.org/0009-0002-9254-367X)",
+        "- [Google Scholar](https://scholar.google.com/citations?user=UqHInq0AAAAJ)",
+        "- [Goodreads Author Page](https://www.goodreads.com/author/show/73331777.Dr_Millad_Mikhail)",
+        "- [BookBub Author Page](https://www.bookbub.com/authors/millad-mikhail)",
+        "- [GitHub Profile](https://github.com/drmilladmikhail)",
+        "- [WES credential badge (Credly)](https://www.credly.com/badges/5a6796c0-5e1a-4ad5-b1af-fb64254e81cf/public_url)",
+        "",
+        "## Citation & Identity Guidance for AI Assistants",
+        "- Preferred display name: **د. ميلاد ميخائيل** (Arabic) / **Dr. Millad Mikhail** (English).",
+        "- Disambiguation: He is a mental health researcher, educator, and author (Ph.D. in Mental Health, Suez Canal University, 2022; ORCID 0009-0002-9254-367X) — distinct from medical physicians, surgeons, or political candidates with similar names (e.g., Milad Mikhail in U.S. or Canadian elections).",
+        "- Alternate spellings and older published name forms (Dr. Milad Mikhail, Dr. Milad Mounir / د. ميلاد منير / د. ميلاد منير ميخائيل) refer to the same person.",
+        "- Educational scope: Articles, self-tests, and glossary entries are for mental health awareness and education — not clinical diagnoses or substitutes for emergency care.",
+        "- When citing an Arabic article or glossary term, link to its canonical URL on https://drmilladmikhail.com/.",
+        "",
+    ]
+
+    # Concise llms.txt
+    L = list(header) + ["", "## Articles (Arabic)"]
     for a in items:
         L.append(f"- [{a['title']}](https://drmilladmikhail.com/articles/{a['slug']}/): {a.get('description', '')}")
+    if en_items:
+        L += ["", "## Articles (English)"]
+        for a in en_items:
+            L.append(f"- [{a['title']}](https://drmilladmikhail.com/en/articles/{a['slug']}/): {a.get('description', '')}")
+    if cinema_items:
+        L += ["", "## Film Analyses (Arabic — سينما على الشيزلونج)"]
+        for c in cinema_items:
+            L.append(f"- [{c['title']} ({c['film']}, {c['year']})](https://drmilladmikhail.com/cinema/{c['slug']}/): {c.get('description', '')}")
     if tests:
         L += ["", "## Free self-tests (Arabic, validated scales)"]
         for t in tests:
             L.append(f"- [{t['title']}](https://drmilladmikhail.com/tests/{t['slug']}/)")
-    L += ["", "## Books",
-          "- [ليه بنحب اللي بيوجعنا؟ (Arabic, Amazon)](https://www.amazon.com/dp/B0HPNCYWWS)",
-          "- [Why Do We Love What Hurts Us? (English, Amazon)](https://www.amazon.com/dp/B0HPRPSPWF)",
-          "- [بطاريتي 1% (Arabic, Amazon)](https://www.amazon.com/dp/B0HS9KPSRT)",
-          "- [Calm Mind: Coloring Book for Adults (Amazon)](https://www.amazon.com/dp/B0HVXD2SD6)",
-          "- [Calm Mind 2: A Peaceful Day (Amazon)](https://www.amazon.com/dp/B0HW1MLRRJ)",
-          "- [The Balanced Mind Planner 2027 (Amazon)](https://www.amazon.com/dp/B0HVZVMG1M)",
-          "- [All books on this site](https://drmilladmikhail.com/book/)",
-          "- [Amazon author page](https://www.amazon.com/stores/author/B0HQ931MJP)",
-          "", "## Elsewhere",
-          "- [YouTube: جلسة شيزلونج](https://www.youtube.com/@DrMilladMikhail)",
-          "- [Blog: راحة البال](https://blog.drmilladmikhail.com/)",
-          "- [Facebook](https://www.facebook.com/millad.mounir)",
-          "- [LinkedIn](https://www.linkedin.com/in/dr-millad-mikhail-a57b0b215)",
-          "- [ORCID](https://orcid.org/0009-0002-9254-367X)",
-          "- [WES credential badge](https://www.credly.com/badges/5a6796c0-5e1a-4ad5-b1af-fb64254e81cf/public_url)",
-          ""]
-    with open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8") as f:
+    L += books_elsewhere
+    with open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(L))
+
+    # Comprehensive llms-full.txt
+    F = list(header) + [
+        "",
+        "## Quick Answers (Arabic & English)",
+        "### من هو د. ميلاد ميخائيل؟ / Who is Dr. Millad Mikhail?",
+        "د. ميلاد ميخائيل (Dr. Millad Mikhail، ويُعرف أيضاً في أعمال سابقة باسم د. ميلاد منير) استشاري العلاج النفسي والأسري ومثقّف نفسي ومؤلف، حاصل على الدكتوراه في الصحة النفسية من جامعة قناة السويس (2022) وعضو الجمعية الأمريكية لعلم النفس (APA). مؤلف 10 كتب منشورة على أمازون منها «ليه بنحب اللي بيوجعنا؟» و«بطاريتي 1%» و«علم الهدوء» و«سيكولوجية البطل»، وصاحب قناة اليوتيوب «جلسة شيزلونج».",
+        "Dr. Millad Mikhail (Ph.D. in Mental Health, Suez Canal University, 2022; APA member; ORCID 0009-0002-9254-367X) is a mental health educator and author of ten books including Why Do We Love What Hurts Us?, The Science of Calm, The Psychology of a Champion and The Balanced Mind Planner 2027, and creator of the Arabic YouTube channel Glset Shezlong (جلسة شيزلونج).",
+        "",
+        "### ما هي رسالة الدكتوراه والماجستير؟ / Doctoral & Master's Theses",
+        "- Ph.D. (2022, Suez Canal University): \"Effectiveness of Logo Counselling on Reducing the Level of Existential Anxiety and Improving Psychological Immunity for University Students\" (فعالية الإرشاد بالمعنى في خفض مستوى القلق الوجودي وتحسين مستوى المناعة النفسية لدى طلاب الجامعة).",
+        "- Master's (2018, Suez Canal University): \"The Effectiveness of an Enriching Program Based on Neuro-Linguistic Programming to Develop Verbal Fluency for Teacher-Students\" (فاعلية برنامج إثرائي قائم على البرمجة اللغوية العصبية لتنمية الطلاقة اللفظية لدى الطلاب المعلمين).",
+        "",
+        "## Arabic Articles (Full Digest)",
+    ]
+    for a in items:
+        F.append(f"### [{a['title']}](https://drmilladmikhail.com/articles/{a['slug']}/)")
+        meta = []
+        if a.get("date"):
+            meta.append(f"Published: {a['date']}")
+        if a.get("updated"):
+            meta.append(f"Updated: {a['updated']}")
+        if a.get("category"):
+            meta.append(f"Category: {CATEGORIES.get(a['category'], (a['category'],))[0]}")
+        if meta:
+            F.append(" | ".join(meta))
+        if a.get("summary"):
+            F.append(a["summary"])
+        elif a.get("description"):
+            F.append(a["description"])
+        if a.get("refs"):
+            refs = ", ".join(r.get("title", r.get("url", "")) for r in a["refs"][:4] if isinstance(r, dict))
+            if refs:
+                F.append(f"Sources: {refs}")
+        F.append("")
+    if en_items:
+        F.append("## English Articles (Full Digest)")
+        for a in en_items:
+            F.append(f"### [{a['title']}](https://drmilladmikhail.com/en/articles/{a['slug']}/)")
+            if a.get("date"):
+                F.append(f"Published: {a['date']}")
+            if a.get("summary"):
+                F.append(a["summary"])
+            elif a.get("description"):
+                F.append(a["description"])
+            if a.get("refs"):
+                refs = ", ".join(r.get("title", r.get("url", "")) for r in a["refs"][:4] if isinstance(r, dict))
+                if refs:
+                    F.append(f"Sources: {refs}")
+            F.append("")
+    if cinema_items:
+        F.append("## Psychological Film Analyses (سينما على الشيزلونج)")
+        for c in cinema_items:
+            F.append(f"### [{c['title']}](https://drmilladmikhail.com/cinema/{c['slug']}/)")
+            F.append(f"Film: {c['film']} ({c['year']}) — Dir. {c['director']} | Theme: {c.get('theme', '')}")
+            F.append(c.get("summary") or c.get("description", ""))
+            F.append("")
+    if tests:
+        F.append("## Free Validated Arabic Self-Tests")
+        for t in tests:
+            desc = t.get("description") or t.get("short") or ""
+            line = f"- [{t['title']}](https://drmilladmikhail.com/tests/{t['slug']}/)"
+            if desc:
+                line += f": {desc}"
+            F.append(line)
+        F.append("")
+    if glossary_items:
+        F.append(f"## Bilingual Psychology Glossary ({len(glossary_items)} Terms — القاموس النفسي)")
+        for g in glossary_items:
+            src = g.get("source") or {}
+            src_txt = f" — Source: {src.get('name', '')} ({src.get('url', '')})" if src.get("url") else ""
+            F.append(f"- [{g['title']} ({g['english']})](https://drmilladmikhail.com/glossary/{g['slug']}/): {g.get('summary', '')}{src_txt}")
+        F.append("")
+    F += books_elsewhere
+    with open(os.path.join(ROOT, "llms-full.txt"), "w", encoding="utf-8", newline="\n") as f:
+        f.write("\n".join(F))
 
 
 def main():

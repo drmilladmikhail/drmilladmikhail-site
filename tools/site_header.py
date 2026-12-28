@@ -41,6 +41,7 @@ GROUPS = [
         ("/shelf/", "رفّ الترشيحات"),
         ("/book/", "كتبي"),
         ("/glossary/", "القاموس النفسي"),
+        ("/difference-between/", "الفرق بين… (مقارنات)"),
         ("/research/", "مرصد الأبحاث النفسية"),
         ("/family/", "التوعية الأسرية والزوجية"),
         ("https://blog.drmilladmikhail.com/", "المدونة"),
@@ -55,6 +56,7 @@ GROUPS = [
         ("/exercise/", "تمرين الأسبوع"),
         ("/challenges/", "تحديات قصيرة"),
         ("/feelings/", "عجلة المشاعر"),
+        ("/battery-check/", "بطاريتك كام %؟ (كارت للستوري)"),
         ("/game/", "لعبة بطاريتي 1%"),
         ("/relationship-check/", "علاقتك صحية؟"),
         ("/relationship-map/", "خريطة العلاقة: اختبار للاتنين"),
@@ -126,7 +128,7 @@ TOPBAR = f'''<a class="skip-link" href="#main">تخطّى للمحتوى</a>
       <a href="/tests/">اختبارات نفسية</a>
       <a href="/paths/">مسارات التعلّم</a>
 {_dropdown("تمارين وأدوات", GROUPS[1][1][1:])}
-{_dropdown("مكتبتي", [EXPLORE, BRAIN_EXPLORER, SAVED, RESEARCH_LIBRARY] + [GROUPS[0][1][i] for i in (2, 3, 4, 5, 6, 7, 8, 9)])}
+{_dropdown("مكتبتي", [EXPLORE, BRAIN_EXPLORER, SAVED, RESEARCH_LIBRARY] + [GROUPS[0][1][i] for i in (2, 3, 4, 5, 6, 7, 8, 9, 10)])}
 {_dropdown("عن د. ميلاد", GROUPS[2][1] + [PLATFORM])}
       <a class="lang" href="/en/" hreflang="en" lang="en">English</a>
     </nav>

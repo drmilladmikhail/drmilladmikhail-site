@@ -245,7 +245,11 @@
         acc[k] = acc[k] || { s: 0, n: 0 }; acc[k].s += v; acc[k].n += 1;
       });
       var res = cfg.scales.map(function (sc) {
-        var a = acc[sc.key], v = sc.agg === 'sum' ? a.s : a.s / a.n;
+        // optional "keys": one scale built from several item groups (e.g. MSPSS total over its 3 subscales)
+        var a = sc.keys ? sc.keys.reduce(function (t, k) { return { s: t.s + acc[k].s, n: t.n + acc[k].n }; }, { s: 0, n: 0 }) : acc[sc.key];
+        var v = sc.agg === 'sum' ? a.s : a.s / a.n;
+        // optional "round": band on the value as shown (rounded to sc.dec), so a shown 5.1 never lands in the 3–5 band
+        if (sc.round) v = Math.round(v * Math.pow(10, sc.dec)) / Math.pow(10, sc.dec);
         var band = sc.bands.filter(function (b) { return v >= b[0] - 1e-9; }).pop();
         return { sc: sc, v: v, band: band, rel: (v - sc.min) / (sc.max - sc.min) };
       });

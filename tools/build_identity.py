@@ -35,11 +35,11 @@ SCHOLAR = "https://scholar.google.com/citations?user=UqHInq0AAAAJ"
 GOODREADS = "https://www.goodreads.com/author/show/73331777.Dr_Millad_Mikhail"
 BOOKBUB = "https://www.bookbub.com/authors/millad-mikhail"
 FACEBOOK = "https://www.facebook.com/millad.mounir"
-AMAZON_AUTHOR = "https://www.amazon.com/stores/author/B0HQ931MJP"
+AMAZON_AUTHOR = "https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN"
 BOOK_AR = "https://www.amazon.com/dp/B0HPNCYWWS"
 BOOK_EN = "https://www.amazon.com/dp/B0HPRPSPWF"
 OG_PHOTO = f"{SITE}/assets/og/about.jpg"  # share card with his official photo
-ABOUT_UPDATED = "2026-12-19"  # profile links (BookBub, Amazon, Facebook) added; photo 2026-12-15; books 2026-12-14
+ABOUT_UPDATED = "2026-12-27"  # The Psychology of a Champion added; 2026-12-24 English edition The Science of Calm added; «علم الهدوء» added to books; profile links (BookBub, Amazon, Facebook) added; photo 2026-12-15; books 2026-12-14
 
 SCU = {"@type": "CollegeOrUniversity", "name": "Suez Canal University", "alternateName": "جامعة قناة السويس"}
 TANTA = {"@type": "CollegeOrUniversity", "name": "Tanta University", "alternateName": "جامعة طنطا"}
@@ -113,7 +113,7 @@ def about_page(ba, page, write):
     nav, cld = crumbs([("الرئيسية", "/"), ("عن د. ميلاد ميخائيل", None)])
     desc = ("د. ميلاد ميخائيل (Dr. Millad Mikhail)، استشاري العلاج النفسي والأسري، حاصل على الدكتوراه في الصحة النفسية "
             "من جامعة قناة السويس، عضو الجمعية الأمريكية لعلم النفس (APA)، ومؤلف كتب «ليه بنحب اللي بيوجعنا؟» ونسخته الإنجليزي، "
-            "و«بطاريتي 1%»، وكتابي التلوين Calm Mind وCalm Mind 2، وأجندة The Balanced Mind Planner 2027.")
+            "و«بطاريتي 1%»، و«علم الهدوء» ونسخته الإنجليزي، وThe Psychology of a Champion، وكتابي التلوين Calm Mind وCalm Mind 2، وأجندة The Balanced Mind Planner 2027.")
     body = f'''  <section class="page-hero">
     <div class="wrap narrow">
       {nav}
@@ -133,7 +133,7 @@ def about_page(ba, page, write):
             <li>دكتوراه في الصحة النفسية، جامعة قناة السويس (2022)</li>
             <li>عضو الجمعية الأمريكية لعلم النفس (APA)</li>
             <li>مؤهلات مقيّمة أمريكيًا من WES</li>
-            <li>مؤلف 6 كتب منشورة على أمازون (<a href="#books">أسماءها تحت</a>)</li>
+            <li>مؤلف 9 كتب منشورة على أمازون (<a href="#books">أسماءها تحت</a>)</li>
           </ul>
         </div>
       </div>
@@ -149,11 +149,14 @@ def about_page(ba, page, write):
         <li><a href="https://www.amazon.com/dp/B0HPNCYWWS" target="_blank" rel="noopener">«ليه بنحب اللي بيوجعنا؟»</a>: عن نمط التعلّق واختيار شريك الحياة (Kindle، بالعربي).</li>
         <li><a href="https://www.amazon.com/dp/B0HPRPSPWF" target="_blank" rel="noopener" lang="en" dir="ltr">Why Do We Love What Hurts Us?</a>: النسخة الإنجليزي من نفس الكتاب (Kindle و<a href="https://www.amazon.com/dp/B0HPSQM1CV" target="_blank" rel="noopener">ورقي</a>).</li>
         <li><a href="https://www.amazon.com/dp/B0HS9KPSRT" target="_blank" rel="noopener">«بطاريتي 1%»</a>: إزاي تشحن نفسك من جديد وتلاقي معنى لحياتك (Kindle، بالعربي).</li>
+        <li><a href="/science-of-calm/">«علم الهدوء»</a>: إزاي تفهم عقلك وتنظم مشاعرك وترجع لهدوئك وقت القلق والتوتر، مع خطة 30 يوم (Kindle، بالعربي، 2026).</li>
+        <li><a href="https://www.amazon.com/dp/B0HXMTLXDY" target="_blank" rel="noopener" lang="en" dir="ltr">The Science of Calm</a>: النسخة الإنجليزي من «علم الهدوء» (Kindle، 2026).</li>
+        <li><a href="https://www.amazon.com/dp/B0HXXXDQZW" target="_blank" rel="noopener" lang="en" dir="ltr">The Psychology of a Champion</a>: 7 مهارات يومية للصلابة النفسية والتركيز والمرونة (Kindle و<a href="https://www.amazon.com/dp/B0HXV3LM1D" target="_blank" rel="noopener">ورقي</a>، بالإنجليزي، 2026).</li>
         <li><a href="https://www.amazon.com/dp/B0HVXD2SD6" target="_blank" rel="noopener" lang="en" dir="ltr">Calm Mind</a>: كتاب تلوين للكبار (ورقي، بالإنجليزي).</li>
         <li><a href="https://www.amazon.com/dp/B0HW1MLRRJ" target="_blank" rel="noopener" lang="en" dir="ltr">Calm Mind 2: A Peaceful Day</a>: الكتاب التاني في سلسلة Calm Mind (ورقي، بالإنجليزي).</li>
         <li><a href="https://www.amazon.com/dp/B0HVZVMG1M" target="_blank" rel="noopener" lang="en" dir="ltr">The Balanced Mind Planner 2027</a>: أجندة 2027 للتوازن النفسي (ورقي، بالإنجليزي).</li>
       </ul>
-      <p>كل الكتب مع تفاصيلها في <a href="/book/">صفحة الكتب</a>، وعلى <a href="https://www.amazon.com/stores/author/B0HQ931MJP" target="_blank" rel="noopener">صفحة المؤلف في أمازون</a>.</p>
+      <p>كل الكتب مع تفاصيلها في <a href="/book/">صفحة الكتب</a>، وعلى <a href="https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN" target="_blank" rel="noopener">صفحة المؤلف في أمازون</a>.</p>
 
       <h2>مجالات الاهتمام</h2>
       <ul class="id-list">
@@ -167,7 +170,7 @@ def about_page(ba, page, write):
       <ul class="link-grid">
         <li><a href="/about/qualifications/"><b>المؤهلات العلمية</b><span>الدرجات العلمية والتقييم الأمريكي (WES).</span></a></li>
         <li><a href="/about/publications/"><b>الرسائل العلمية والأبحاث</b><span>رسالة الدكتوراه والماجستير وأبحاث المؤتمرات.</span></a></li>
-        <li><a href="/book/"><b>الكتب</b><span>«ليه بنحب اللي بيوجعنا؟» و«بطاريتي 1%» وCalm Mind وأجندة 2027.</span></a></li>
+        <li><a href="/book/"><b>الكتب</b><span>«ليه بنحب اللي بيوجعنا؟» و«بطاريتي 1%» و«علم الهدوء» وThe Psychology of a Champion وCalm Mind وأجندة 2027.</span></a></li>
         <li><a href="/articles/"><b>المقالات</b><span>مقالات مبسّطة بمراجع علمية.</span></a></li>
         <li><a href="/family/"><b>التوعية الأسرية والزوجية</b><span>كل محتوى العلاقات والزواج في مكان واحد.</span></a></li>
         <li><a href="/contact/"><b>تواصل</b><span>للجلسات أو التعاون أو الأسئلة.</span></a></li>
@@ -186,11 +189,11 @@ def about_page(ba, page, write):
         <li><a href="{BLOG}" rel="me noopener" target="_blank">مدونة «راحة البال»</a></li>
         <li><a href="/en/about/" hreflang="en" lang="en">About Dr. Millad Mikhail (English)</a></li>
       </ul>
-      <p class="id-updated">آخر تحديث للصفحة: <time datetime="{ABOUT_UPDATED}">19 ديسمبر 2026</time></p>
+      <p class="id-updated">آخر تحديث للصفحة: <time datetime="{ABOUT_UPDATED}">27 ديسمبر 2026</time></p>
     </div>
   </section>'''
     ld = page_ld("ProfilePage", url, "عن د. ميلاد ميخائيل", desc, cld, {
-        "dateModified": ABOUT_UPDATED,
+        "dateModified": f"{ABOUT_UPDATED}T00:00:00+02:00",
         "primaryImageOfPage": {"@id": identity_ld.PHOTO["@id"]},
         "mainEntity": person_core({"jobTitle": "Mental Health Educator and Author", "description": desc, "knowsLanguage": ["ar", "en"],
                                    "alumniOf": [SCU, TANTA],
@@ -200,7 +203,7 @@ def about_page(ba, page, write):
     html_ = page("about", "نبذة وسيرة مهنية · " + TITLE_AR, desc, body, ld, og=OG_PHOTO)
     html_ = re.sub(r'<meta property="og:image:alt" content="[^"]*">',
                    '<meta property="og:image:alt" content="صورة د. ميلاد ميخائيل (Dr. Millad Mikhail)">', html_, count=1)
-    html_ = html_.replace('<link rel="canonical"', f'<link rel="alternate" hreflang="ar" href="{url}">\n<link rel="alternate" hreflang="en" href="{SITE}/en/about/">\n<link rel="canonical"', 1)
+    html_ = html_.replace('<link rel="canonical"', f'<link rel="alternate" hreflang="ar" href="{url}">\n<link rel="alternate" hreflang="en" href="{SITE}/en/about/">\n<link rel="alternate" hreflang="x-default" href="{url}">\n<link rel="alternate" type="text/plain" title="LLMs.txt" href="{SITE}/llms.txt">\n<link rel="canonical"', 1)
     write("about", html_)
 
 
@@ -279,6 +282,19 @@ def publications_page(ba, page, write):
     parts = [{"@type": "Thesis", "name": t["ar"], "alternateName": t["en"], "inLanguage": "ar", "datePublished": t["year"],
               "author": {"@id": PERSON_ID}, "inSupportOf": t["degree"],
               "sourceOrganization": SCU} for t in THESES]
+    parts.append({
+        "@type": "ScholarlyArticle",
+        "name": "فعالية برنامج قائم على نظرية الإرشاد بالمعنى في تحسين مستوى المناعة النفسية لدى طلاب الجامعة",
+        "inLanguage": "ar",
+        "datePublished": "2025-09",
+        "author": {"@id": PERSON_ID},
+        "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.21608/jfes.2025.455071"},
+        "isPartOf": {"@type": "Periodical", "name": "مجلة كلية التربية بالإسماعيلية، جامعة قناة السويس"},
+        "sameAs": [
+            "https://doi.org/10.21608/jfes.2025.455071",
+            "https://search.mandumah.com/Record/1619934",
+        ],
+    })
     ld = page_ld("WebPage", url, "الرسائل العلمية والأبحاث", desc, cld, {"about": {"@id": PERSON_ID}, "hasPart": parts})
     write("about/publications", page("about/publications", "الرسائل العلمية والأبحاث", desc, body, ld))
 
@@ -304,6 +320,7 @@ def family_page(ba, page, write):
       <ul class="link-grid">
         <li><a href="/partner/"><b>سلسلة «شريكي محيّرني»</b><span>حلقات عن الشريك الصعب، مع اختبار يساعدك تحدد تبدأ منين.</span></a></li>
         <li><a href="/relationship-check/"><b>علاقتك صحية؟</b><span>علامات خضرا وحمرا في العلاقة، في دقيقتين.</span></a></li>
+        <li><a href="/relationship-map/"><b>خريطة العلاقة: اختبار التوافق للاتنين</b><span>كل واحد يجاوب لوحده وتطلع لكم خريطة بنقط القوة والخلافات المتوقعة.</span></a></li>
         <li><a href="/tests/attachment-style/"><b>اختبار نمط التعلق</b><span>اعرف نمطك وإزاي بيأثر على اختياراتك.</span></a></li>
         <li><a href="/worksheets/"><b>أوراق تمرين مجانية</b><span>تمارين تطبعها وتكتب فيها لوحدك أو مع شريكك.</span></a></li>
       </ul>
@@ -335,13 +352,13 @@ def en_about_page():
     footer = re.sub(r'href="#(?!main")([^"]+)"', r'href="/en/#\1"', footer)
     url = f"{SITE}/en/about/"
     desc = ("Dr. Millad Mikhail, PhD — mental health educator and author. Ph.D. in Mental Health (Suez Canal University, 2022), "
-            "member of the American Psychological Association (APA), author of six books: “Why Do We Love What Hurts Us?” "
-            "(Arabic and English editions), «بطاريتي 1%», Calm Mind, Calm Mind 2 and The Balanced Mind Planner 2027.")
+            "member of the American Psychological Association (APA), author of nine books: “Why Do We Love What Hurts Us?” "
+            "(Arabic and English editions), «بطاريتي 1%», «علم الهدوء» and its English edition The Science of Calm, The Psychology of a Champion, Calm Mind, Calm Mind 2 and The Balanced Mind Planner 2027.")
     cld = {"@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE}/en/"},
         {"@type": "ListItem", "position": 2, "name": "About"}]}
     ld = page_ld("ProfilePage", url, "About Dr. Millad Mikhail", desc, cld, {
-        "dateModified": ABOUT_UPDATED,
+        "dateModified": f"{ABOUT_UPDATED}T00:00:00+02:00",
         "primaryImageOfPage": {"@id": identity_ld.PHOTO["@id"]},
         "mainEntity": person_core({"jobTitle": "Mental Health Educator and Author", "description": desc,
                                    "alumniOf": [SCU, TANTA], "knowsLanguage": ["ar", "en"],
@@ -359,7 +376,12 @@ def en_about_page():
 <meta name="description" content="{esc(desc)}">
 <link rel="alternate" hreflang="ar" href="{SITE}/about/">
 <link rel="alternate" hreflang="en" href="{url}">
+<link rel="alternate" hreflang="x-default" href="{SITE}/about/">
 <link rel="canonical" href="{url}">
+<link rel="alternate" type="text/plain" title="LLMs.txt" href="{SITE}/llms.txt">
+<meta property="og:site_name" content="Dr. Millad Mikhail">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_EG">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="{url}">
 <meta property="og:title" content="About Dr. Millad Mikhail, PhD">
@@ -394,7 +416,7 @@ def en_about_page():
         <picture><source srcset="/assets/millad-mikhail-photo.webp" type="image/webp"><img src="/assets/millad-mikhail-photo.jpg" width="160" height="160" alt="Photo of Dr. Millad Mikhail" loading="eager"></picture>
         <div>
           <p class="id-name">Dr. Millad Mikhail, PhD <span lang="ar" dir="rtl">· د. ميلاد ميخائيل</span></p>
-          <p>Also known in Arabic media as <span lang="ar" dir="rtl">د. ميلاد منير</span> (Dr. Milad Mounir).</p>
+          <p>Also known in Arabic media as <span lang="ar" dir="rtl">د. ميلاد منير</span> (Dr. Milad Mounir), and sometimes spelled Dr. Milad Mikhail in English.</p>
         </div>
       </div>
       <h2>Biography</h2>
@@ -402,16 +424,19 @@ def en_about_page():
       <p>His qualifications have been evaluated by World Education Services (WES), and he is a member of the American Psychological Association (APA). He is currently taking graduate psychology courses as a visiting student at the JFK School of Psychology, National University (USA).</p>
       <p>He hosts the Arabic YouTube channel «جلسة شيزلونج» (Glset Shezlong). On this website he publishes free Arabic articles, self-tests and worksheets.</p>
       <h2 id="books">Books</h2>
-      <p>Dr. Millad Mikhail is the author of these six books, all published on Amazon:</p>
+      <p>Dr. Millad Mikhail is the author of these nine books, all published on Amazon:</p>
       <ul class="id-list">
         <li><a href="https://www.amazon.com/dp/B0HPNCYWWS" target="_blank" rel="noopener" lang="ar" dir="rtl">«ليه بنحب اللي بيوجعنا؟»</a>: on attachment and choosing a life partner (Arabic, Kindle).</li>
         <li><a href="{BOOK_EN}" target="_blank" rel="noopener">Why Do We Love What Hurts Us?</a>: the English edition of the same book (Kindle and <a href="https://www.amazon.com/dp/B0HPSQM1CV" target="_blank" rel="noopener">paperback</a>).</li>
         <li><a href="https://www.amazon.com/dp/B0HS9KPSRT" target="_blank" rel="noopener" lang="ar" dir="rtl">«بطاريتي 1%»</a>: on burnout and finding meaning (Arabic, Kindle).</li>
+        <li><a href="/science-of-calm/" hreflang="ar" lang="ar" dir="rtl">«علم الهدوء»</a> (The Science of Calm): on understanding anxiety and stress, regulating emotions and building a calm routine, with a 30-day plan (Arabic, Kindle, 2026).</li>
+        <li><a href="https://www.amazon.com/dp/B0HXMTLXDY" target="_blank" rel="noopener">The Science of Calm</a>: the English edition of the same book (Kindle, 2026).</li>
+        <li><a href="https://www.amazon.com/dp/B0HXXXDQZW" target="_blank" rel="noopener">The Psychology of a Champion</a>: 7 everyday skills for mental toughness, focus and resilience, with a 30-day playbook (Kindle and <a href="https://www.amazon.com/dp/B0HXV3LM1D" target="_blank" rel="noopener">paperback</a>, 2026).</li>
         <li><a href="https://www.amazon.com/dp/B0HVXD2SD6" target="_blank" rel="noopener">Calm Mind</a>: a coloring book for adults (paperback).</li>
         <li><a href="https://www.amazon.com/dp/B0HW1MLRRJ" target="_blank" rel="noopener">Calm Mind 2: A Peaceful Day</a>: the second Calm Mind coloring book (paperback).</li>
         <li><a href="https://www.amazon.com/dp/B0HVZVMG1M" target="_blank" rel="noopener">The Balanced Mind Planner 2027</a>: a weekly and monthly planner for mental well-being (paperback).</li>
       </ul>
-      <p>See them all on the <a href="https://www.amazon.com/stores/author/B0HQ931MJP" target="_blank" rel="noopener">Amazon author page</a> or the <a href="/book/" hreflang="ar">books page</a> (Arabic).</p>
+      <p>See them all on the <a href="https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN" target="_blank" rel="noopener">Amazon author page</a>, the <a href="/book/" hreflang="ar">books page</a> (Arabic), or month by month on <a href="/en/year-2026/">2026 in Review</a>.</p>
       <h2>Education</h2>
       <ol class="q-timeline">
 {rows}
@@ -430,7 +455,7 @@ def en_about_page():
         <li><a href="{ORCID}" rel="me noopener" target="_blank">ORCID</a></li>
         <li><a href="/about/" hreflang="ar" lang="ar">عن د. ميلاد ميخائيل (العربية)</a></li>
       </ul>
-      <p class="id-updated">Last updated: <time datetime="{ABOUT_UPDATED}">December 19, 2026</time></p>
+      <p class="id-updated">Last updated: <time datetime="{ABOUT_UPDATED}">December 27, 2026</time></p>
     </div>
   </section>
 </main>

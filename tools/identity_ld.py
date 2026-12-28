@@ -24,7 +24,7 @@ PERSON_URL = SITE + "/about/"
 SAME_AS = [
     "https://www.youtube.com/@DrMilladMikhail",
     "https://www.youtube.com/channel/UCTR2Y82KQ3743gUk6GgsIgA",
-    "https://www.amazon.com/stores/author/B0HQ931MJP",
+    "https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN",
     "https://www.linkedin.com/in/dr-millad-mikhail-a57b0b215",
     "https://www.facebook.com/millad.mounir",  # his Facebook profile (permanent address of the share link he sent 2026-12-17; checked 2026-12-19)
     "https://www.facebook.com/dr.millad.mounir",  # his public Facebook page (links to drmilladmikhail.com and his YouTube; checked 2026-12-19)
@@ -34,20 +34,23 @@ SAME_AS = [
     "https://www.goodreads.com/author/show/73331777.Dr_Millad_Mikhail",
     "https://scholar.google.com/citations?user=UqHInq0AAAAJ",
     "https://www.bookbub.com/authors/millad-mikhail",  # BookBub author profile (claimed 2026-12-17; checked 2026-12-19)
+    "https://github.com/drmilladmikhail",  # Official GitHub profile README (published 2026-12-23)
 ]
 # His official photo (2026-12-15, his ask: the photo Google and AI tools show for him).
 # Same graduation photo as on Google Scholar, Goodreads and Amazon Author Central.
 PHOTO = {
     "@type": "ImageObject",
     "@id": SITE + "/#photo",
+    "name": "دكتور ميلاد ميخائيل — Dr. Millad Mikhail",
     "url": SITE + "/assets/millad-mikhail-photo.jpg",
     "contentUrl": SITE + "/assets/millad-mikhail-photo.jpg",
     "width": 1200,
     "height": 1200,
-    "caption": "Dr. Millad Mikhail (د. ميلاد ميخائيل)",
+    "caption": "صورة دكتور ميلاد ميخائيل (د. ميلاد ميخائيل — Dr. Millad Mikhail)",
+    "representativeOfPage": True,
 }
 ALT_NAMES = [
-    "د. ميلاد ميخائيل", "دكتور ميلاد ميخائيل", "Millad Mikhail", "Milad Mikhail", "DR. Millad Mikhail",
+    "د. ميلاد ميخائيل", "دكتور ميلاد ميخائيل", "Millad Mikhail", "Milad Mikhail", "Dr. Milad Mikhail", "DR. Millad Mikhail",
     "Millad Mounir Mikhail", "Milad Mounir Mikhail", "Dr. Milad Mounir", "Milad Mounir",
     "د. ميلاد منير ميخائيل", "ميلاد منير ميخائيل", "دكتور ميلاد منير", "د. ميلاد منير", "ميلاد منير",
 ]
@@ -113,7 +116,7 @@ def apply_page(t):
 
 # ---- Links between the profile pages, books and articles ("who wrote this?" in one click) ----
 HUB_PAGES = {"about": "/about/", "about/qualifications": "/about/qualifications/",
-             "about/publications": "/about/publications/", "book": "/book/", "battery": "/book/",
+             "about/publications": "/about/publications/", "book": "/book/", "battery": "/book/", "science-of-calm": "/book/",
              "articles": "/articles/", "family": "/family/"}
 HUB_LINKS = [("/about/", "النبذة والسيرة المهنية"), ("/about/qualifications/", "المؤهلات العلمية"),
              ("/about/publications/", "الرسائل والأبحاث"), ("/book/", "الكتب"),

@@ -4,6 +4,7 @@
   start/index.html    «ابدأ من هنا» — a guide to everything free on the site
   book/index.html     «الكتب» — a calm library page for both books (not a sales page)
   battery/index.html  «بطاريتي 1%» — coming-soon page for the next book
+  science-of-calm/index.html  «علم الهدوء» — book page with its chapters
 
 Run:  python3 tools/build_pages.py   (build_articles.py also calls it)
 Lists (latest articles, tests, video topics) are read from the site's data files,
@@ -79,6 +80,9 @@ def start_page():
                               ("ask", "اسأل من غير اسمك", "ابعت سؤالك المحرج، ومحدش هيعرف مين بعت."),
                               ("feelings", "عجلة المشاعر", "مش عارف تسمّي إحساسك؟ اختار لونه."),
                               ("relationship-check", "علاقتك صحية؟", "علامات خضرا وحمرا في العلاقة، في دقيقتين."),
+                              ("relationship-map", "خريطة العلاقة: اختبار للاتنين", "اختبار توافق للمخطوبين والمتجوزين يطلع لكم نقط القوة والخلافات المتوقعة."),
+                              ("myth-fact", "خرافة أم حقيقة؟", "صحّح أفكار شائعة عن النفسية والعلاج في دقيقتين."),
+                              ("your-path", "مسارك النهارده", "اختر إحساسك دلوقتي وخد خطوة عملية تناسب يومك."),
                               ("challenges", "تحديات قصيرة", "مهمة صغيرة كل يوم من 3 لـ 7 أيام."),("glossary", "القاموس النفسي", "معاني المصطلحات النفسية وأمثلة من الحياة اليومية."),
                               ("worksheets", "أوراق تمرين مجانية", "تمارين تطبعها وتكتب فيها."),
                               ("roundup", "خلاصة كل شهر", "كل اللي نزل في الشهر في صفحة واحدة.")):
@@ -155,6 +159,27 @@ BATTERY_CHAPTERS = [
     ("الفصل التامن", "خطة الطوارئ: لما البطارية تفضى تاني", "علامات الإنذار بتاعتك، وخطة ترجعلها في أي وقت."),
     ("الخاتمة", "عهد مع نفسي", ""),
 ]
+# «علم الهدوء» (Kindle, Dec 24 2026). Chapter titles as in the book's manuscript.
+CALM_BOOK_CHAPTERS = [
+    ("الفصل الأول", "عقلك جهاز إنذار بيشتغل زيادة عن اللزوم", "الفرق بين الخطر الحقيقي والإحساس بالخطر."),
+    ("الفصل التاني", "الفكرة اللي بتتكرر في دماغك", "إزاي تمسك الفكرة اللي بتلف بيك وفخاخ التفكير، وتلاقي تفسير أعدل."),
+    ("الفصل التالت", "المشاعر مش عدوّك", "المشاعر رسايل، وتسميتها بتهدّيها."),
+    ("الفصل الرابع", "جسمك بيقول الحاجة اللي عقلك مش بيقولها", "تهدّي جسمك بالزفير الطويل وتفهم إشاراته."),
+    ("الفصل الخامس", "الزحمة الخارجية وأثرها على الداخل", "تقلل زحمة الموبايل والمعلومات وتدّي دماغك فرصة يهدى."),
+    ("الفصل السادس", "الحدود وقول «لأ» من غير ذنب", "تقول «لأ» بهدوء وتحط حدودك."),
+    ("الفصل السابع", "اللطف مع النفس", "تكلم نفسك بلطف بدل القسوة."),
+    ("الفصل التامن", "الهدوء كعادة يومية", "روتين صغير للصبح وجوه اليوم وآخره."),
+    ("خطة 30 يوم", "خطة 30 يوم للهدوء", "تمرين صغير كل يوم لمدة 4 أسابيع، وجدول تتابع بيه نفسك."),
+    ("الخاتمة", "مش مطلوب تكون هادي طول الوقت", ""),
+]
+# Kindle ASINs from the KDP bookshelf (both live Dec 24 2026).
+CALM_BOOK_ASIN = "B0HXLGDNZ4"
+CALM_BOOK_EN_ASIN = "B0HXMTLXDY"  # English edition: The Science of Calm
+CALM_BOOK_EN = f"https://www.amazon.com/dp/{CALM_BOOK_EN_ASIN}"
+CALM_BOOK_BUY = f"https://www.amazon.com/dp/{CALM_BOOK_ASIN}" if CALM_BOOK_ASIN else "https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN"
+CALM_BOOK_GALLERY = [("ch1-alarm", "إنفوجرافيك من الفصل الأول: الإنذار ولا الخطر؟"),
+                     ("ch4-long-exhale", "إنفوجرافيك من الفصل الرابع: تمرين الزفير الطويل في 4 خطوات"),
+                     ("ch7-self-compassion", "إنفوجرافيك من الفصل السابع: اللطف مع النفس")]
 
 
 def chapters_html(chapters):
@@ -186,6 +211,7 @@ def book_page():
       <p class="kicker-g">الكتب</p>
       <h1>كتب د. ميلاد ميخائيل</h1>
       <p class="lead">كتب عملية بالعامية المصرية وبالإنجليزي، فيها قصص ورسومات وتمارين، عن الحب والتعلّق والبحث عن المعنى والهدوء والتوازن النفسي.</p>
+      <p class="note-free">جديد: <a href="/year-2026/">حصاد 2026، كل كتبي اللي نزلت السنة دي في صفحة واحدة</a></p>
     </div>
   </section>
   <section class="section">
@@ -235,6 +261,46 @@ def book_page():
       </article>
       <h3 class="sec-h">جوه الكتاب</h3>
       <ol class="chapters">{chapters_html(BATTERY_CHAPTERS)}</ol>
+      <article class="book-row book-soon" id="science-of-calm">
+        <picture class="book-cover">
+          <source srcset="/assets/science-of-calm-cover.webp" type="image/webp">
+          <img src="/assets/science-of-calm-cover.jpg" width="480" height="766" alt="غلاف كتاب علم الهدوء" loading="lazy">
+        </picture>
+        <div>
+          <p class="badge-soon">جديد</p>
+          <h2>علم الهدوء</h2>
+          <p class="sub">كيف تفهم عقلك، وتنظم مشاعرك، وتستعيد سلامك الداخلي</p>
+          <p>كتاب عملي بالعامية المصرية عن القلق والتوتر: إيه اللي بيحصل جوه دماغك وجسمك، وإزاي ترجع لهدوئك خطوة خطوة. كل فصل فيه تمرين وورقة عمل وإنفوجرافيك، وفي الآخر خطة 30 يوم للهدوء. وليه نسخة إنجليزي اسمها <span lang="en" dir="ltr">The Science of Calm</span>.</p>
+          <div class="actions">
+            <a class="btn primary" href="{CALM_BOOK_BUY}" target="_blank" rel="noopener">النسخة العربي (Kindle)</a>
+            <a class="btn" href="{CALM_BOOK_EN}" target="_blank" rel="noopener" lang="en">English edition</a>
+            <a class="btn" href="/science-of-calm/">اعرف أكتر</a>
+          </div>
+        </div>
+      </article>
+      <h3 class="sec-h">جوه الكتاب</h3>
+      <ol class="chapters">{chapters_html(CALM_BOOK_CHAPTERS)}</ol>
+      <article class="book-row book-soon" id="psychology-of-a-champion">
+        <picture class="book-cover">
+          <source srcset="/assets/psychology-of-a-champion-cover.webp" type="image/webp">
+          <img src="/assets/psychology-of-a-champion-cover.jpg" width="480" height="720" alt="غلاف كتاب The Psychology of a Champion" loading="lazy">
+        </picture>
+        <div>
+          <p class="badge-soon">جديد</p>
+          <h2 lang="en">The Psychology of a Champion</h2>
+          <p class="sub">7 مهارات يومية للصلابة النفسية والتركيز والمرونة (بالإنجليزي)</p>
+          <p>البطل مش اللي عمره ما خسر، البطل اللي فاكر هو بدأ ليه وبيكمّل حتى في الأيام الصعبة. الكتاب بيبني 7 أعمدة، عمود في كل فصل: الهدف، وعقلية النمو، والانضباط، والتركيز، والتحكم في المشاعر، والصلابة النفسية، والقدرة على القيام بعد الوقوع.</p>
+          <ul class="ticks">
+            <li>تمارين في كل فصل، واختبارات بسيطة تقيس بيها نفسك</li>
+            <li>في الآخر خطة 30 يوم تطبّق فيها اللي اتعلمته</li>
+            <li>Kindle وكتاب ورقي</li>
+          </ul>
+          <div class="actions">
+            <a class="btn primary" href="https://www.amazon.com/dp/B0HXXXDQZW" target="_blank" rel="noopener">اشتري الكتاب (Kindle)</a>
+            <a class="btn" href="https://www.amazon.com/dp/B0HXV3LM1D" target="_blank" rel="noopener">النسخة الورقي</a>
+          </div>
+        </div>
+      </article>
       <article class="book-row book-soon" id="calm-mind">
         <picture class="book-cover">
           <source srcset="/assets/calm-mind-cover.webp" type="image/webp">
@@ -294,15 +360,15 @@ def book_page():
           </div>
         </div>
       </article>
-      {ba.share_block(SITE + "/book/", "كتب د. ميلاد ميخائيل: ليه بنحب اللي بيوجعنا؟ وبطاريتي 1% وCalm Mind وأجندة 2027", "شارك الصفحة")}
+      {ba.share_block(SITE + "/book/", "كتب د. ميلاد ميخائيل: ليه بنحب اللي بيوجعنا؟ وبطاريتي 1% وعلم الهدوء وThe Psychology of a Champion وCalm Mind وأجندة 2027", "شارك الصفحة")}
     </div>
   </section>'''
-    import books_ld  # all six books, same list as the profile pages (2026-12-14)
+    import books_ld  # all nine books, same list as the profile pages (2026-12-14)
     ld = [{"@context": "https://schema.org", **b} for b in books_ld.books(
               {"@id": f"{SITE}/#person", "@type": "Person", "name": "Dr. Millad Mikhail"})] + [
           {"@context": "https://schema.org", "@type": "FAQPage",
            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}]
-    write("book", page("book", "الكتب", "كتب د. ميلاد ميخائيل: «ليه بنحب اللي بيوجعنا؟» عن نمط التعلق واختيار شريك الحياة، و«بطاريتي 1%» عن الإرهاق النفسي والمعنى، وكتب التلوين Calm Mind، وأجندة 2027 للتوازن النفسي.", body, ld))
+    write("book", page("book", "الكتب", "كتب د. ميلاد ميخائيل: «ليه بنحب اللي بيوجعنا؟» عن نمط التعلق واختيار شريك الحياة، و«بطاريتي 1%» عن الإرهاق النفسي والمعنى، و«علم الهدوء» عن القلق والتوتر، وThe Psychology of a Champion عن الصلابة النفسية، وكتب التلوين Calm Mind، وأجندة 2027 للتوازن النفسي.", body, ld))
 
 
 # ------------------------------------------------------------------ battery
@@ -332,6 +398,7 @@ def battery_page():
       <ol class="chapters">{chapters_html(BATTERY_CHAPTERS)}</ol>
       <h2 class="sec-h">وكمان جرّب دول</h2>
       <ul class="link-grid">
+        <li><a href="/battery-check/"><b>بطاريتك النفسية كام <span dir="ltr">%</span> النهارده؟</b><span>اختبار سريع في دقيقة + بطاقة نتيجة جاهزة للستوري وواتساب.</span></a></li>
         <li><a href="/game/"><b>لعبة «بطاريتي <span dir="ltr">1%</span>»</b><span>عيش يوم كامل وشوف إيه اللي بيشحنك وإيه اللي بيسحب منك.</span></a></li>
         <li><a href="/tests/wellbeing-who5/"><b>مؤشر الرفاهية النفسية (WHO-5)</b><span>طاقتك ومزاجك عاملين إيه آخر أسبوعين؟</span></a></li>
         <li><a href="/videos/#immunity"><b>فيديوهات المناعة النفسية</b><span>إزاي تقف تاني بعد الضغوط.</span></a></li>
@@ -346,6 +413,65 @@ def battery_page():
           "author": {"@id": f"{SITE}/#person", "@type": "Person", "name": "Dr. Millad Mikhail"},
           "image": f"{SITE}/assets/battery-cover.jpg", "description": "إزاي تشحن نفسك من جديد وتلاقي معنى لحياتك."}
     write("battery", page("battery", "بطاريتي 1%", "«بطاريتي 1%»: كتاب جديد لـ د. ميلاد ميخائيل عن إزاي تشحن نفسك من جديد وتلاقي معنى لحياتك. متاح على أمازون كيندل.", body, ld))
+
+
+# ------------------------------------------------------------------ science of calm («علم الهدوء»)
+def calm_book_page():
+    gallery = "\n".join(
+        f'<figure><picture><source srcset="/assets/science-of-calm-{n}.webp" type="image/webp">'
+        f'<img src="/assets/science-of-calm-{n}.jpg" width="600" height="849" alt="{esc(a)}" loading="lazy" decoding="async" '
+        f'style="aspect-ratio:auto;object-fit:contain"></picture></figure>' for n, a in CALM_BOOK_GALLERY)
+    body = f'''  <section class="section">
+    <div class="wrap">
+      <article class="book-row book-soon">
+        <picture class="book-cover">
+          <source srcset="/assets/science-of-calm-cover.webp" type="image/webp">
+          <img src="/assets/science-of-calm-cover.jpg" width="480" height="766" alt="غلاف كتاب علم الهدوء لـ د. ميلاد ميخائيل">
+        </picture>
+        <div>
+          <p class="badge-soon">جديد</p>
+          <h1>علم الهدوء</h1>
+          <p class="sub">كيف تفهم عقلك، وتنظم مشاعرك، وتستعيد سلامك الداخلي</p>
+          <p>لو بتصحى شايل همّ حاجة مش عارف اسمها، أو دماغك مش بيبطّل تفكير، الكتاب ده معمول ليك. كتاب عملي بالعامية المصرية، بيشرح ببساطة إيه اللي بيحصل جوه دماغك وجسمك وقت القلق والتوتر، وإزاي ترجع لهدوئك خطوة خطوة.</p>
+          <p>كل فصل فيه شرح بسيط، ومواقف من الحياة، وتمرين، وورقة عمل، وإنفوجرافيك يلخّص الفكرة. وفي الآخر «خطة 30 يوم للهدوء» بجدول متابعة.</p>
+          <p><b>متاح دلوقتي على أمازون كيندل.</b> تقدر تقراه على تطبيق Kindle المجاني على الموبايل أو الكمبيوتر. وفيه كمان نسخة إنجليزي اسمها <span lang="en" dir="ltr">The Science of Calm</span>.</p>
+          <div class="actions">
+            <a class="btn primary" href="{CALM_BOOK_BUY}" target="_blank" rel="noopener">اشتري الكتاب على أمازون</a>
+            <a class="btn" href="{CALM_BOOK_EN}" target="_blank" rel="noopener" lang="en">English edition</a>
+            <a class="btn" href="/book/">كل كتبي</a>
+          </div>
+        </div>
+      </article>
+      <h2 class="sec-h">جوه الكتاب</h2>
+      <ol class="chapters">{chapters_html(CALM_BOOK_CHAPTERS)}</ol>
+      <h2 class="sec-h">من إنفوجرافيك الكتاب</h2>
+      <div class="gallery">{gallery}</div>
+      <h2 class="sec-h">وكمان جرّب دول</h2>
+      <ul class="link-grid">
+        <li><a href="/calm/"><b>دقايق هدوء</b><span>موسيقى هادية وكتابة لنفسك وانت بتسمع.</span></a></li>
+        <li><a href="/tests/anxiety-gad7/"><b>مقياس القلق (GAD-7)</b><span>قلقك عامل إيه آخر أسبوعين؟</span></a></li>
+        <li><a href="/life-tools/overthinking-path/"><b>مسار التفكير الزائد</b><span>تمرين تفاعلي للأفكار اللي بتلف في دماغك.</span></a></li>
+        <li><a href="/life-tools/before-i-say-yes/"><b>قبل ما أقول «أيوه»</b><span>تمرين يساعدك تحط حدودك.</span></a></li>
+        <li><a href="/articles/"><b>المقالات</b><span>مقال جديد كل اتنين وخميس.</span></a></li>
+      </ul>
+      <div class="safety-note" role="note">
+        <p><b>الكتاب للتوعية ومش بديل عن متخصص.</b> لو القلق مأثّر على نومك أو شغلك أو علاقاتك بشكل كبير، كلّم متخصص. ولو عندك أفكار تأذي بيها نفسك، كلّم حد فورًا: مصر <a href="tel:16328">16328</a> · أمريكا <a href="tel:988">988</a>.</p>
+      </div>
+      {ba.share_block(SITE + "/science-of-calm/", "علم الهدوء — كتاب جديد لـ د. ميلاد ميخائيل", "شارك الصفحة")}
+    </div>
+  </section>'''
+    ld = {"@context": "https://schema.org", "@type": "Book", "@id": f"{SITE}/book/#science-of-calm", "name": "علم الهدوء",
+          "alternateName": "The Science of Calm", "inLanguage": "ar", "url": f"{SITE}/science-of-calm/",
+          "datePublished": "2026-12-24", "bookFormat": "https://schema.org/EBook",
+          "author": {"@id": f"{SITE}/#person", "@type": "Person", "name": "Dr. Millad Mikhail"},
+          "image": f"{SITE}/assets/science-of-calm-cover.jpg",
+          "description": "كيف تفهم عقلك، وتنظم مشاعرك، وتستعيد سلامك الداخلي.",
+          "workTranslation": {"@id": f"{SITE}/book/#science-of-calm-en"}}
+    if CALM_BOOK_ASIN:
+        ld["sameAs"] = [f"https://www.amazon.com/dp/{CALM_BOOK_ASIN}"]
+    write("science-of-calm", page("science-of-calm", "علم الهدوء",
+                                  "«علم الهدوء»: كتاب جديد لـ د. ميلاد ميخائيل بالعامية المصرية عن القلق والتوتر، وإزاي تفهم عقلك وتنظم مشاعرك وترجع لهدوئك خطوة خطوة، مع خطة 30 يوم. متاح على أمازون كيندل.",
+                                  body, ld, og=f"{SITE}/assets/og/science-of-calm.jpg"))
 
 
 # ------------------------------------------------------------------ questions
@@ -558,6 +684,7 @@ def relationship_check_page():
       <div class="note-box">
         <h2>يعني إيه علاقة صحية؟</h2>
         <p>مفيش علاقة مثالية، وكل الناس بتختلف وبتتخانق. الفرق إن العلاقة الصحية فيها احترام وأمان وكلام مفتوح، والاختلاف فيها مش بيتحول لخوف أو تحكم أو إهانة. القايمة دي مبنية على علامات الإنذار اللي بتنشرها جهات زي loveisrespect ومراكز السيطرة على الأمراض الأمريكية (CDC) ومنظمة الصحة العالمية، وهي للتوعية ومش مقياس تشخيصي.</p>
+        <p>لو مرتبط أو مخطوب وعايز تختبر التوافق بينكم سوا، <a href="/relationship-map/">جرّب خريطة العلاقة: اختبار التوافق للاتنين</a>.</p>
       </div>
       {ba.share_block(SITE + "/relationship-check/", "علاقتك صحية؟ علامات خضرا وحمرا في دقيقتين — د. ميلاد ميخائيل", "شارك الصفحة")}
     </div>
@@ -612,10 +739,21 @@ def worksheets_page():
       <h1>مكتبة أوراق التمرين</h1>
       <p class="lead">تمارين نفسية مجانية تطبعها وتكتب فيها، عن الحب والعلاقات والمشاعر والعناية بالنفس. كل ورقة صفحتين، بالعامية، ومن غير تسجيل ولا إيميل.</p>
       <p class="privacy">✍️ الكتابة بالإيد بتخليك تبطّأ وتفكر. اطبعها، أو افتحها على التابلت واكتب عليها.</p>
+      <div class="actions" style="margin-top:16px">
+        <a class="btn primary" href="/worksheets/interactive/">جديد: املأ أوراق العمل أونلاين واطبعها PDF</a>
+      </div>
     </div>
   </section>
   <section class="section">
     <div class="wrap">
+      <div class="note-box" style="margin-bottom:22px">
+        <h2>أوراق العمل التفاعلية الجديدة (املأ أونلاين أو احفظ PDF)</h2>
+        <p>تقدر تملى 4 أوراق عمل تفاعلية مباشرة على جهازك بخصوصية كاملة وتطبعها أو تحفظها PDF (بإجاباتك أو نسخة فارغة): <strong>تفكيك الأفكار المزعجة (CBT)</strong>، <strong>خريطة الحدود الشخصية</strong>، <strong>خطة نوبة القلق (5-4-3-2-1)</strong>، و<strong>متابع الطاقة والمزاج الأسبوعي</strong>.</p>
+        <div class="actions">
+          <a class="btn primary" href="/worksheets/interactive/">افتح أوراق العمل التفاعلية</a>
+          <a class="btn" href="/battery-check/">اقيس بطاريتك النفسية كام %؟</a>
+        </div>
+      </div>
       <nav class="vchips" aria-label="أقسام الأوراق">{chips}</nav>
       {blocks}
       <div class="safety-note" role="note">
@@ -632,6 +770,404 @@ def worksheets_page():
     write("worksheets", page("worksheets", "مكتبة أوراق التمرين (PDF مجاني)",
                              "أوراق تمرين نفسية مجانية بالعامية تطبعها وتكتب فيها: حدودك في الحب، القلق لما محدش يرد، يوميات المشاعر، خطة اليوم الصعب، وأكتر.",
                              body, ld))
+
+
+# ------------------------------------------------------------------ battery-check (shareable result cards)
+def battery_check_page():
+    """Quick 8-question psychological battery check + HD Story/Square PNG card studio."""
+    body = '''  <section class="bc-stage">
+    <div id="bc-app" class="bc-app">
+      <div class="bc-panel">
+        <section id="bc-screen-intro" class="bc-screen active" aria-labelledby="bc-intro-title">
+          <div class="bc-intro-grid">
+            <div>
+              <p class="bc-eyebrow">أداة تفاعلية مستوحاة من كتاب «بطاريتي 1%»</p>
+              <h1 id="bc-intro-title">بطاريتك النفسية كام % النهارده؟</h1>
+              <p class="bc-sub">في أقل من دقيقة، اكتشف مستوى طاقتك الحقيقي دلوقتي، وإيه أكتر جانب بيسحب منك الشحن — وخذ بطاقة أنيقة جاهزة للمشاركة على ستوري إنستجرام أو واتساب.</p>
+              <div class="bc-features">
+                <div class="bc-feat"><strong>8 أسئلة سريعة</strong><span>بالعامية المريحة وبدون مصطلحات طبية معقّدة.</span></div>
+                <div class="bc-feat"><strong>تحليل 4 جوانب</strong><span>الجسم والنوم، الذهن، المشاعر، والعلاقات.</span></div>
+                <div class="bc-feat"><strong>كارت جاهز للمشاركة</strong><span>تحميل فوري بجودة عالية مقاس ستوري أو بوست.</span></div>
+              </div>
+              <div class="bc-cta-row">
+                <button id="bc-btn-start" type="button" class="bc-btn bc-btn-primary">اقيس بطاريتي دلوقتي ←</button>
+                <button id="bc-btn-demo" type="button" class="bc-btn bc-btn-secondary">معاينة سريعة لكارت النتيجة</button>
+              </div>
+              <p class="bc-privacy"><span aria-hidden="true">🔒</span><span>خصوصية كاملة 100%: إجاباتك بتتحسب على جهازك فقط ولا يتم حفظها أو إرسالها لأي سيرفر.</span></p>
+            </div>
+            <div class="bc-hero-visual" aria-hidden="true">
+              <div style="font-size:12px;color:#e5b963;font-weight:700">نموذج بطاقة النتيجة</div>
+              <div class="bc-battery-graphic"><div class="bc-battery-fill" id="bc-hero-fill"></div></div>
+              <div class="bc-hero-pct" id="bc-hero-pct">34%</div>
+              <div class="bc-hero-label" id="bc-hero-label">بطاريتي منخفضة… محتاج أفصل</div>
+              <div class="bc-hero-caption">تقدر تختار شكل الكارت (ستوري أو مربع) ولونه وتحمّله بضغطة واحدة.</div>
+              <div style="font-size:11.5px;color:#8ba0b8">drmilladmikhail.com</div>
+            </div>
+          </div>
+        </section>
+
+        <section id="bc-screen-quiz" class="bc-screen" aria-labelledby="bc-question">
+          <div class="bc-quiz-top">
+            <div class="bc-quiz-meta">
+              <span id="bc-dim-tag" class="bc-dim-tag">الجسم والنوم</span>
+              <span id="bc-step-counter" class="bc-step-counter">سؤال 1 من 8</span>
+            </div>
+            <button id="bc-btn-exit" type="button" class="bc-btn bc-btn-secondary" style="padding:7px 14px;font-size:12.5px">البداية</button>
+          </div>
+          <div id="bc-progress-track" class="bc-progress-track" role="progressbar" aria-valuemin="1" aria-valuemax="8" aria-valuenow="1">
+            <div id="bc-progress-bar" class="bc-progress-bar"></div>
+          </div>
+          <h2 id="bc-question" class="bc-question"></h2>
+          <div id="bc-options" class="bc-options" role="radiogroup" aria-labelledby="bc-question"></div>
+          <div class="bc-quiz-nav">
+            <button id="bc-btn-prev" type="button" class="bc-btn bc-btn-secondary">→ السؤال السابق</button>
+            <button id="bc-btn-next" type="button" class="bc-btn bc-btn-primary" disabled>السؤال التالي ←</button>
+          </div>
+        </section>
+
+        <section id="bc-screen-result" class="bc-screen" aria-labelledby="bc-res-title">
+          <div class="bc-result-grid">
+            <div>
+              <p class="bc-eyebrow">نتيجتك دلوقتي</p>
+              <div class="bc-res-head">
+                <div id="bc-res-pct" class="bc-pct-big">34%</div>
+                <div>
+                  <h2 id="bc-res-title" class="bc-res-title"></h2>
+                  <div id="bc-res-badge" class="bc-res-badge"></div>
+                </div>
+              </div>
+              <p id="bc-res-summary" class="bc-res-summary"></p>
+              <div class="bc-breakdown">
+                <h3>تفاصيل الشحن في 4 جوانب</h3>
+                <div id="bc-breakdown-bars"></div>
+              </div>
+              <div class="bc-tip">
+                <strong id="bc-tip-title"></strong>
+                <p id="bc-tip-body"></p>
+              </div>
+              <div id="bc-crisis-box" class="bc-crisis" role="note">
+                <strong>ملاحظة مهمّة لسلامتك:</strong> لو حاسس إن الإرهاق واصل لمرحلة صعبة جدًا أو بتراودك أفكار بأذى النفس، إنت مش مضطر تشيل ده لوحدك. تواصل فورًا مع خط الدعم النفسي <strong>16328</strong> (مصر) أو <strong>988</strong> (أمريكا) أو صفحة <a href="/help-now/">المساعدة العاجلة</a>.
+              </div>
+              <div class="bc-callout">
+                <div><strong>حابب تفهم أعمق ليه طاقتك بتخلص وإزاي تشحنها؟</strong></div>
+                <div style="color:#c7d0dd">الأداة دي للتوعية والوعي الذاتي ومش بديل عن التقييم الطبي، وتقدر تكمل رحلتك من هنا:</div>
+                <div class="bc-callout-links">
+                  <a href="/battery/">كتاب «بطاريتي 1%»</a>
+                  <span style="opacity:.4">•</span>
+                  <a href="/worksheets/interactive/#mood">متابع الطاقة الأسبوعي PDF</a>
+                  <span style="opacity:.4">•</span>
+                  <a href="/discover-feelings/">اكتشف مشاعرك</a>
+                  <span style="opacity:.4">•</span>
+                  <a href="/tests/">باقي الاختبارات</a>
+                </div>
+              </div>
+              <div style="margin-top:16px">
+                <button id="bc-btn-retake" type="button" class="bc-btn bc-btn-secondary">إعادة الاختبار</button>
+              </div>
+            </div>
+
+            <aside class="bc-studio" aria-label="تخصيص وتحميل بطاقة النتيجة">
+              <div class="bc-studio-head">
+                <h2>بطاقة نتيجتك جاهزة للمشاركة</h2>
+                <span style="font-size:12px;color:#e5b963;font-weight:700">HD PNG</span>
+              </div>
+              <p class="bc-studio-sub">خصّص الشكل واللون وحمّل الصورة فورًا للستوري أو واتساب.</p>
+              <div class="bc-ctrl">
+                <span class="bc-ctrl-label">مقاس البطاقة</span>
+                <div class="bc-seg" role="group" aria-label="اختيار مقاس البطاقة">
+                  <button type="button" class="bc-seg-btn active" data-bc-format="story">ستوري (9:16)</button>
+                  <button type="button" class="bc-seg-btn" data-bc-format="square">بوست مربع (1:1)</button>
+                </div>
+              </div>
+              <div class="bc-ctrl">
+                <span class="bc-ctrl-label">لون البطاقة</span>
+                <div class="bc-seg three" role="group" aria-label="اختيار لون البطاقة">
+                  <button type="button" class="bc-seg-btn active" data-bc-theme="navy">كحلي وذهبي</button>
+                  <button type="button" class="bc-seg-btn" data-bc-theme="emerald">زمردي هادي</button>
+                  <button type="button" class="bc-seg-btn" data-bc-theme="cream">كريمي دافئ</button>
+                </div>
+              </div>
+              <div class="bc-ctrl">
+                <label class="bc-ctrl-label" for="bc-name-input">اسمك على الكارت (اختياري)</label>
+                <input id="bc-name-input" class="bc-input" type="text" maxlength="24" placeholder="مثال: سارة أو أحمد (سيبه فاضي لو تحب)">
+                <label class="bc-toggle">
+                  <span>إظهار تفاصيل الجوانب الأربعة على الكارت</span>
+                  <input id="bc-toggle-details" type="checkbox" checked>
+                </label>
+              </div>
+              <div class="bc-canvas-stage">
+                <canvas id="bc-share-canvas" width="1080" height="1920" aria-label="معاينة بطاقة نتيجتك"></canvas>
+              </div>
+              <div class="bc-share-actions">
+                <button id="bc-btn-download" type="button" class="bc-btn bc-btn-gold">تحميل الصورة بجودة عالية (PNG)</button>
+                <div class="bc-share-row2">
+                  <button id="bc-btn-share" type="button" class="bc-btn bc-btn-primary">مشاركة فورية</button>
+                  <button id="bc-btn-copy" type="button" class="bc-btn bc-btn-secondary">نسخ نص واتساب</button>
+                </div>
+              </div>
+              <div id="bc-toast" class="bc-toast" role="status" aria-live="polite"></div>
+            </aside>
+          </div>
+        </section>
+      </div>
+      <p class="bc-disclaimer">هذا المقياس أداة توعوية سريعة للوعي بالذات ولا يُعد تشخيصًا طبيًا أو نفسيًا.</p>
+    </div>
+  </section>'''
+    ld = {"@context": "https://schema.org", "@type": "WebApplication",
+          "name": "بطاريتك النفسية كام % النهارده؟",
+          "url": f"{SITE}/battery-check/",
+          "inLanguage": "ar",
+          "applicationCategory": "HealthApplication",
+          "operatingSystem": "All",
+          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"},
+          "author": {"@id": f"{SITE}/#person"},
+          "description": "اختبار سريع من 8 أسئلة لقياس مستوى طاقتك النفسية عبر 4 جوانب مع توليد بطاقة نتيجة جاهزة للمشاركة على ستوري إنستجرام وواتساب."}
+    html = page("battery-check", "بطاريتك النفسية كام % النهارده؟ (اختبار + كارت للستوري)",
+                "اختبار سريع في دقيقة واحدة لقياس طاقتك النفسية الآن واستلام بطاقة نتيجة جاهزة للمشاركة على ستوري إنستجرام وواتساب — د. ميلاد ميخائيل.",
+                body, ld)
+    html = html.replace("</head>", '<link rel="stylesheet" href="/assets/battery-check.css">\n</head>', 1)
+    html = html.replace('<script src="/assets/share.js" defer></script>',
+                        '<script src="/assets/battery-check.js" defer></script>\n<script src="/assets/share.js" defer></script>', 1)
+    write("battery-check", html)
+
+
+# ------------------------------------------------------------------ interactive fillable worksheets
+def worksheets_interactive_page():
+    """Interactive fillable & A4 printable PDF worksheets studio at /worksheets/interactive/."""
+    body = '''  <section class="wsi-stage">
+    <div id="wsi-app" class="wsi-app">
+      <div class="wsi-hero">
+        <a class="wsi-backlink" href="/worksheets/">→ العودة لمكتبة أوراق التمرين PDF</a>
+        <p class="wsi-eyebrow">أدوات عملية مجانية للأفراد والمعالجين وطلبة علم النفس</p>
+        <h1>أوراق العمل والتمارين التفاعلية (املأ واطبع PDF)</h1>
+        <p class="wsi-sub">اختار الورقة المناسبة ليك، املأها مباشرة هنا بخصوصية تامة (كل كتاباتك بتتحفظ على جهازك فقط)، أو اطبعها واحفظها كملف <strong>PDF</strong> جاهز للاستخدام الشخصي أو في الجلسات.</p>
+      </div>
+
+      <nav class="wsi-tabs" aria-label="اختيار ورقة العمل التفاعلية">
+        <button type="button" class="wsi-tab active" data-wsi-tab="cbt">
+          <span class="wsi-tab-tag">العلاج المعرفي CBT</span>
+          <strong>ورقة تفكيك الأفكار المزعجة</strong>
+          <span>تحويل الفكرة القاسية لفكرة أهدى وأكثر واقعية في 5 خطوات.</span>
+        </button>
+        <button type="button" class="wsi-tab" data-wsi-tab="boundaries">
+          <span class="wsi-tab-tag">العلاقات والحدود</span>
+          <strong>خريطة الحدود الشخصية</strong>
+          <span>إيه اللي بيستنزفك، وإزاي تقول «لأ» بلطف ومن غير ذنب.</span>
+        </button>
+        <button type="button" class="wsi-tab" data-wsi-tab="panic">
+          <span class="wsi-tab-tag">القلق والتهدئة</span>
+          <strong>خطة التعامل مع نوبة القلق</strong>
+          <span>خريطة أمان سريعة + تمرين التأريض 5-4-3-2-1 وقت الضغط.</span>
+        </button>
+        <button type="button" class="wsi-tab" data-wsi-tab="mood">
+          <span class="wsi-tab-tag">بطاريتي 1%</span>
+          <strong>متابع الطاقة والمزاج الأسبوعي</strong>
+          <span>تتبّع يومي لمدة 7 أيام لاكتشاف مصادر الشحن والاستنزاف.</span>
+        </button>
+      </nav>
+
+      <div class="wsi-toolbar">
+        <span class="wsi-save-status" id="wsi-save-status">🔒 محفوظ تلقائيًا على جهازك فقط</span>
+        <div class="wsi-toolbar-actions">
+          <button id="wsi-print-filled" type="button" class="wsi-btn wsi-btn-gold">🖨️ طباعة / حفظ PDF (بإجاباتي)</button>
+          <button id="wsi-print-blank" type="button" class="wsi-btn wsi-btn-primary">📄 طباعة نسخة فارغة PDF</button>
+          <button id="wsi-clear" type="button" class="wsi-btn wsi-btn-secondary">مسح الورقة الحالية</button>
+        </div>
+      </div>
+
+      <div id="wsi-paper" class="wsi-paper">
+        <article id="wsi-panel-cbt" class="wsi-panel active" aria-labelledby="wsi-title-cbt">
+          <div class="wsi-paper-header">
+            <div>
+              <div class="wsi-kicker">ورقة عمل • العلاج المعرفي السلوكي (CBT)</div>
+              <h2 id="wsi-title-cbt" class="wsi-paper-title">ورقة تفكيك الأفكار المزعجة</h2>
+              <p class="wsi-paper-desc">لما دماغك تشتغل بسيناريوهات سلبية أو لوم قاسي، الورقة دي بتساعدك تفصل بين «الحدث الحقيقي» و«التفسير اللي مخك بناه».</p>
+            </div>
+            <div class="wsi-stamp"><strong>د. ميلاد ميخائيل</strong><span>drmilladmikhail.com</span></div>
+          </div>
+          <div class="wsi-meta-strip">
+            <div><label class="wsi-label" for="wsi-cbt-date">التاريخ / اليوم</label><input id="wsi-cbt-date" data-wsi-field="cbt-date" class="wsi-input" type="text" placeholder="مثال: الثلاثاء — المساء"></div>
+            <div><label class="wsi-label" for="wsi-cbt-mood">المشاعر اللي ظهرت وقتها</label><input id="wsi-cbt-mood" data-wsi-field="cbt-mood" class="wsi-input" type="text" placeholder="مثال: قلق، إحباط، إحساس بالذنب"></div>
+          </div>
+          <div class="wsi-step">
+            <label class="wsi-label" for="wsi-cbt-sit"><span class="wsi-badge">1</span>الموقف بالظبط (زي ما الكاميرا كانت هتصوّره)</label>
+            <p class="wsi-hint">اكتب اللي حصل كحقائق بدون تفسيرات (مين قال إيه؟ فين؟ إمتى؟).</p>
+            <textarea id="wsi-cbt-sit" data-wsi-field="cbt-sit" class="wsi-textarea" placeholder="مثال: بعتّ رسالة لصاحبي ومردّش عليّ بقاله 6 ساعات رغم إنه شافها..."></textarea>
+          </div>
+          <div class="wsi-step">
+            <label class="wsi-label" for="wsi-cbt-thought"><span class="wsi-badge">2</span>الفكرة التلقائية اللي جت في دماغي فورًا</label>
+            <p class="wsi-hint">إيه أكتر جملة مخيفة أو جارحة دماغك قالتها لك في اللحظة دي؟</p>
+            <textarea id="wsi-cbt-thought" data-wsi-field="cbt-thought" class="wsi-textarea" placeholder="مثال: أكيد زعلان مني أو أنا تقيل عليه والناس بتزهق مني..."></textarea>
+            <div class="wsi-range">
+              <span style="font-size:13px;color:#45556c;font-weight:600">مصدّق الفكرة دي بنسبة:</span>
+              <input id="wsi-cbt-before" data-wsi-field="cbt-before" type="range" min="0" max="100" value="80">
+              <span id="wsi-cbt-before-val" class="wsi-range-val">80%</span>
+            </div>
+          </div>
+          <div class="wsi-two-col">
+            <div class="wsi-step">
+              <label class="wsi-label" for="wsi-cbt-for"><span class="wsi-badge">3</span>أدلة واقعية بتأيّد الفكرة</label>
+              <p class="wsi-hint">حقائق فعلية مش تخمينات.</p>
+              <textarea id="wsi-cbt-for" data-wsi-field="cbt-for" class="wsi-textarea" placeholder="إيه اللي شوفته أو سمعته فعلًا؟"></textarea>
+            </div>
+            <div class="wsi-step">
+              <label class="wsi-label" for="wsi-cbt-against"><span class="wsi-badge">4</span>أدلة ضد الفكرة أو احتمالات تانية</label>
+              <p class="wsi-hint">لو صديق عزيز مر بنفس الموقف، هتقوله إيه؟</p>
+              <textarea id="wsi-cbt-against" data-wsi-field="cbt-against" class="wsi-textarea" placeholder="مثال: قبل كده اتأخر في الرد لأنه كان مضغوط في الشغل، ومفيش أي خلاف بيننا..."></textarea>
+            </div>
+          </div>
+          <div class="wsi-step tint-mint">
+            <label class="wsi-label" for="wsi-cbt-bal"><span class="wsi-badge">5</span>الفكرة البديلة الأهدى والأكثر واقعية</label>
+            <p class="wsi-hint">مش لازم تكون إيجابية بشكل مبالغ فيه — المهم تكون عادلة ومنطقية.</p>
+            <textarea id="wsi-cbt-bal" data-wsi-field="cbt-bal" class="wsi-textarea" placeholder="مثال: عدم الرد دلوقتي مش معناه إنه زعلان مني؛ وارد جدًا يكون مشغول، ولو قلقت هسأله بهدوء بكرة."></textarea>
+            <div class="wsi-range">
+              <span style="font-size:13px;color:#15594f;font-weight:600">شدة الضيق بعد التمرين:</span>
+              <input id="wsi-cbt-after" data-wsi-field="cbt-after" type="range" min="0" max="100" value="35">
+              <span id="wsi-cbt-after-val" class="wsi-range-val">35%</span>
+            </div>
+          </div>
+          <div class="wsi-note"><strong>تذكير مهم:</strong> الأفكار مجرد «فرضيات» بيقترحها العقل لحمايتك، مش حقائق نهائية. تكرار التمرين ده 3 مرات في الأسبوع بيدرّب مخك تلقائيًا على الهدوء.</div>
+        </article>
+
+        <article id="wsi-panel-boundaries" class="wsi-panel" aria-labelledby="wsi-title-bnd">
+          <div class="wsi-paper-header">
+            <div>
+              <div class="wsi-kicker">ورقة عمل • العلاقات الصحية — مستوحاة من «ليه بنحب اللي بيوجعنا؟»</div>
+              <h2 id="wsi-title-bnd" class="wsi-paper-title">خريطة الحدود الشخصية</h2>
+              <p class="wsi-paper-desc">الحدود مش سور بتبنيه عشان تبعد الناس؛ الحدود هي «دليل الاستخدام» اللي بيعرّف اللي حواليك إزاي يقربوا منك باحترام ومن غير استنزاف.</p>
+            </div>
+            <div class="wsi-stamp"><strong>د. ميلاد ميخائيل</strong><span>drmilladmikhail.com</span></div>
+          </div>
+          <div class="wsi-two-col">
+            <div class="wsi-step">
+              <label class="wsi-label" for="wsi-bnd-drain"><span class="wsi-badge">1</span>تصرفات بتسحب طاقتي أو بتوجعني</label>
+              <p class="wsi-hint">إيه المواقف اللي بعد ما بتحصل بتحس بضيق أو ندم إنك سكتّ؟</p>
+              <textarea id="wsi-bnd-drain" data-wsi-field="bnd-drain" class="wsi-textarea" placeholder="مثال: مكالمات الشغل بعد 9 بالليل، أو تعليقات نقد على حياتي الخاصة..."></textarea>
+            </div>
+            <div class="wsi-step">
+              <label class="wsi-label" for="wsi-bnd-need"><span class="wsi-badge">2</span>اللي أنا محتاجه بدل ده</label>
+              <p class="wsi-hint">إيه الشكل الصحي والمريح ليك في العلاقة أو الموقف ده؟</p>
+              <textarea id="wsi-bnd-need" data-wsi-field="bnd-need" class="wsi-textarea" placeholder="مثال: محتاج وقت راحة مقفول آخر اليوم، وإن النصيحة تتقال لما أطلبها..."></textarea>
+            </div>
+          </div>
+          <div class="wsi-step">
+            <label class="wsi-label" for="wsi-bnd-script"><span class="wsi-badge">3</span>جملة واضحة وهادئة أستخدمها وقت الموقف</label>
+            <p class="wsi-hint">اضغط على أي صياغة جاهزة تحت عشان تضيفها أو عدّلها بطريقتك:</p>
+            <div class="wsi-chips">
+              <button type="button" class="wsi-chip" data-wsi-insert="wsi-bnd-script" data-wsi-text="أنا مقدّر كلامك، بس مش مرتاح نتكلم في الموضوع ده دلوقتي.">رفض موضوع حساس</button>
+              <button type="button" class="wsi-chip" data-wsi-insert="wsi-bnd-script" data-wsi-text="نفسي أساعدك، بس وقتي وطاقتي الأسبوع ده مش سامحين — نقدر نشوف حل تاني.">الاعتذار عن طلب</button>
+              <button type="button" class="wsi-chip" data-wsi-insert="wsi-bnd-script" data-wsi-text="يهمني علاقتنا تفضل حلوة، عشان كده بوضّحلك إن الطريقة دي بتضايقني.">توضيح حد بهدوء</button>
+              <button type="button" class="wsi-chip" data-wsi-insert="wsi-bnd-script" data-wsi-text="محتاج أفكر شوية قبل ما أرد عليك، هرجعلك بكرة.">طلب مهلة للتفكير</button>
+            </div>
+            <textarea id="wsi-bnd-script" data-wsi-field="bnd-script" class="wsi-textarea" placeholder="اكتب الجملة اللي تقدر تقولها بهدوء بدون تبرير طويل وبدون هجوم..."></textarea>
+          </div>
+          <div class="wsi-two-col">
+            <div class="wsi-step">
+              <label class="wsi-label" for="wsi-bnd-guilt"><span class="wsi-badge">4</span>إيه الفكرة اللي بتخلّيني أحس بالذنب؟</label>
+              <textarea id="wsi-bnd-guilt" data-wsi-field="bnd-guilt" class="wsi-textarea" placeholder="مثال: خايف يزعل مني أو يفتكر إني أناني..."></textarea>
+            </div>
+            <div class="wsi-step tint-mint">
+              <label class="wsi-label" for="wsi-bnd-action"><span class="wsi-badge">5</span>حد واحد صغير هطبّقه الأسبوع ده</label>
+              <textarea id="wsi-bnd-action" data-wsi-field="bnd-action" class="wsi-textarea" placeholder="ابدأ بموقف واحد بسيط وآمن تتدرّب فيه..."></textarea>
+            </div>
+          </div>
+          <div class="wsi-note"><strong>قاعدة ذهبية:</strong> الشعور بعدم الارتياح أول مرة تحط فيها حد طبيعي جدًا ومش معناه إنك غلطان؛ ده بس لأنك بتتعلّم مهارة جديدة.</div>
+        </article>
+
+        <article id="wsi-panel-panic" class="wsi-panel" aria-labelledby="wsi-title-pan">
+          <div class="wsi-paper-header">
+            <div>
+              <div class="wsi-kicker">ورقة عمل • إدارة القلق والتهدئة الفورية</div>
+              <h2 id="wsi-title-pan" class="wsi-paper-title">خطة الطوارئ لنوبة القلق أو الهلع</h2>
+              <p class="wsi-paper-desc">املى الورقة دي وإنت هادي، واحتفظ بها مطبوعة أو على موبايلك — وقت القلق الدماغ بتحتاج خطوات جاهزة وبسيطة بدون تفكير.</p>
+            </div>
+            <div class="wsi-stamp"><strong>د. ميلاد ميخائيل</strong><span>drmilladmikhail.com</span></div>
+          </div>
+          <div class="wsi-two-col">
+            <div class="wsi-step">
+              <label class="wsi-label" for="wsi-pan-signs"><span class="wsi-badge">1</span>إشارات الإنذار المبكر عندي</label>
+              <p class="wsi-hint">جسمك بيعمل إيه أول ما القلق يبدأ يعلى؟</p>
+              <textarea id="wsi-pan-signs" data-wsi-field="pan-signs" class="wsi-textarea" placeholder="مثال: دقات قلب سريعة، نفس قصير، شد في الكتاف، دوخة خفيفة..."></textarea>
+            </div>
+            <div class="wsi-step">
+              <label class="wsi-label" for="wsi-pan-mantra"><span class="wsi-badge">2</span>جمل طمأنة أقرأها لنفسي فورًا</label>
+              <p class="wsi-hint">حقيقة بتهدّي جهازك العصبي وقت الموجة.</p>
+              <textarea id="wsi-pan-mantra" data-wsi-field="pan-mantra" class="wsi-textarea" placeholder="مثال: ده قلق ومش خطر حقيقي — الموجة بتعلى وبتنزل لوحدها خلال دقايق وأنا في أمان الآن."></textarea>
+            </div>
+          </div>
+          <div class="wsi-step">
+            <div class="wsi-label"><span class="wsi-badge">3</span>تمرين التأريض السريع (5 - 4 - 3 - 2 - 1)</div>
+            <p class="wsi-hint">ابدأ بـ 3 أنفاس عميقة (شهيق 4 ثواني — زفير 6 ثواني)، وبعدها رجّع وعيك للحاضر:</p>
+            <div class="wsi-ground-row"><div class="wsi-ground-label">5 حاجات شايفها حواليك</div><input data-wsi-field="pan-g5" class="wsi-input" type="text" placeholder="مثال: الشباك، الكرسي، لون الحائط..."></div>
+            <div class="wsi-ground-row"><div class="wsi-ground-label">4 حاجات لامسها جسمك</div><input data-wsi-field="pan-g4" class="wsi-input" type="text" placeholder="مثال: رجلي على الأرض، قماش هدومي، الكوباية..."></div>
+            <div class="wsi-ground-row"><div class="wsi-ground-label">3 أصوات سامعها دلوقتي</div><input data-wsi-field="pan-g3" class="wsi-input" type="text" placeholder="مثال: صوت التكييف، الشارع بره، نفَسي..."></div>
+            <div class="wsi-ground-row"><div class="wsi-ground-label">حاجتين شاممهم</div><input data-wsi-field="pan-g2" class="wsi-input" type="text" placeholder="مثال: قهوة، هواء، عطر خفيف..."></div>
+            <div class="wsi-ground-row"><div class="wsi-ground-label">حاجة واحدة مريحة أعملها</div><input data-wsi-field="pan-g1" class="wsi-input" type="text" placeholder="مثال: أشرب مية ساقعة، أغسل وشي، أتمشى دقيقتين..."></div>
+          </div>
+          <div class="wsi-step tint-rose">
+            <label class="wsi-label" for="wsi-pan-sup"><span class="wsi-badge">4</span>شبكة الأمان والدعم</label>
+            <div class="wsi-two-col">
+              <input id="wsi-pan-sup" data-wsi-field="pan-sup" class="wsi-input" type="text" placeholder="شخص آمن أقدر أكلمه: الاسم / الرقم">
+              <input data-wsi-field="pan-place" class="wsi-input" type="text" placeholder="مكان أو نشاط بيهدّيني بسرعة">
+            </div>
+            <div style="margin-top:10px;font-size:12.5px;color:#7c3329"><strong>أرقام الطوارئ والدعم العاجل:</strong> خط الدعم النفسي في مصر <strong>16328</strong> • خط الأزمات في أمريكا <strong>988</strong> • أو التوجه لأقرب طوارئ.</div>
+          </div>
+        </article>
+
+        <article id="wsi-panel-mood" class="wsi-panel" aria-labelledby="wsi-title-mood">
+          <div class="wsi-paper-header">
+            <div>
+              <div class="wsi-kicker">ورقة عمل • مستوحاة من كتاب «بطاريتي 1%»</div>
+              <h2 id="wsi-title-mood" class="wsi-paper-title">متابع الطاقة والمزاج الأسبوعي (7 أيام)</h2>
+              <p class="wsi-paper-desc">في دقيقتين كل ليلة، سجّل شحن بطاريتك وإيه اللي سحب منها وإيه اللي شحنها — بعد أسبوع واحد هتكتشف النمط الحقيقي لطاقتك بوضوح.</p>
+            </div>
+            <div class="wsi-stamp"><strong>د. ميلاد ميخائيل</strong><span>drmilladmikhail.com</span></div>
+          </div>
+          <div class="wsi-meta-strip">
+            <div><label class="wsi-label" for="wsi-mood-week">أسبوع يبدأ من تاريخ</label><input id="wsi-mood-week" data-wsi-field="mood-week" class="wsi-input" type="text" placeholder="مثال: السبت 20 ديسمبر"></div>
+            <div><label class="wsi-label" for="wsi-mood-goal">نية هادئة للأسبوع ده</label><input id="wsi-mood-goal" data-wsi-field="mood-goal" class="wsi-input" type="text" placeholder="مثال: أنام قبل 12 وأقلل الشاشات بالليل"></div>
+          </div>
+          <div class="wsi-table-wrap">
+            <table class="wsi-table">
+              <thead>
+                <tr>
+                  <th>اليوم</th>
+                  <th style="width:96px">البطارية %</th>
+                  <th>الشعور الغالب</th>
+                  <th>إيه اللي سحب طاقتي؟</th>
+                  <th>إيه اللي شحنّي؟</th>
+                </tr>
+              </thead>
+              <tbody id="wsi-mood-tbody"></tbody>
+            </table>
+          </div>
+          <div class="wsi-step tint-mint">
+            <label class="wsi-label" for="wsi-mood-rev">ملخص آخر الأسبوع: لاحظت إيه؟</label>
+            <p class="wsi-hint">إيه الحاجة اللي اتكررت إنها بتسحب طاقتك؟ وإيه العادة البسيطة اللي فرقت معاك وعايز تكررها؟</p>
+            <textarea id="wsi-mood-rev" data-wsi-field="mood-rev" class="wsi-textarea" placeholder="اكتب ملاحظتك في نهاية اليوم السابع..."></textarea>
+          </div>
+        </article>
+
+        <div class="wsi-paper-footer">
+          <span>هذه الورقة أداة توعوية ومساعدة ذاتية ولا تغني عن التقييم أو العلاج المتخصص عند الحاجة.</span>
+          <span style="direction:ltr">drmilladmikhail.com/worksheets/interactive</span>
+        </div>
+      </div>
+    </div>
+  </section>'''
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage",
+          "name": "أوراق العمل والتمارين النفسية التفاعلية (PDF)",
+          "url": f"{SITE}/worksheets/interactive/",
+          "inLanguage": "ar",
+          "author": {"@id": f"{SITE}/#person"},
+          "description": "أوراق عمل نفسية عربية قابلة للملء أونلاين بخصوصية تامة أو الطباعة وحفظها كـ PDF: تفكيك الأفكار CBT، خريطة الحدود الصحية، خطة نوبة القلق، ومتابع الطاقة الأسبوعي."}
+    html = page("worksheets/interactive", "أوراق العمل والتمارين النفسية التفاعلية (PDF)",
+                "املأ أوراق العمل النفسية أونلاين بخصوصية كاملة أو اطبعها واحفظها PDF: تفكيك الأفكار CBT، خريطة الحدود الشخصية، خطة نوبة القلق، ومتابع الطاقة الأسبوعي — د. ميلاد ميخائيل.",
+                body, ld)
+    html = html.replace("</head>", '<link rel="stylesheet" href="/assets/worksheets-interactive.css">\n</head>', 1)
+    html = html.replace('<script src="/assets/share.js" defer></script>',
+                        '<script src="/assets/worksheets-interactive.js" defer></script>\n<script src="/assets/share.js" defer></script>', 1)
+    write("worksheets/interactive", html)
 
 
 # ------------------------------------------------------------------ ask anonymously
@@ -824,7 +1360,11 @@ def main():
     relationship_check_page()
     import build_game
     build_game.build(ba, page, write, SITE)
+    battery_check_page()
+    import build_difference_between
+    build_difference_between.build(ba, page, write, SITE)
     worksheets_page()
+    worksheets_interactive_page()
     questions_page()
     csbd_page()
     challenges_page()
@@ -835,7 +1375,10 @@ def main():
     start_page()
     book_page()
     battery_page()
-    print("pages: exercise, stories, shelf, sessions, contact, help-now, privacy, terms, feelings, relationship-check, worksheets, questions, porn-addiction, challenges, start, book, battery")
+    calm_book_page()
+    import build_year_review  # «حصاد 2026» (2026-12-27)
+    build_year_review.build_all(ba, page, write)
+    print("pages: exercise, stories, shelf, sessions, contact, help-now, privacy, terms, feelings, relationship-check, battery-check, worksheets, worksheets/interactive, questions, porn-addiction, challenges, start, book, battery")
 
 
 if __name__ == "__main__":

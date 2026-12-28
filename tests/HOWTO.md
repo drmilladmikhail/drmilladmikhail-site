@@ -16,7 +16,7 @@ Rules (non-negotiable):
 
 Steps:
 1. Add a new dict to `TESTS` in `tools/build_tests.py` (copy the structure of an existing one: slug, title, short, description, icon, minutes, kind, intro, options, items, max, bands, source (APA citation + permission note), note, related, safety). Reverse-keyed items for `kind: "sum"` go in `"reverse": [item numbers]`.
-2. Supported kinds in `assets/quiz.js`: `"sum"` (total score, optional `"multiplier"`, bands) and `"ecr"` (attachment). If a scale needs subscales or mean scores, add a new kind to quiz.js carefully without breaking the existing two, and add any new icon to `ICONS`.
+2. Supported kinds in `assets/quiz.js`: `"sum"` (total score, optional `"multiplier"`, bands) and `"ecr"` (attachment). `"multi"` (subscales; a scale can take `"keys": [..]` to combine several item groups into a total, and `"round": True` to band on the value rounded to `dec`, 2026-12-21). If a scale needs something else, add a new kind to quiz.js carefully without breaking the existing two, and add any new icon to `ICONS`.
 3. Run `python3 tools/build_tests.py` then `python3 tools/build_articles.py` (refreshes sitemap.xml).
 4. Test in a real browser with Playwright (chromium is pre-installed): serve the repo with `python3 -m http.server`, open the new test, answer all-first and all-last options, and check that the score, band and alert are correct by hand calculation. Also re-check one existing test still works. No horizontal scroll at 390px.
 5. Commit ("Add test: <slug>" + trailer "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>") and push to main.
