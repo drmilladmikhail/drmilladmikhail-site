@@ -211,6 +211,7 @@ def book_page():
       <p class="kicker-g">الكتب</p>
       <h1>كتب د. ميلاد ميخائيل</h1>
       <p class="lead">كتب عملية بالعامية المصرية وبالإنجليزي، فيها قصص ورسومات وتمارين، عن الحب والتعلّق والبحث عن المعنى والهدوء والتوازن النفسي.</p>
+      <p class="note-free">جديد: <a href="/year-2026/">حصاد 2026، كل كتبي اللي نزلت السنة دي في صفحة واحدة</a></p>
     </div>
   </section>
   <section class="section">
@@ -367,7 +368,7 @@ def book_page():
               {"@id": f"{SITE}/#person", "@type": "Person", "name": "Dr. Millad Mikhail"})] + [
           {"@context": "https://schema.org", "@type": "FAQPage",
            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}]
-    write("book", page("book", "الكتب", "كتب د. ميلاد ميخائيل: «ليه بنحب اللي بيوجعنا؟» عن نمط التعلق واختيار شريك الحياة، و«بطاريتي 1%» عن الإرهاق النفسي والمعنى، و«علم الهدوء» عن القلق والتوتر، وكتب التلوين Calm Mind، وأجندة 2027 للتوازن النفسي.", body, ld))
+    write("book", page("book", "الكتب", "كتب د. ميلاد ميخائيل: «ليه بنحب اللي بيوجعنا؟» عن نمط التعلق واختيار شريك الحياة، و«بطاريتي 1%» عن الإرهاق النفسي والمعنى، و«علم الهدوء» عن القلق والتوتر، وThe Psychology of a Champion عن الصلابة النفسية، وكتب التلوين Calm Mind، وأجندة 2027 للتوازن النفسي.", body, ld))
 
 
 # ------------------------------------------------------------------ battery
@@ -1375,6 +1376,8 @@ def main():
     book_page()
     battery_page()
     calm_book_page()
+    import build_year_review  # «حصاد 2026» (2026-12-27)
+    build_year_review.build_all(ba, page, write)
     print("pages: exercise, stories, shelf, sessions, contact, help-now, privacy, terms, feelings, relationship-check, battery-check, worksheets, worksheets/interactive, questions, porn-addiction, challenges, start, book, battery")
 
 
