@@ -696,12 +696,20 @@ def render_explore_html(graph: dict) -> str:
 <title>تصفّح شبكة المعرفة | د. ميلاد ميخائيل</title>
 <meta name="description" content="مساحة تفاعلية هادئة لتصفّح المقالات والمشاعر والتمارين والمصطلحات ومقطوعات دقيقة لنفسك في شبكة معرفة نفسية مترابطة.">
 <link rel="canonical" href="{SITE}/explore/">
+<meta property="og:site_name" content="د. ميلاد ميخائيل">
+<meta property="og:locale" content="ar_EG">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{SITE}/explore/">
 <meta property="og:title" content="تصفّح شبكة المعرفة | د. ميلاد ميخائيل">
 <meta property="og:description" content="استكشف الروابط بين مشاعرك، أنماط التعلّق، الحدود الصحية، التمارين العملية، ومقطوعات الهدوء.">
 <meta property="og:image" content="{SITE}/assets/og/home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="تصفّح شبكة المعرفة | د. ميلاد ميخائيل">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="تصفّح شبكة المعرفة | د. ميلاد ميخائيل">
+<meta name="twitter:description" content="استكشف الروابط بين مشاعرك، أنماط التعلّق، الحدود الصحية، التمارين العملية، ومقطوعات الهدوء.">
+<meta name="twitter:image" content="{SITE}/assets/og/home.jpg">
 <meta name="theme-color" content="#0d1526">
 <link rel="preload" href="/assets/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/noto-naskh-arabic-arabic-700-normal.woff2" as="font" type="font/woff2" crossorigin>

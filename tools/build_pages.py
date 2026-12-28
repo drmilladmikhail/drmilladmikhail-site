@@ -211,6 +211,7 @@ def book_page():
       <p class="kicker-g">الكتب</p>
       <h1>كتب د. ميلاد ميخائيل</h1>
       <p class="lead">كتب عملية بالعامية المصرية وبالإنجليزي، فيها قصص ورسومات وتمارين، عن الحب والتعلّق والبحث عن المعنى والهدوء والتوازن النفسي.</p>
+      <p class="note-free">جديد: <a href="/year-2026/">حصاد 2026، كل كتبي اللي نزلت السنة دي في صفحة واحدة</a></p>
     </div>
   </section>
   <section class="section">
@@ -279,6 +280,27 @@ def book_page():
       </article>
       <h3 class="sec-h">جوه الكتاب</h3>
       <ol class="chapters">{chapters_html(CALM_BOOK_CHAPTERS)}</ol>
+      <article class="book-row book-soon" id="psychology-of-a-champion">
+        <picture class="book-cover">
+          <source srcset="/assets/psychology-of-a-champion-cover.webp" type="image/webp">
+          <img src="/assets/psychology-of-a-champion-cover.jpg" width="480" height="720" alt="غلاف كتاب The Psychology of a Champion" loading="lazy">
+        </picture>
+        <div>
+          <p class="badge-soon">جديد</p>
+          <h2 lang="en">The Psychology of a Champion</h2>
+          <p class="sub">7 مهارات يومية للصلابة النفسية والتركيز والمرونة (بالإنجليزي)</p>
+          <p>البطل مش اللي عمره ما خسر، البطل اللي فاكر هو بدأ ليه وبيكمّل حتى في الأيام الصعبة. الكتاب بيبني 7 أعمدة، عمود في كل فصل: الهدف، وعقلية النمو، والانضباط، والتركيز، والتحكم في المشاعر، والصلابة النفسية، والقدرة على القيام بعد الوقوع.</p>
+          <ul class="ticks">
+            <li>تمارين في كل فصل، واختبارات بسيطة تقيس بيها نفسك</li>
+            <li>في الآخر خطة 30 يوم تطبّق فيها اللي اتعلمته</li>
+            <li>Kindle وكتاب ورقي</li>
+          </ul>
+          <div class="actions">
+            <a class="btn primary" href="https://www.amazon.com/dp/B0HXXXDQZW" target="_blank" rel="noopener">اشتري الكتاب (Kindle)</a>
+            <a class="btn" href="https://www.amazon.com/dp/B0HXV3LM1D" target="_blank" rel="noopener">النسخة الورقي</a>
+          </div>
+        </div>
+      </article>
       <article class="book-row book-soon" id="calm-mind">
         <picture class="book-cover">
           <source srcset="/assets/calm-mind-cover.webp" type="image/webp">
@@ -338,15 +360,15 @@ def book_page():
           </div>
         </div>
       </article>
-      {ba.share_block(SITE + "/book/", "كتب د. ميلاد ميخائيل: ليه بنحب اللي بيوجعنا؟ وبطاريتي 1% وعلم الهدوء وCalm Mind وأجندة 2027", "شارك الصفحة")}
+      {ba.share_block(SITE + "/book/", "كتب د. ميلاد ميخائيل: ليه بنحب اللي بيوجعنا؟ وبطاريتي 1% وعلم الهدوء وThe Psychology of a Champion وCalm Mind وأجندة 2027", "شارك الصفحة")}
     </div>
   </section>'''
-    import books_ld  # all eight books, same list as the profile pages (2026-12-14)
+    import books_ld  # all nine books, same list as the profile pages (2026-12-14)
     ld = [{"@context": "https://schema.org", **b} for b in books_ld.books(
               {"@id": f"{SITE}/#person", "@type": "Person", "name": "Dr. Millad Mikhail"})] + [
           {"@context": "https://schema.org", "@type": "FAQPage",
            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}]
-    write("book", page("book", "الكتب", "كتب د. ميلاد ميخائيل: «ليه بنحب اللي بيوجعنا؟» عن نمط التعلق واختيار شريك الحياة، و«بطاريتي 1%» عن الإرهاق النفسي والمعنى، و«علم الهدوء» عن القلق والتوتر، وكتب التلوين Calm Mind، وأجندة 2027 للتوازن النفسي.", body, ld))
+    write("book", page("book", "الكتب", "كتب د. ميلاد ميخائيل: «ليه بنحب اللي بيوجعنا؟» عن نمط التعلق واختيار شريك الحياة، و«بطاريتي 1%» عن الإرهاق النفسي والمعنى، و«علم الهدوء» عن القلق والتوتر، وThe Psychology of a Champion عن الصلابة النفسية، وكتب التلوين Calm Mind، وأجندة 2027 للتوازن النفسي.", body, ld))
 
 
 # ------------------------------------------------------------------ battery
@@ -1354,6 +1376,8 @@ def main():
     book_page()
     battery_page()
     calm_book_page()
+    import build_year_review  # «حصاد 2026» (2026-12-27)
+    build_year_review.build_all(ba, page, write)
     print("pages: exercise, stories, shelf, sessions, contact, help-now, privacy, terms, feelings, relationship-check, battery-check, worksheets, worksheets/interactive, questions, porn-addiction, challenges, start, book, battery")
 
 
