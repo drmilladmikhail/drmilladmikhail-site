@@ -1,5 +1,231 @@
 [
   {
+    "slug": "shyness-vs-introversion",
+    "title": "الخجل ولا الانطوائية: إيه الفرق؟ وأعرف منين أنا أنهي واحد؟",
+    "description": "خجول ولا انطوائي؟ اعرف الفرق بين الخجل والانطوائية بحسب علماء النفس، وإزاي تعرف إنت أنهي واحد، وخطوات بسيطة تتعامل بيها مع الخجل من غير ما تغيّر طبعك.",
+    "summary": "الانطوائية متعلقة بالطاقة: الانطوائي بيشحن نفسه من الهدوء ومن جوّاه، وبيفضّل القعدات الصغيرة. أما الخجل فمتعلق بالخوف من حكم الناس: الخجول غالبًا نفسه يتكلم ويقرّب، بس القلق بيوقفه. الاتنين مش عيب ولا مرض، والانطوائية مش محتاجة تتغيّر، أما الخجل فينفع تتعلم تتعامل معاه بخطوات صغيرة.",
+    "refs": [
+      {
+        "title": "APA: Shyness (تعريف مأخوذ من APA Dictionary of Psychology)",
+        "url": "https://www.apa.org/topics/shyness"
+      },
+      {
+        "title": "APA Speaking of Psychology، الحلقة 41 (2016): Born bashful? Learning how to manage shyness, with Bernardo Carducci, PhD",
+        "url": "https://www.apa.org/research/action/speaking-of-psychology/managing-shyness"
+      },
+      {
+        "title": "Cleveland Clinic: What Is an Introvert? (5 فبراير 2025، مع د. Darrielle Allen)",
+        "url": "https://health.clevelandclinic.org/introvert"
+      },
+      {
+        "title": "Cleveland Clinic: Introvert vs. Extrovert: Key Differences (4 فبراير 2026، مع د. Grace Tworek)",
+        "url": "https://health.clevelandclinic.org/introvert-vs-extrovert"
+      }
+    ],
+    "reviewed_on": "2026-12-28",
+    "date": "2026-12-28",
+    "minutes": 5,
+    "category": "personality-behavior",
+    "image": "art-shyness-vs-introversion",
+    "image_alt": "رسم لتلاتة أصحاب بيتكلموا ويضحكوا في حفلة، وشاب واقف بعيد على الطرف وباصص في الأرض ومتردد وفوقه علامة استفهام"
+  },
+  {
+    "slug": "first-therapy-session",
+    "title": "أول جلسة علاج نفسي: بيحصل فيها إيه وأستعد لها إزاي؟",
+    "description": "رايح أول جلسة علاج نفسي ومتوتر؟ اعرف المعالج هيسألك عن إيه، وحدود السرية، والجلسة بتاخد قد إيه، وإزاي تستعد، وتعمل إيه لو ماارتحتش.",
+    "summary": "أول جلسة علاج نفسي غالبًا تعارف واتفاق، مش امتحان: المعالج بيسألك إيه اللي جابك وإيه اللي تاعبك، ويشرح لك السرية وحدودها ومدة العلاج، وتتفقوا على أهدافك. مش لازم تحكي كل حاجة من أول مرة، والتوتر طبيعي، وهي كمان فرصة تشوف إنك مرتاح للمعالج.",
+    "refs": [
+      {
+        "title": "Mind: What to expect from therapy and counselling (أغسطس 2025)",
+        "url": "https://www.mind.org.uk/information-support/drugs-and-treatments/talking-therapy-and-counselling/what-happens-in-therapy/"
+      },
+      {
+        "title": "APA: Understanding psychotherapy and how it works (آخر تحديث 12 ديسمبر 2023)",
+        "url": "https://www.apa.org/topics/psychotherapy/understanding"
+      },
+      {
+        "title": "APA: Protecting your privacy: Understanding confidentiality in psychotherapy (2019)",
+        "url": "https://www.apa.org/topics/psychotherapy/confidentiality"
+      }
+    ],
+    "reviewed_on": "2026-12-28",
+    "date": "2026-12-28",
+    "minutes": 5,
+    "category": "research-education",
+    "image": "art-first-therapy-session",
+    "image_alt": "رسم لشاب قاعد على كرسي في أوضة الانتظار قدام باب مقفول ومتوتر، وفوقه علامة استفهام وساعة حيطة"
+  },
+  {
+    "slug": "job-loss-coping",
+    "title": "خسرت شغلي: إزاي أتعامل نفسيًا وأقف على رجلي تاني؟",
+    "description": "خسرت شغلك وحاسس إنك اتكسرت؟ اعرف ليه فقدان الشغل بيوجع نفسيًا بالشكل ده، وإزاي تتعامل مع الصدمة والقلق والفلوس، و7 خطوات ترجّعك لنفسك.",
+    "summary": "إنك تخسر شغلك تجربة صعبة نفسيًا، والأبحاث بتقول إن الضيق بعدها شائع ومفهوم، مش ضعف منك. اللي بيفرق هو إنك تحافظ على يوم منظّم، وتفصل قيمتك عن الوظيفة، وتطلب دعم من الناس، وتتعامل مع الفلوس والدوَران على شغل بخطوات صغيرة. ولو الحزن أو القلق طوّل أو عطّل يومك، كلّم متخصص.",
+    "refs": [
+      {
+        "title": "Paul & Moser (2009). Unemployment impairs mental health: Meta-analyses. Journal of Vocational Behavior 74:264–282 (DOI 10.1016/j.jvb.2009.01.001)",
+        "url": "https://cris.fau.de/publications/117729304"
+      },
+      {
+        "title": "Psychological and physical well-being during unemployment: a meta-analytic study. J Appl Psychol 2005;90(1):53–76 (PubMed) (DOI 10.1037/0021-9010.90.1.53)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15641890/"
+      },
+      {
+        "title": "APA Monitor on Psychology: The unemployment crisis (Amber Dance، مارس 2011)",
+        "url": "https://www.apa.org/monitor/2011/03/unemployment"
+      },
+      {
+        "title": "Mayo Clinic News Network: Coping with effects of unemployment during COVID-19 (20 مايو 2020)",
+        "url": "https://newsnetwork.mayoclinic.org/discussion/5-20-draft-coping-with-effects-of-unemployment-during-covid-19/"
+      },
+      {
+        "title": "Mind: Coping with redundancy",
+        "url": "https://www.mind.org.uk/workplace/my-mental-health-at-work/coping-with-redundancy/"
+      }
+    ],
+    "reviewed_on": "2026-12-28",
+    "date": "2026-12-28",
+    "minutes": 5,
+    "category": "resilience-recovery",
+    "image": "art-job-loss-coping",
+    "image_alt": "رسم لراجل خارج من باب الشغل شايل كرتونة حاجاته وراسه في الأرض، وفوقه سحابة رمادية بتمطر"
+  },
+  {
+    "slug": "highly-sensitive-person",
+    "title": "الشخص الحساس جدًا: ده عيب ولا طبع؟ وأتعامل إزاي مع حساسيتي؟",
+    "description": "حساس جدًا وبتتأثر بالدوشة وكلام الناس أكتر من غيرك؟ اعرف يعني إيه الشخص شديد الحساسية، وليه ده طبع مش عيب، و6 خطوات تتعامل بيها مع حساسيتك.",
+    "summary": "الحساسية العالية طبع في الشخصية، مش مرض ولا عيب، والأبحاث بتقدّر إن حوالي واحد من كل خمسة أو أكتر عنده الصفة دي بدرجة عالية. الشخص الحساس بيتأثر أكتر بالبيئة اللي حواليه، بالوحش وبالحلو كمان، فالحل مش إنك تتقسّى، لكن إنك تعرف إيه اللي بيرهقك وتحط حدود وتختار ناس وأماكن بتريحك.",
+    "refs": [
+      {
+        "title": "Cleveland Clinic: What Is a Highly Sensitive Person (HSP)? (20 يناير 2023، مع د. Chivonna Childs)",
+        "url": "https://health.clevelandclinic.org/highly-sensitive-person"
+      },
+      {
+        "title": "Greven et al. (2019). Sensory processing sensitivity in the context of environmental sensitivity: a critical review and development of research agenda. Neuroscience & Biobehavioral Reviews 98:287–305 (DOI 10.1016/j.neubiorev.2019.01.009)",
+        "url": "https://ora.ox.ac.uk/objects/uuid:d6447b17-1c20-417c-9674-803a79314f3f"
+      },
+      {
+        "title": "Lionetti et al. (2018). Dandelions, tulips and orchids: evidence for the existence of low-sensitive, medium-sensitive and high-sensitive individuals. Translational Psychiatry 8:24 (DOI 10.1038/s41398-017-0090-6)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5802697/"
+      }
+    ],
+    "reviewed_on": "2026-12-28",
+    "date": "2026-12-28",
+    "minutes": 5,
+    "category": "personality-behavior",
+    "image": "art-highly-sensitive-person",
+    "image_alt": "رسم لبنت قاعدة في مكان زحمة والدوشة حواليها: خطوط وفقاعات ونجوم، وهي حاطة إيديها على راسها ومضغوطة"
+  },
+  {
+    "slug": "parents-arguing-effect-on-children",
+    "title": "خناق الأب والأم قدام العيال: بيأثر عليهم إزاي؟",
+    "description": "خناق الأب والأم قدام العيال بيأثر عليهم إزاي؟ اعرف الفرق بين الخلاف العادي والمؤذي، وإمتى تقلق، و7 خطوات تختلفوا بيها من غير ما تأذوهم.",
+    "summary": "الخلاف بين الأب والأم طبيعي، والأبحاث بتقول إن المهم مش هل بتتخانقوا، لكن بتتخانقوا إزاي. الإهانة والتهديد والعنف والصمت بالأيام والخلاف اللي مش بيتحل مرتبطين بمشاكل في النوم والمذاكرة والقلق عند الطفل، أما لما يشوفكم بتتفاهموا وبتوصلوا لحل فده بيطمّنه.",
+    "refs": [
+      {
+        "title": "Greater Good Magazine (UC Berkeley): What Happens to Kids When Parents Fight — Diana Divecha (26 يناير 2016)",
+        "url": "https://greatergood.berkeley.edu/article/item/what_happens_to_kids_when_parents_fight"
+      },
+      {
+        "title": "University of Sussex: Parental conflict damages children’s mental health and life chances (22 مارس 2016، عن مراجعة EIF وجوردون هارولد)",
+        "url": "https://www.sussex.ac.uk/broadcast/read/34955"
+      },
+      {
+        "title": "PubMed: Annual Research Review: Interparental conflict and youth psychopathology: an evidence review and practice focused update (J Child Psychol Psychiatry، المجلد 59، 2018)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29574737/"
+      },
+      {
+        "title": "Kent County Council: Reducing arguments and conflict between parents",
+        "url": "https://www.kent.gov.uk/education-and-children/kent-family-hub/mental-health-and-family-relationships/reducing-arguments-and-conflict-between-parents"
+      }
+    ],
+    "reviewed_on": "2026-12-28",
+    "date": "2026-12-28",
+    "minutes": 5,
+    "category": "relationships-family",
+    "image": "art-parents-arguing-effect-on-children",
+    "image_alt": "رسم لأم وأب واقفين قصاد بعض وفوقهم فقاعات خناق، وابنهم الصغير قاعد في النص وحاطط إيديه على ودانه وزعلان"
+  },
+  {
+    "slug": "online-psychological-tests-trust",
+    "title": "الاختبارات النفسية على النت: أصدّق النتيجة لحد فين؟",
+    "description": "الاختبارات النفسية على النت تنفع لحد فين؟ اعرف الفرق بين المقياس العلمي واختبار التسلية، وليه النتيجة مش تشخيص، و6 أسئلة تسألها قبل ما تصدّق النتيجة.",
+    "summary": "الاختبارات المبنية على مقاييس علمية معروفة زي PHQ-9 وGAD-7 مفيدة كبداية تنبّهك إن فيه حاجة تستاهل تتبص عليها، لكنها مش تشخيص. أما اختبارات التسلية على السوشيال ميديا فغالبًا مالهاش أساس، وإحساسك إنها «فهمتك» ممكن يكون تأثير بارنوم. خد النتيجة كبداية كلام مع متخصص، مش كحكم على نفسك.",
+    "refs": [
+      {
+        "title": "Mental Health America: About our screening tools",
+        "url": "https://screening.mhanational.org/about-our-screening-tools/"
+      },
+      {
+        "title": "Mental Health America: What do my mental health test results mean?",
+        "url": "https://screening.mhanational.org/content/what-do-my-mental-health-test-results-mean"
+      },
+      {
+        "title": "وزارة الصحة السعودية: هل تعاني من الاكتئاب؟ (أداة فحص ذاتي)",
+        "url": "https://www.moh.gov.sa/healthawareness/medicaltools/pages/depressiontest.aspx"
+      },
+      {
+        "title": "California State University, Fullerton: The Barnum Effect (البحث الأصلي: Forer 1949, Journal of Abnormal and Social Psychology 44:118–123، DOI 10.1037/h0059240)",
+        "url": "https://psych.fullerton.edu/mbirnbaum/psych101/barnum_demo.htm"
+      },
+      {
+        "title": "SAGE Encyclopedia of Social Psychology (2007): Barnum Effect (DOI 10.4135/9781412956253.n57)",
+        "url": "https://sk.sagepub.com/ency/edvol/embed/socialpsychology/chpt/barnum-effect"
+      },
+      {
+        "title": "GoodTherapy: How Accurate Are Online Mental Health Tests? (2018)",
+        "url": "https://www.goodtherapy.org/blog/how-accurate-are-online-mental-health-tests-1005187"
+      }
+    ],
+    "reviewed_on": "2026-12-28",
+    "date": "2026-12-28",
+    "minutes": 5,
+    "category": "research-education",
+    "image": "art-online-psychological-tests-trust",
+    "image_alt": "رسم لبنت قاعدة قدام لابتوب ومش متأكدة، وفوقها علامة استفهام كبيرة وشريط نتيجة"
+  },
+  {
+    "slug": "loneliness-build-relationships",
+    "title": "حاسس بالوحدة: إزاي أكوّن صحاب وأبني علاقات من جديد؟",
+    "description": "حاسس بالوحدة ومش عارف تبدأ منين؟ اعرف ليه بنحس بيها حتى وسط الناس، والصحوبية بتاخد وقت قد إيه، و7 خطوات صغيرة تبني بيها علاقات من جديد.",
+    "summary": "آه، ينفع تكوّن علاقات من جديد في أي سن. ابدأ بحد قديم كنت مرتاح معاه، واختار نشاط بيتكرر كل أسبوع تشوف فيه نفس الناس، واعزم على حاجة محددة. القرب بياخد ساعات كتير مع بعض، فالبطء مش معناه إنك فشلت.",
+    "refs": [
+      {
+        "title": "منظمة الصحة العالمية: التواصل الاجتماعي يحسّن الصحة ويحدّ من خطر الوفاة المبكرة (30 يونيو 2025)",
+        "url": "https://www.who.int/ar/news/item/05-01-1447-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death"
+      },
+      {
+        "title": "NHS: Get help with loneliness (آخر مراجعة 22 يوليو 2026)",
+        "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/feeling-lonely/"
+      },
+      {
+        "title": "NHS Every Mind Matters: Dealing with loneliness",
+        "url": "https://www.nhs.uk/every-mind-matters/lifes-challenges/loneliness/"
+      },
+      {
+        "title": "Mind: Tips for coping with loneliness (نوفمبر 2026)",
+        "url": "https://www.mind.org.uk/information-support/tips-for-everyday-living/loneliness/tips-for-coping-with-loneliness/"
+      },
+      {
+        "title": "جامعة كانساس: دراسة هول 2018 عن عدد ساعات تكوين الصداقة (DOI 10.1177/0265407518761225)",
+        "url": "https://news.ku.edu/2018/03/06/study-reveals-number-hours-it-takes-make-friend"
+      },
+      {
+        "title": "جمعية العلوم النفسية APS: ملخص دراسة «فجوة الإعجاب» 2018 (DOI 10.1177/0956797618783714)",
+        "url": "https://www.psychologicalscience.org/news/releases/you-probably-made-a-better-first-impression-than-you-think.html"
+      },
+      {
+        "title": "جامعة ييل: At first meeting, people like you more than you think (2018)",
+        "url": "https://news.yale.edu/2018/09/04/first-meeting-people-you-more-you-think"
+      }
+    ],
+    "reviewed_on": "2026-12-28",
+    "date": "2026-12-28",
+    "minutes": 5,
+    "category": "resilience-recovery",
+    "image": "art-loneliness-build-relationships",
+    "image_alt": "رسم لشاب قاعد لوحده على كنبة كبيرة بالليل وماسك موبايله وزعلان، وفوقه فقاعات كلام فاضية والقمر في الشباك"
+  },
+  {
     "slug": "intrusive-thoughts-vs-ocd",
     "title": "الفرق بين الفكرة المزعجة والوسواس القهري",
     "description": "إيه الفرق بين الفكرة المزعجة والوسواس القهري؟ مثال قفل الباب يوضح إمتى الشك والمراجعة يستهلكوا وقتك، وإزاي تبدأ تتكلم مع متخصص من غير ما تشخّص نفسك.",

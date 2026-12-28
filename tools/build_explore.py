@@ -161,7 +161,7 @@ def short_label(title: str, max_words: int = 3) -> str:
     return head
 
 
-def trim_summary(text: str, limit: int = 98) -> str:
+def trim_summary(text: str, limit: int = 84) -> str:
     clean = re.sub(r"\s+", " ", str(text or "")).strip()
     if len(clean) <= limit:
         return clean
