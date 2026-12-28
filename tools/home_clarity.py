@@ -94,7 +94,17 @@ def transform(text):
     main = re.sub(r'(<!-- RESEARCH-LINK -->)<div class="wrap"><p><a href="/research/">[^<]*</a></p></div>', r'\1', main)
     text = before + '<main id="main">' + main + '</main>' + after
     stylesheet = '<link rel="stylesheet" href="/assets/home-clarity.css">'
-    if not re.search(r'href="/assets/home-clarity\.css(\?v=[0-9a-f]+)?"', text):
+    existing = re.search(r'<link rel="stylesheet" href="/assets/home-clarity\.css(?:\?v=[0-9a-f]+)?">\n?', text)
+    redesign = re.search(r'<link rel="stylesheet" href="/assets/home-redesign\.css(?:\?v=[0-9a-f]+)?">', text)
+    if redesign:
+        tag = existing.group(0).strip() if existing else stylesheet
+        if existing and existing.start() > redesign.end() + 4:
+            text = text[:existing.start()] + text[existing.end():]
+            redesign = re.search(r'<link rel="stylesheet" href="/assets/home-redesign\.css(?:\?v=[0-9a-f]+)?">', text)
+            text = text[:redesign.end()] + '\n' + tag + text[redesign.end():]
+        elif not existing:
+            text = text[:redesign.end()] + '\n' + tag + text[redesign.end():]
+    elif not existing:
         text = text.replace('</head>', stylesheet + '\n</head>', 1)
     return text
 

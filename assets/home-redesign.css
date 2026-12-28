@@ -19,7 +19,7 @@ html[lang="ar"] body.home-redesign {
   --focus: #315f7d;
   background: var(--home-paper);
   color: var(--home-ink);
-  font-family: "IBM Plex Sans Arabic", system-ui, sans-serif;
+  font-family: "IBM Plex Sans Arabic", "IBM Plex Sans Arabic Fallback", system-ui, sans-serif;
 }
 html[lang="ar"] body.home-redesign :lang(ar) {
   font-style: normal;
@@ -31,7 +31,7 @@ html[lang="ar"] body.home-redesign h3,
 html[lang="ar"] body.home-redesign .brand-text b,
 html[lang="ar"] body.home-redesign .statement,
 html[lang="ar"] body.home-redesign blockquote {
-  font-family: "Amiri", "Noto Naskh Arabic", serif;
+  font-family: "Amiri", "Amiri Fallback", "Noto Naskh Arabic", "Noto Naskh Arabic Fallback", serif;
   letter-spacing: 0;
 }
 html[lang="ar"] body.home-redesign .topbar,
