@@ -16,7 +16,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://drmilladmikhail.com"
 AMZ = "https://www.amazon.com/dp/"
 AUTHOR_PAGE = "https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN"
-AR_CHAMPION_BUY = AUTHOR_PAGE  # replace with AMZ + "<ASIN>" once known
+AR_CHAMPION_BUY = AMZ + "B0HTKDF3H4"  # from the Amazon link he sent (Dec 28)
 
 # (month, id, cover, (w, h), ar_title, en_title, lang, ar_line, en_line, [(ar_label, en_label, url)], page)
 BOOKS = [
@@ -56,8 +56,7 @@ BOOKS = [
      "7 مهارات يومية للصلابة النفسية والتركيز والمرونة، وخطة 30 يوم.",
      "7 everyday skills for mental toughness, focus and resilience, with a 30-day playbook.",
      [("Kindle", "Kindle", AMZ + "B0HXXXDQZW"), ("ورقي", "Paperback", AMZ + "B0HXV3LM1D")], None),
-    # Arabic edition: KDP "now live" mail Dec 27 2026. Its ASIN isn't known yet, so the button opens the
-    # Amazon author page until a direct /dp/ link is added (change AR_CHAMPION_BUY).
+    # Arabic edition: KDP "now live" mail Dec 27 2026; Amazon link from his own message (Dec 28).
     ("12", "psychology-of-a-champion-ar", "psychology-of-a-champion-ar-cover", (480, 720), "سيكولوجية البطل",
      "The Psychology of a Champion (Arabic)", "ar",
      "النسخة العربي من The Psychology of a Champion، مكتوبة بالعامية المصرية: 7 مهارات يومية للصلابة النفسية والتركيز.",
@@ -151,7 +150,7 @@ def ld(lang, url, name, desc):
             graph.append({"@type": "Book", "@id": f"{SITE}/book/#{b[1]}", "name": b[4], "inLanguage": b[6],
                           "bookFormat": "https://schema.org/EBook", "author": person,
                           "image": f"{SITE}/assets/{b[2]}.jpg", "url": f"{SITE}/year-2026/#{b[1]}",
-                          "datePublished": "2026-12-27"})
+                          "sameAs": [b[9][0][2]], "datePublished": "2026-12-27"})
     graph = sorted([g for g in graph if g["@id"].split("#")[-1] in order], key=lambda g: order[g["@id"].split("#")[-1]])
     page = {"@type": "CollectionPage", "@id": url, "url": url, "name": name, "description": desc, "inLanguage": lang,
             "author": person, "datePublished": "2026-12-27",
