@@ -367,7 +367,7 @@ def book_page():
               {"@id": f"{SITE}/#person", "@type": "Person", "name": "Dr. Millad Mikhail"})] + [
           {"@context": "https://schema.org", "@type": "FAQPage",
            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}]
-    write("book", page("book", "الكتب", "كتب د. ميلاد ميخائيل: «ليه بنحب اللي بيوجعنا؟» عن نمط التعلق واختيار شريك الحياة، و«بطاريتي 1%» عن الإرهاق النفسي والمعنى، و«علم الهدوء» عن القلق والتوتر، وكتب التلوين Calm Mind، وأجندة 2027 للتوازن النفسي.", body, ld))
+    write("book", page("book", "الكتب", "كتب د. ميلاد ميخائيل: «ليه بنحب اللي بيوجعنا؟» عن نمط التعلق واختيار شريك الحياة، و«بطاريتي 1%» عن الإرهاق النفسي والمعنى، و«علم الهدوء» عن القلق والتوتر، وThe Psychology of a Champion عن الصلابة النفسية، وكتب التلوين Calm Mind، وأجندة 2027 للتوازن النفسي.", body, ld))
 
 
 # ------------------------------------------------------------------ battery

@@ -8,6 +8,14 @@
    visitors who ask their device for reduced motion. */
 (function () {
   'use strict';
+  var cs = document.currentScript || document.querySelector('script[src*="/assets/depth3d.js"]');
+  var cssHref = cs && cs.getAttribute('data-css');
+  if (cssHref && !document.querySelector('link[rel="stylesheet"][href*="/assets/depth3d.css"]')) {
+    var link = document.createElement('link');
+    link.rel = 'stylesheet';
+    link.href = cssHref;
+    document.head.appendChild(link);
+  }
   var root = document.documentElement;
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reduce) return;

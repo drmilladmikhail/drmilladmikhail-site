@@ -170,7 +170,7 @@ def about_page(ba, page, write):
       <ul class="link-grid">
         <li><a href="/about/qualifications/"><b>المؤهلات العلمية</b><span>الدرجات العلمية والتقييم الأمريكي (WES).</span></a></li>
         <li><a href="/about/publications/"><b>الرسائل العلمية والأبحاث</b><span>رسالة الدكتوراه والماجستير وأبحاث المؤتمرات.</span></a></li>
-        <li><a href="/book/"><b>الكتب</b><span>«ليه بنحب اللي بيوجعنا؟» و«بطاريتي 1%» و«علم الهدوء» وCalm Mind وأجندة 2027.</span></a></li>
+        <li><a href="/book/"><b>الكتب</b><span>«ليه بنحب اللي بيوجعنا؟» و«بطاريتي 1%» و«علم الهدوء» وThe Psychology of a Champion وCalm Mind وأجندة 2027.</span></a></li>
         <li><a href="/articles/"><b>المقالات</b><span>مقالات مبسّطة بمراجع علمية.</span></a></li>
         <li><a href="/family/"><b>التوعية الأسرية والزوجية</b><span>كل محتوى العلاقات والزواج في مكان واحد.</span></a></li>
         <li><a href="/contact/"><b>تواصل</b><span>للجلسات أو التعاون أو الأسئلة.</span></a></li>
@@ -203,7 +203,7 @@ def about_page(ba, page, write):
     html_ = page("about", "نبذة وسيرة مهنية · " + TITLE_AR, desc, body, ld, og=OG_PHOTO)
     html_ = re.sub(r'<meta property="og:image:alt" content="[^"]*">',
                    '<meta property="og:image:alt" content="صورة د. ميلاد ميخائيل (Dr. Millad Mikhail)">', html_, count=1)
-    html_ = html_.replace('<link rel="canonical"', f'<link rel="alternate" hreflang="ar" href="{url}">\n<link rel="alternate" hreflang="en" href="{SITE}/en/about/">\n<link rel="alternate" type="text/plain" title="LLMs.txt" href="{SITE}/llms.txt">\n<link rel="canonical"', 1)
+    html_ = html_.replace('<link rel="canonical"', f'<link rel="alternate" hreflang="ar" href="{url}">\n<link rel="alternate" hreflang="en" href="{SITE}/en/about/">\n<link rel="alternate" hreflang="x-default" href="{url}">\n<link rel="alternate" type="text/plain" title="LLMs.txt" href="{SITE}/llms.txt">\n<link rel="canonical"', 1)
     write("about", html_)
 
 
@@ -376,8 +376,12 @@ def en_about_page():
 <meta name="description" content="{esc(desc)}">
 <link rel="alternate" hreflang="ar" href="{SITE}/about/">
 <link rel="alternate" hreflang="en" href="{url}">
+<link rel="alternate" hreflang="x-default" href="{SITE}/about/">
 <link rel="canonical" href="{url}">
 <link rel="alternate" type="text/plain" title="LLMs.txt" href="{SITE}/llms.txt">
+<meta property="og:site_name" content="Dr. Millad Mikhail">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_EG">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="{url}">
 <meta property="og:title" content="About Dr. Millad Mikhail, PhD">
