@@ -729,7 +729,7 @@ def llms_txt(items):
         "- [Calm Mind 2: A Peaceful Day (Amazon)](https://www.amazon.com/dp/B0HW1MLRRJ)",
         "- [The Balanced Mind Planner 2027 (Amazon, ISBN 9798152065466)](https://www.amazon.com/dp/B0HVZVMG1M)",
         "- [All books on this site](https://drmilladmikhail.com/book/)",
-        "- [حصاد 2026 / 2026 in Review: all nine 2026 books by month](https://drmilladmikhail.com/year-2026/)",
+        "- [حصاد 2026 / 2026 in Review: all 2026 books by month](https://drmilladmikhail.com/year-2026/)",
         "- [علم الهدوء — صفحة الكتاب والفصول (Arabic Book Page)](https://drmilladmikhail.com/science-of-calm/)",
         "- [Amazon author page](https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN)",
         "",
