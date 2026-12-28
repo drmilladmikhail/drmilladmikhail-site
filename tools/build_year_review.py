@@ -51,7 +51,7 @@ BOOKS = [
     ("12", "science-of-calm-en", "science-of-calm-cover-en", (480, 766), "The Science of Calm", "The Science of Calm", "en",
      "النسخة الإنجليزي من «علم الهدوء».",
      "The English edition of «علم الهدوء».",
-     [("Kindle", "Kindle", AMZ + "B0HXMTLXDY")], None),
+     [("Kindle", "Kindle", AMZ + "B0HXMTLXDY"), ("Apple Books", "Apple Books", "https://books.apple.com/us/book/the-science-of-calm/id6851871465")], None),
     ("12", "psychology-of-a-champion", "psychology-of-a-champion-cover", (480, 720), "The Psychology of a Champion", "The Psychology of a Champion", "en",
      "7 مهارات يومية للصلابة النفسية والتركيز والمرونة، وخطة 30 يوم.",
      "7 everyday skills for mental toughness, focus and resilience, with a 30-day playbook.",
@@ -63,7 +63,8 @@ BOOKS = [
      "The Arabic edition of The Psychology of a Champion, written in Egyptian Arabic: 7 everyday skills for mental toughness and focus.",
      [("Kindle", "Kindle", AR_CHAMPION_BUY)], None),
 ]
-BTN = {"Kindle": ("اشتري نسخة Kindle", "Get the Kindle edition"), "Paperback": ("اشتري النسخة الورقي", "Get the paperback")}
+BTN = {"Kindle": ("اشتري نسخة Kindle", "Get the Kindle edition"), "Paperback": ("اشتري النسخة الورقي", "Get the paperback"),
+       "Apple Books": ("اقراه على Apple Books", "Read on Apple Books")}
 MONTHS = {"10": ("أكتوبر", "October"), "11": ("نوفمبر", "November"), "12": ("ديسمبر", "December")}
 
 
