@@ -2,7 +2,7 @@
 """All of Dr. Millad Mikhail's books as schema.org Book entities (2026-12-14).
 
 One list, used by the books page (/book/) and the profile pages (/about/, /en/about/),
-so search engines and AI assistants see the same nine books, each with its own Amazon
+so search engines and AI assistants see the same ten books, each with its own Amazon
 link and the author pointing to https://drmilladmikhail.com/#person.
 Titles and links match the visible books page.
 """
@@ -36,7 +36,15 @@ def books(author):
          "alternateName": "The Psychology of a Champion: 7 Everyday Skills for Mental Toughness, Focus and Resilience",
          "inLanguage": "en", "author": author, "image": SITE + "/assets/psychology-of-a-champion-cover.jpg",
          "url": BOOK + "#psychology-of-a-champion", "sameAs": [AMZ + "B0HXXXDQZW", AMZ + "B0HXV3LM1D"],
+         "translationOfWork": {"@id": BOOK + "#psychology-of-a-champion-ar"},
          "datePublished": "2026-12-26"},
+        {"@type": "Book", "@id": BOOK + "#psychology-of-a-champion-ar", "name": "سيكولوجية البطل",
+         "alternateName": "The Psychology of a Champion (Arabic Edition)",
+         "inLanguage": "ar", "bookFormat": "https://schema.org/EBook", "author": author,
+         "image": SITE + "/assets/psychology-of-a-champion-ar-cover.jpg",
+         "url": SITE + "/year-2026/#psychology-of-a-champion-ar", "sameAs": [AMZ + "B0HTKDF3H4"],
+         "workTranslation": {"@id": BOOK + "#psychology-of-a-champion"},
+         "datePublished": "2026-12-27"},
         {"@type": "Book", "@id": BOOK + "#calm-mind", "name": "Calm Mind: Coloring Book for Adults", "inLanguage": "en",
          "bookFormat": "https://schema.org/Paperback", "author": author, "image": SITE + "/assets/calm-mind-cover.jpg",
          "url": BOOK + "#calm-mind", "sameAs": [AMZ + "B0HVXD2SD6"], "datePublished": "2026-12-10"},
