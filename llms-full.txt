@@ -479,6 +479,7 @@ Film: A Beautiful Mind (2001) — Dir. Ron Howard | Theme: الفصام والت
 - [اختبار الوحدة (3 أسئلة): قد إيه بتحس إنك لوحدك؟](https://drmilladmikhail.com/tests/loneliness-3item/)
 - [اختبار أثر الصدمة (PC-PTSD-5): حدث صعب لسه مأثر عليك؟](https://drmilladmikhail.com/tests/trauma-pc-ptsd5/)
 - [اختبار الدعم الاجتماعي (MSPSS): حاسس إن فيه ناس في ضهرك؟](https://drmilladmikhail.com/tests/social-support-mspss/)
+- [اختبار المرونة النفسية (BRS): بتقوم بسرعة بعد الوقعة؟](https://drmilladmikhail.com/tests/resilience-brs/)
 
 ## Bilingual Psychology Glossary (79 Terms — القاموس النفسي)
 - [الحزن (Sadness)](https://drmilladmikhail.com/glossary/sadness/): إحساس صعب، لكنه لوحده مش تشخيص بالاكتئاب. — Source: NHS: انخفاض المزاج والحزن والاكتئاب (https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/low-mood-sadness-depression/)
