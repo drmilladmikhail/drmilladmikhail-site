@@ -551,7 +551,7 @@ def sitemap(items):
         if os.path.exists(os.path.join(ROOT, slug, "index.html")):
             urls.append((f"{SITE}/{slug}/", "2026-11-07", False))
     # standalone pages built by tools/build_pages.py
-    for slug in ("sessions", "contact", "help-now", "privacy", "terms", "start", "ask", "feelings", "relationship-check", "relationship-map", "game", "battery-check", "difference-between", "partner", "questions", "porn-addiction", "challenges", "worksheets", "worksheets/interactive", "book", "battery", "science-of-calm", "exercise", "life-tools", "discover-feelings", "stories", "shelf", "newsletter", "your-path", "calm"):
+    for slug in ("sessions", "contact", "help-now", "privacy", "terms", "start", "ask", "feelings", "relationship-check", "relationship-map", "game", "battery-check", "difference-between", "partner", "questions", "porn-addiction", "challenges", "worksheets", "worksheets/interactive", "book", "battery", "science-of-calm", "exercise", "life-tools", "discover-feelings", "stories", "shelf", "newsletter", "your-path", "calm", "podcast"):
         if os.path.exists(os.path.join(ROOT, slug, "index.html")):
             urls.append((f"{SITE}/{slug}/", "2026-11-05", False))
     from pathlib import Path
@@ -724,6 +724,7 @@ def llms_txt(items):
         "- [بطاريتي 1% (Arabic, Amazon)](https://www.amazon.com/dp/B0HS9KPSRT)",
         "- [علم الهدوء (Arabic, Amazon)](https://www.amazon.com/dp/B0HXLGDNZ4)",
         "- [The Science of Calm (English, Amazon)](https://www.amazon.com/dp/B0HXMTLXDY)",
+        "- [The Science of Calm (English, Apple Books)](https://books.apple.com/us/book/the-science-of-calm/id6851871465)",
         "- [The Psychology of a Champion (English, Amazon, Kindle and paperback)](https://www.amazon.com/dp/B0HXXXDQZW)",
         "- [سيكولوجية البطل (Arabic, Amazon, Kindle)](https://www.amazon.com/dp/B0HTKDF3H4)",
         "- [Calm Mind: Coloring Book for Adults (Amazon)](https://www.amazon.com/dp/B0HVXD2SD6)",

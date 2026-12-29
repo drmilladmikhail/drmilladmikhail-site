@@ -31,7 +31,7 @@ def books(author):
          "alternateName": "The Science of Calm: How to Understand Your Mind, Manage Your Emotions, and Find Your Inner Peace",
          "inLanguage": "en", "bookFormat": "https://schema.org/EBook", "author": author,
          "translationOfWork": {"@id": BOOK + "#science-of-calm"}, "image": SITE + "/assets/science-of-calm-cover-en.jpg",
-         "url": BOOK + "#science-of-calm", "sameAs": [AMZ + "B0HXMTLXDY"], "datePublished": "2026-12-24"},
+         "url": BOOK + "#science-of-calm", "sameAs": [AMZ + "B0HXMTLXDY", "https://books.apple.com/us/book/the-science-of-calm/id6851871465"], "datePublished": "2026-12-24"},
         {"@type": "Book", "@id": BOOK + "#psychology-of-a-champion", "name": "The Psychology of a Champion",
          "alternateName": "The Psychology of a Champion: 7 Everyday Skills for Mental Toughness, Focus and Resilience",
          "inLanguage": "en", "author": author, "image": SITE + "/assets/psychology-of-a-champion-cover.jpg",

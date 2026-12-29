@@ -176,6 +176,8 @@ CALM_BOOK_CHAPTERS = [
 CALM_BOOK_ASIN = "B0HXLGDNZ4"
 CALM_BOOK_EN_ASIN = "B0HXMTLXDY"  # English edition: The Science of Calm
 CALM_BOOK_EN = f"https://www.amazon.com/dp/{CALM_BOOK_EN_ASIN}"
+# English edition on Apple Books (Apple's "now available" mail, Dec 28 2026).
+CALM_BOOK_EN_APPLE = "https://books.apple.com/us/book/the-science-of-calm/id6851871465"
 CALM_BOOK_BUY = f"https://www.amazon.com/dp/{CALM_BOOK_ASIN}" if CALM_BOOK_ASIN else "https://www.amazon.com/stores/DR.-Millad-Mikhail/author/B0HW6L21FN"
 CALM_BOOK_GALLERY = [("ch1-alarm", "إنفوجرافيك من الفصل الأول: الإنذار ولا الخطر؟"),
                      ("ch4-long-exhale", "إنفوجرافيك من الفصل الرابع: تمرين الزفير الطويل في 4 خطوات"),
@@ -274,6 +276,7 @@ def book_page():
           <div class="actions">
             <a class="btn primary" href="{CALM_BOOK_BUY}" target="_blank" rel="noopener">النسخة العربي (Kindle)</a>
             <a class="btn" href="{CALM_BOOK_EN}" target="_blank" rel="noopener" lang="en">English edition</a>
+            <a class="btn" href="{CALM_BOOK_EN_APPLE}" target="_blank" rel="noopener">الإنجليزي على Apple Books</a>
             <a class="btn" href="/science-of-calm/">اعرف أكتر</a>
           </div>
         </div>
@@ -438,6 +441,7 @@ def calm_book_page():
           <div class="actions">
             <a class="btn primary" href="{CALM_BOOK_BUY}" target="_blank" rel="noopener">اشتري الكتاب على أمازون</a>
             <a class="btn" href="{CALM_BOOK_EN}" target="_blank" rel="noopener" lang="en">English edition</a>
+            <a class="btn" href="{CALM_BOOK_EN_APPLE}" target="_blank" rel="noopener">الإنجليزي على Apple Books</a>
             <a class="btn" href="/book/">كل كتبي</a>
           </div>
         </div>
