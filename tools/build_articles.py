@@ -730,6 +730,7 @@ def llms_txt(items):
         "- [The Science of Calm (English, Amazon)](https://www.amazon.com/dp/B0HXMTLXDY)",
         "- [The Science of Calm (English, Apple Books)](https://books.apple.com/us/book/the-science-of-calm/id6851871465)",
         "- [The Psychology of a Champion (English, Amazon, Kindle and paperback)](https://www.amazon.com/dp/B0HXXXDQZW)",
+        "- [The Psychology of a Champion (English, Apple Books)](https://books.apple.com/us/book/the-psychology-of-a-champion/id6853363928)",
         "- [سيكولوجية البطل (Arabic, Amazon, Kindle)](https://www.amazon.com/dp/B0HTKDF3H4)",
         "- [Calm Mind: Coloring Book for Adults (Amazon)](https://www.amazon.com/dp/B0HVXD2SD6)",
         "- [Calm Mind 2: A Peaceful Day (Amazon)](https://www.amazon.com/dp/B0HW1MLRRJ)",

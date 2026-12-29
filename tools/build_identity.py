@@ -141,7 +141,7 @@ def about_page(ba, page, write):
       <h2>السيرة المهنية</h2>
       <p>د. ميلاد ميخائيل حاصل على الدكتوراه في الصحة النفسية من قسم الصحة النفسية بكلية التربية بالإسماعيلية، جامعة قناة السويس، سنة 2022. رسالته كانت عن «فعالية الإرشاد بالمعنى في خفض مستوى القلق الوجودي وتحسين مستوى المناعة النفسية لدى طلاب الجامعة»، وده اللي خلّى المعنى والمناعة النفسية من أهم المواضيع اللي بيشتغل عليها.</p>
       <p>قبل الدكتوراه حصل على ماجستير التربية تخصص الصحة النفسية من جامعة قناة السويس (2018)، والدبلوم المتخصص في الإرشاد وعلم النفس الإكلينيكي من جامعة طنطا (2021). ومؤهلاته مقيّمة ومعادلة أمريكيًا من <span lang="en" dir="ltr">World Education Services (WES)</span>. وبيدرس حاليًا مقررات دراسات عليا في علم النفس كطالب زائر في <span lang="en" dir="ltr">JFK School of Psychology</span> بجامعة <span lang="en" dir="ltr">National University</span> في أمريكا.</p>
-      <p>بيقدّم جلسات نفسية أونلاين بالعربي لأهلنا في مصر والوطن العربي، وبيكتب محتوى توعوي مجاني عن التعلّق والعلاقات والقلق والمعنى: مقالات واختبارات وتمارين على الموقع ده، وفيديوهات على قناة «جلسة شيزلونج».</p>
+      <p>بيقدّم جلسات نفسية أونلاين بالعربي لأهلنا في مصر والوطن العربي، وبيكتب محتوى توعوي مجاني عن التعلّق والعلاقات والقلق والمعنى: مقالات واختبارات وتمارين على الموقع ده، وفيديوهات على قناة «جلسة شيزلونج»، و<a href="/podcast/">بودكاست «إيه اللي جوانا؟»</a> على Spotify.</p>
 
       <h2 id="books">الكتب</h2>
       <p>د. ميلاد ميخائيل مؤلف الكتب دي، وكلها منشورة على أمازون:</p>
@@ -151,7 +151,8 @@ def about_page(ba, page, write):
         <li><a href="https://www.amazon.com/dp/B0HS9KPSRT" target="_blank" rel="noopener">«بطاريتي 1%»</a>: إزاي تشحن نفسك من جديد وتلاقي معنى لحياتك (Kindle، بالعربي).</li>
         <li><a href="/science-of-calm/">«علم الهدوء»</a>: إزاي تفهم عقلك وتنظم مشاعرك وترجع لهدوئك وقت القلق والتوتر، مع خطة 30 يوم (Kindle، بالعربي، 2026).</li>
         <li><a href="https://www.amazon.com/dp/B0HXMTLXDY" target="_blank" rel="noopener" lang="en" dir="ltr">The Science of Calm</a>: النسخة الإنجليزي من «علم الهدوء» (Kindle و<a href="https://books.apple.com/us/book/the-science-of-calm/id6851871465" target="_blank" rel="noopener">Apple Books</a>، 2026).</li>
-        <li><a href="https://www.amazon.com/dp/B0HXXXDQZW" target="_blank" rel="noopener" lang="en" dir="ltr">The Psychology of a Champion</a>: 7 مهارات يومية للصلابة النفسية والتركيز والمرونة (Kindle و<a href="https://www.amazon.com/dp/B0HXV3LM1D" target="_blank" rel="noopener">ورقي</a>، بالإنجليزي، 2026).</li>
+        <li><a href="https://www.amazon.com/dp/B0HXXXDQZW" target="_blank" rel="noopener" lang="en" dir="ltr">The Psychology of a Champion</a>: 7 مهارات يومية للصلابة النفسية والتركيز والمرونة (Kindle و<a href="https://www.amazon.com/dp/B0HXV3LM1D" target="_blank" rel="noopener">ورقي</a> و<a href="https://books.apple.com/us/book/the-psychology-of-a-champion/id6853363928" target="_blank" rel="noopener">Apple Books</a>، بالإنجليزي، 2026).</li>
+        <li><a href="https://www.amazon.com/dp/B0HTKDF3H4" target="_blank" rel="noopener">«سيكولوجية البطل»</a>: النسخة العربي من The Psychology of a Champion، بالعامية المصرية (Kindle، 2026).</li>
         <li><a href="https://www.amazon.com/dp/B0HVXD2SD6" target="_blank" rel="noopener" lang="en" dir="ltr">Calm Mind</a>: كتاب تلوين للكبار (ورقي، بالإنجليزي).</li>
         <li><a href="https://www.amazon.com/dp/B0HW1MLRRJ" target="_blank" rel="noopener" lang="en" dir="ltr">Calm Mind 2: A Peaceful Day</a>: الكتاب التاني في سلسلة Calm Mind (ورقي، بالإنجليزي).</li>
         <li><a href="https://www.amazon.com/dp/B0HVZVMG1M" target="_blank" rel="noopener" lang="en" dir="ltr">The Balanced Mind Planner 2027</a>: أجندة 2027 للتوازن النفسي (ورقي، بالإنجليزي).</li>
@@ -422,16 +423,17 @@ def en_about_page():
       <h2>Biography</h2>
       <p>Dr. Millad Mikhail holds a Ph.D. in Mental Health from the Department of Mental Health, Faculty of Education in Ismailia, Suez Canal University (Egypt, 2022). His doctoral research studied the effectiveness of logo counselling (meaning-centred counselling) in reducing existential anxiety and improving psychological immunity among university students.</p>
       <p>His qualifications have been evaluated by World Education Services (WES), and he is a member of the American Psychological Association (APA). He is currently taking graduate psychology courses as a visiting student at the JFK School of Psychology, National University (USA).</p>
-      <p>He hosts the Arabic YouTube channel «جلسة شيزلونج» (Glset Shezlong). On this website he publishes free Arabic articles, self-tests and worksheets.</p>
+      <p>He hosts the Arabic YouTube channel «جلسة شيزلونج» (Glset Shezlong). On this website he publishes free Arabic articles, self-tests and worksheets, and he hosts the Arabic psychology podcast <a href="/podcast/" hreflang="ar">«إيه اللي جوانا؟»</a> on <a href="https://open.spotify.com/show/2NK2q3a1UoIcbKcYhavWMB" target="_blank" rel="noopener">Spotify</a>.</p>
       <h2 id="books">Books</h2>
-      <p>Dr. Millad Mikhail is the author of these nine books, all published on Amazon:</p>
+      <p>Dr. Millad Mikhail is the author of these ten books, all published on Amazon:</p>
       <ul class="id-list">
         <li><a href="https://www.amazon.com/dp/B0HPNCYWWS" target="_blank" rel="noopener" lang="ar" dir="rtl">«ليه بنحب اللي بيوجعنا؟»</a>: on attachment and choosing a life partner (Arabic, Kindle).</li>
         <li><a href="{BOOK_EN}" target="_blank" rel="noopener">Why Do We Love What Hurts Us?</a>: the English edition of the same book (Kindle and <a href="https://www.amazon.com/dp/B0HPSQM1CV" target="_blank" rel="noopener">paperback</a>).</li>
         <li><a href="https://www.amazon.com/dp/B0HS9KPSRT" target="_blank" rel="noopener" lang="ar" dir="rtl">«بطاريتي 1%»</a>: on burnout and finding meaning (Arabic, Kindle).</li>
         <li><a href="/science-of-calm/" hreflang="ar" lang="ar" dir="rtl">«علم الهدوء»</a> (The Science of Calm): on understanding anxiety and stress, regulating emotions and building a calm routine, with a 30-day plan (Arabic, Kindle, 2026).</li>
         <li><a href="https://www.amazon.com/dp/B0HXMTLXDY" target="_blank" rel="noopener">The Science of Calm</a>: the English edition of the same book (Kindle and <a href="https://books.apple.com/us/book/the-science-of-calm/id6851871465" target="_blank" rel="noopener">Apple Books</a>, 2026).</li>
-        <li><a href="https://www.amazon.com/dp/B0HXXXDQZW" target="_blank" rel="noopener">The Psychology of a Champion</a>: 7 everyday skills for mental toughness, focus and resilience, with a 30-day playbook (Kindle and <a href="https://www.amazon.com/dp/B0HXV3LM1D" target="_blank" rel="noopener">paperback</a>, 2026).</li>
+        <li><a href="https://www.amazon.com/dp/B0HXXXDQZW" target="_blank" rel="noopener">The Psychology of a Champion</a>: 7 everyday skills for mental toughness, focus and resilience, with a 30-day playbook (Kindle, <a href="https://www.amazon.com/dp/B0HXV3LM1D" target="_blank" rel="noopener">paperback</a> and <a href="https://books.apple.com/us/book/the-psychology-of-a-champion/id6853363928" target="_blank" rel="noopener">Apple Books</a>, 2026).</li>
+        <li><a href="https://www.amazon.com/dp/B0HTKDF3H4" target="_blank" rel="noopener" lang="ar" dir="rtl">«سيكولوجية البطل»</a>: the Arabic edition of The Psychology of a Champion, in Egyptian Arabic (Kindle, 2026).</li>
         <li><a href="https://www.amazon.com/dp/B0HVXD2SD6" target="_blank" rel="noopener">Calm Mind</a>: a coloring book for adults (paperback).</li>
         <li><a href="https://www.amazon.com/dp/B0HW1MLRRJ" target="_blank" rel="noopener">Calm Mind 2: A Peaceful Day</a>: the second Calm Mind coloring book (paperback).</li>
         <li><a href="https://www.amazon.com/dp/B0HVZVMG1M" target="_blank" rel="noopener">The Balanced Mind Planner 2027</a>: a weekly and monthly planner for mental well-being (paperback).</li>
