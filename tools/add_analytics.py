@@ -49,15 +49,23 @@ ARTICLE_SHORT_SCRIPT = '<script src="/assets/article-short.js" defer></script>'
 
 
 def page_security(text):
+    sec = SECURITY
     # Only prepared article pages may load the two YouTube IFrame API script paths.
     # The actual player is already permitted by the site's youtube-nocookie frame-src.
-    if ARTICLE_SHORT_SCRIPT not in text:
-        return SECURITY
-    return SECURITY.replace(
-        "script-src 'self' ",
-        "script-src 'self' https://www.youtube.com/iframe_api https://www.youtube.com/s/player/ ",
-        1,
-    )
+    if ARTICLE_SHORT_SCRIPT in text:
+        sec = sec.replace(
+            "script-src 'self' ",
+            "script-src 'self' https://www.youtube.com/iframe_api https://www.youtube.com/s/player/ ",
+            1,
+        )
+    # Only podcast pages embedding Spotify's audio player open open.spotify.com in frame-src.
+    if "https://open.spotify.com/embed/" in text:
+        sec = sec.replace(
+            "frame-src https://www.youtube-nocookie.com",
+            "frame-src https://www.youtube-nocookie.com https://open.spotify.com",
+            1,
+        )
+    return sec
 
 
 SKIP_DIRS = {".git", ".github", "tools", "node_modules", "content", "docs"}
@@ -272,7 +280,7 @@ def version_assets(root):
              "extras.js", "challenges.js", "my-space.js", "helper.js", "partner-check.js", "relcheck.js", "rmap.js", "rmap.css", "rmap-admin.js",
              "share.js", "quiz.js", "library-search.js", "ga4.js", "depth3d.css", "depth3d.js", "nav-layout.css", "fonts.css",
              "battery-check.css", "battery-check.js", "worksheets-interactive.css", "worksheets-interactive.js",
-             "difference-between.css", "difference-between.js")
+             "difference-between.css", "difference-between.js", "podcast.css", "podcast.js")
     for name in names:
         path = os.path.join(root, "assets", name)
         if os.path.isfile(path):
