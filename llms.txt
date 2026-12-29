@@ -41,6 +41,8 @@ Key facts:
 - [Thanaweya Exam Anxiety Guide (دليل الثانوية العامة)](https://drmilladmikhail.com/paths/thanaweya-guide/): practical support for students and parents during exams
 - [Sensitive Questions (أسئلة محرجة)](https://drmilladmikhail.com/questions/): non-judgmental evidence-based answers
 - [Videos (فيديوهات جلسة شيزلونج)](https://drmilladmikhail.com/videos/): organized YouTube mental health videos
+- [Podcast (بودكاست إيه اللي جوانا؟)](https://drmilladmikhail.com/podcast/): Arabic psychology podcast by Dr. Millad Mikhail on relationships, attachment, and mental health
+- Podcast RSS Feed: https://anchor.fm/s/11c061d10/podcast/rss
 - [Myth vs Fact (خرافة أم حقيقة؟)](https://drmilladmikhail.com/myth-fact/): common mental health myths clarified scientifically
 - [RSS Feed (Arabic Articles)](https://drmilladmikhail.com/feed.xml)
 

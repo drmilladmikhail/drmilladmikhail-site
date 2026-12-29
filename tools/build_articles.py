@@ -551,9 +551,11 @@ def sitemap(items):
         if os.path.exists(os.path.join(ROOT, slug, "index.html")):
             urls.append((f"{SITE}/{slug}/", "2026-11-07", False))
     # standalone pages built by tools/build_pages.py
-    for slug in ("sessions", "contact", "help-now", "privacy", "terms", "start", "ask", "feelings", "relationship-check", "relationship-map", "game", "battery-check", "difference-between", "partner", "questions", "porn-addiction", "challenges", "worksheets", "worksheets/interactive", "book", "battery", "science-of-calm", "exercise", "life-tools", "discover-feelings", "stories", "shelf", "newsletter", "your-path", "calm", "podcast"):
+    for slug in ("sessions", "contact", "help-now", "privacy", "terms", "start", "ask", "feelings", "relationship-check", "relationship-map", "game", "battery-check", "difference-between", "partner", "questions", "porn-addiction", "challenges", "worksheets", "worksheets/interactive", "book", "battery", "science-of-calm", "exercise", "life-tools", "discover-feelings", "stories", "shelf", "newsletter", "your-path", "calm"):
         if os.path.exists(os.path.join(ROOT, slug, "index.html")):
             urls.append((f"{SITE}/{slug}/", "2026-11-05", False))
+    if os.path.exists(os.path.join(ROOT, "podcast", "index.html")):
+        urls.append((f"{SITE}/podcast/", "2026-12-29", False))
     from pathlib import Path
     for path in sorted((Path(ROOT) / "newsletter" / "issues").glob("*/index.html")):
         if re.fullmatch(r"\d{4}-\d{2}-\d{2}", path.parent.name):
@@ -713,6 +715,8 @@ def llms_txt(items):
         "- [Thanaweya Exam Anxiety Guide (دليل الثانوية العامة)](https://drmilladmikhail.com/paths/thanaweya-guide/): practical support for students and parents during exams",
         "- [Sensitive Questions (أسئلة محرجة)](https://drmilladmikhail.com/questions/): non-judgmental evidence-based answers",
         "- [Videos (فيديوهات جلسة شيزلونج)](https://drmilladmikhail.com/videos/): organized YouTube mental health videos",
+        "- [Podcast (بودكاست إيه اللي جوانا؟)](https://drmilladmikhail.com/podcast/): Arabic psychology podcast by Dr. Millad Mikhail on relationships, attachment, and mental health",
+        "- Podcast RSS Feed: https://anchor.fm/s/11c061d10/podcast/rss",
         "- [Myth vs Fact (خرافة أم حقيقة؟)](https://drmilladmikhail.com/myth-fact/): common mental health myths clarified scientifically",
         "- [RSS Feed (Arabic Articles)](https://drmilladmikhail.com/feed.xml)",
     ]
