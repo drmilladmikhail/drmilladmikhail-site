@@ -551,7 +551,7 @@ def sitemap(items):
         if os.path.exists(os.path.join(ROOT, slug, "index.html")):
             urls.append((f"{SITE}/{slug}/", "2026-11-07", False))
     # standalone pages built by tools/build_pages.py
-    for slug in ("sessions", "contact", "help-now", "privacy", "terms", "start", "ask", "feelings", "relationship-check", "relationship-map", "game", "battery-check", "difference-between", "partner", "questions", "porn-addiction", "challenges", "worksheets", "worksheets/interactive", "book", "battery", "science-of-calm", "exercise", "life-tools", "discover-feelings", "stories", "shelf", "newsletter", "your-path", "calm"):
+    for slug in ("sessions", "contact", "help-now", "privacy", "terms", "start", "ask", "feelings", "relationship-check", "relationship-map", "game", "battery-check", "difference-between", "partner", "questions", "porn-addiction", "challenges", "worksheets", "worksheets/interactive", "book", "battery", "science-of-calm", "exercise", "life-tools", "discover-feelings", "stories", "shelf", "newsletter", "your-path", "calm", "podcast"):
         if os.path.exists(os.path.join(ROOT, slug, "index.html")):
             urls.append((f"{SITE}/{slug}/", "2026-11-05", False))
     from pathlib import Path
