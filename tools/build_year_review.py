@@ -55,7 +55,8 @@ BOOKS = [
     ("12", "psychology-of-a-champion", "psychology-of-a-champion-cover", (480, 720), "The Psychology of a Champion", "The Psychology of a Champion", "en",
      "7 مهارات يومية للصلابة النفسية والتركيز والمرونة، وخطة 30 يوم.",
      "7 everyday skills for mental toughness, focus and resilience, with a 30-day playbook.",
-     [("Kindle", "Kindle", AMZ + "B0HXXXDQZW"), ("ورقي", "Paperback", AMZ + "B0HXV3LM1D")], None),
+     [("Kindle", "Kindle", AMZ + "B0HXXXDQZW"), ("ورقي", "Paperback", AMZ + "B0HXV3LM1D"),
+      ("Apple Books", "Apple Books", "https://books.apple.com/us/book/the-psychology-of-a-champion/id6853363928")], None),
     # Arabic edition: KDP "now live" mail Dec 27 2026; Amazon link from his own message (Dec 28).
     ("12", "psychology-of-a-champion-ar", "psychology-of-a-champion-ar-cover", (480, 720), "سيكولوجية البطل",
      "The Psychology of a Champion (Arabic)", "ar",
