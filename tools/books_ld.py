@@ -35,7 +35,7 @@ def books(author):
         {"@type": "Book", "@id": BOOK + "#psychology-of-a-champion", "name": "The Psychology of a Champion",
          "alternateName": "The Psychology of a Champion: 7 Everyday Skills for Mental Toughness, Focus and Resilience",
          "inLanguage": "en", "author": author, "image": SITE + "/assets/psychology-of-a-champion-cover.jpg",
-         "url": BOOK + "#psychology-of-a-champion", "sameAs": [AMZ + "B0HXXXDQZW", AMZ + "B0HXV3LM1D"],
+         "url": BOOK + "#psychology-of-a-champion", "sameAs": [AMZ + "B0HXXXDQZW", AMZ + "B0HXV3LM1D", "https://books.apple.com/us/book/the-psychology-of-a-champion/id6853363928"],
          "translationOfWork": {"@id": BOOK + "#psychology-of-a-champion-ar"},
          "datePublished": "2026-12-26"},
         {"@type": "Book", "@id": BOOK + "#psychology-of-a-champion-ar", "name": "سيكولوجية البطل",

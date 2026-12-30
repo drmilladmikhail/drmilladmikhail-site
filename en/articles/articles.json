@@ -525,5 +525,97 @@
     "url": "https://www.rcpsych.ac.uk/mental-health/translations/arabic/cognitive-behavioural-therapy-(CBT)"
    }
   ]
+ },
+ {
+  "slug": "stingy-or-limited-means",
+  "title": "Stingy, or Just Limited Means? How to Tell the Difference",
+  "description": "Is the person in front of you stingy or just short on money? Stinginess vs. limited means vs. money control, yellow and green flags, and how to check.",
+  "date": "2026-12-29",
+  "reviewed_on": "2026-11-19",
+  "image": "art-stingy-or-limited-means",
+  "image_alt": "Illustration of two people sitting at a café table with the bill between them and a question mark above them",
+  "minutes": 6,
+  "summary": "The engagement gold, the wedding and gifts alone aren't a measure of stinginess; they're decisions about occasions. Stinginess shows in the everyday pattern: spending on themselves but not on you, not being open about their situation, throwing things back at you, or refusing any compromise. Ask the person, not other people, talk about the numbers and the plan, and take your time before any formal step.",
+  "refs": [
+   {
+    "title": "Dew, Britt & Huston (2012). Examining the relationship between financial issues and divorce. Family Relations",
+    "url": "https://doi.org/10.1111/j.1741-3729.2012.00715.x"
+   },
+   {
+    "title": "Francis-Tan & Mialon. ‘A Diamond is Forever’ and Other Fairy Tales: Wedding Expenses and Marriage Duration (SSRN)",
+    "url": "https://papers.ssrn.com/abstract=2501480"
+   },
+   {
+    "title": "NNEDV — About Financial Abuse",
+    "url": "https://nnedv.org/content/about-financial-abuse/"
+   }
+  ]
+ },
+ {
+  "slug": "perfectionism-never-good-enough",
+  "title": "Perfectionism: Why Is Nothing I Do Ever Good Enough?",
+  "description": "Why is nothing I do ever good enough? How perfectionism differs from high standards, its signs, and practical steps to go easier on yourself.",
+  "date": "2026-12-29",
+  "reviewed_on": "2026-11-20",
+  "image": "art-perfectionism-never-good-enough",
+  "image_alt": "Illustration of a woman sitting at a laptop at night looking upset, with crumpled paper on the floor around her and a clock on the wall",
+  "minutes": 5,
+  "summary": "Perfectionism is striving for everything to turn out without a single mistake. It's a common personality trait, not a medical diagnosis. It becomes a problem when your worth in your own eyes is tied to the result, so nothing ever feels like enough and you procrastinate and worry. It eases with small steps: realistic deadlines, trying “good enough” on purpose, and noticing that you've survived your mistakes before. If it's affecting your life, talk to a professional.",
+  "refs": [
+   {
+    "title": "Cleveland Clinic (2023) — 5 Signs That You Might Be a Perfectionist — and How To Find Balance",
+    "url": "https://health.clevelandclinic.org/signs-of-perfectionism"
+   },
+   {
+    "title": "American Psychological Association (2018) — Perfectionism among young people significantly increased since 1980s, study finds (Curran & Hill, Psychological Bulletin)",
+    "url": "https://www.apa.org/news/press/releases/2018/01/perfectionism-young-people"
+   }
+  ]
+ },
+ {
+  "slug": "social-anxiety-nervous-around-people",
+  "title": "Social Anxiety: Why Do I Get So Nervous Around People?",
+  "description": "Nervous around people and replaying every word later? Shyness vs. social anxiety, the symptoms, practical steps, and when to talk to a professional.",
+  "date": "2026-12-29",
+  "reviewed_on": "2026-12-01",
+  "image": "art-social-anxiety-nervous-around-people",
+  "image_alt": "Illustration of a young woman sitting at a meeting table, blushing and anxious, surrounded by question marks and dotted circles, with her colleagues standing around her",
+  "minutes": 5,
+  "summary": "Social anxiety is more than shyness: a strong, lasting fear of being judged or embarrassed in front of people, which starts before the situation, continues after it, and makes you avoid ordinary things in your day. It's common and it can be helped: small steps that face situations gradually, and cognitive behavioral therapy (CBT), which the NHS considers the best treatment for it.",
+  "refs": [
+   {
+    "title": "NHS — Social anxiety (social phobia)",
+    "url": "https://www.nhs.uk/mental-health/conditions/social-anxiety/"
+   },
+   {
+    "title": "Mayo Clinic — اضطراب القلق الاجتماعي (الرهاب الاجتماعي): الأعراض والأسباب",
+    "url": "https://www.mayoclinic.org/ar/diseases-conditions/social-anxiety-disorder/symptoms-causes/syc-20353561"
+   }
+  ]
+ },
+ {
+  "slug": "does-therapy-work",
+  "title": "Does Therapy Actually Work, or Is It Just Talk? What Research Says",
+  "description": "Does therapy really work? Research says its effect is large and lasting, often matching medication. Why it works, how long it takes, what if nothing changes.",
+  "date": "2026-12-29",
+  "reviewed_on": "2026-12-03",
+  "image": "art-does-therapy-work",
+  "image_alt": "Illustration of a therapy session: a young man sitting in a chair talking, a smiling therapist holding a sheet of paper opposite him, and a speech bubble with a heart between them",
+  "minutes": 5,
+  "summary": "Yes, research says psychotherapy works: its average effect is large, in many cases equal to or greater than that of medication for the same problem, and its results last longer. But it isn't magic or instant; it takes from weeks to a year or more depending on the problem, and it works best when you're comfortable with the therapist and you agree on clear goals.",
+  "refs": [
+   {
+    "title": "American Psychological Association (2012). Recognition of Psychotherapy Effectiveness — APA Resolution",
+    "url": "https://www.apa.org/about/policy/resolution-psychotherapy"
+   },
+   {
+    "title": "American Psychological Association (2012). Research Shows Psychotherapy Is Effective But Underutilized (press release)",
+    "url": "https://www.apa.org/news/press/releases/2012/08/psychotherapy-effective"
+   },
+   {
+    "title": "Mayo Clinic (بالعربي): العلاج النفسي",
+    "url": "https://www.mayoclinic.org/ar/tests-procedures/psychotherapy/about/pac-20384616"
+   }
+  ]
  }
 ]

@@ -41,10 +41,13 @@ Key facts:
 - [Thanaweya Exam Anxiety Guide (دليل الثانوية العامة)](https://drmilladmikhail.com/paths/thanaweya-guide/): practical support for students and parents during exams
 - [Sensitive Questions (أسئلة محرجة)](https://drmilladmikhail.com/questions/): non-judgmental evidence-based answers
 - [Videos (فيديوهات جلسة شيزلونج)](https://drmilladmikhail.com/videos/): organized YouTube mental health videos
+- [Podcast (بودكاست إيه اللي جوانا؟)](https://drmilladmikhail.com/podcast/): Arabic psychology podcast by Dr. Millad Mikhail on relationships, attachment, and mental health
+- Podcast RSS Feed: https://anchor.fm/s/11c061d10/podcast/rss
 - [Myth vs Fact (خرافة أم حقيقة؟)](https://drmilladmikhail.com/myth-fact/): common mental health myths clarified scientifically
 - [RSS Feed (Arabic Articles)](https://drmilladmikhail.com/feed.xml)
 
 ## Articles (Arabic)
+- [براعي حد مريض ومتهدّ: إزاي آخد بالي من نفسي من غير ذنب؟](https://drmilladmikhail.com/articles/caregiver-burnout/): بتراعي أبوك أو أمك أو حد مريض في البيت وحاسس إنك اتهدّيت؟ اعرف علامات إرهاق مقدّم الرعاية، وليه الذنب طبيعي، و7 خطوات تاخد بيها بالك من نفسك.
 - [الخجل ولا الانطوائية: إيه الفرق؟ وأعرف منين أنا أنهي واحد؟](https://drmilladmikhail.com/articles/shyness-vs-introversion/): خجول ولا انطوائي؟ اعرف الفرق بين الخجل والانطوائية بحسب علماء النفس، وإزاي تعرف إنت أنهي واحد، وخطوات بسيطة تتعامل بيها مع الخجل من غير ما تغيّر طبعك.
 - [خناق الأب والأم قدام العيال: بيأثر عليهم إزاي؟](https://drmilladmikhail.com/articles/parents-arguing-effect-on-children/): خناق الأب والأم قدام العيال بيأثر عليهم إزاي؟ اعرف الفرق بين الخلاف العادي والمؤذي، وإمتى تقلق، و7 خطوات تختلفوا بيها من غير ما تأذوهم.
 - [الاختبارات النفسية على النت: أصدّق النتيجة لحد فين؟](https://drmilladmikhail.com/articles/online-psychological-tests-trust/): الاختبارات النفسية على النت تنفع لحد فين؟ اعرف الفرق بين المقياس العلمي واختبار التسلية، وليه النتيجة مش تشخيص، و6 أسئلة تسألها قبل ما تصدّق النتيجة.
@@ -130,6 +133,10 @@ Key facts:
 - [Procrastination Isn't Laziness: Why I Put Things Off and How to Start](https://drmilladmikhail.com/en/articles/procrastination-not-laziness/): Why do I put everything off even when it matters? Procrastination isn't laziness but escaping a heavy feeling. Causes, first steps and when to get help.
 - [Fighting About Money: How Couples Can Agree Without Losing Each Other](https://drmilladmikhail.com/en/articles/money-fights-couples/): Money fights between couples are often not about money. Why they repeat, the story behind each view, and practical steps to agree on a household budget.
 - [What Is Cognitive Behavioral Therapy (CBT)? A Simple Explanation](https://drmilladmikhail.com/en/articles/cbt-explained/): What is cognitive behavioral therapy (CBT)? How thoughts affect feelings and actions, what happens in sessions, what it helps with, and an exercise to try.
+- [Stingy, or Just Limited Means? How to Tell the Difference](https://drmilladmikhail.com/en/articles/stingy-or-limited-means/): Is the person in front of you stingy or just short on money? Stinginess vs. limited means vs. money control, yellow and green flags, and how to check.
+- [Perfectionism: Why Is Nothing I Do Ever Good Enough?](https://drmilladmikhail.com/en/articles/perfectionism-never-good-enough/): Why is nothing I do ever good enough? How perfectionism differs from high standards, its signs, and practical steps to go easier on yourself.
+- [Social Anxiety: Why Do I Get So Nervous Around People?](https://drmilladmikhail.com/en/articles/social-anxiety-nervous-around-people/): Nervous around people and replaying every word later? Shyness vs. social anxiety, the symptoms, practical steps, and when to talk to a professional.
+- [Does Therapy Actually Work, or Is It Just Talk? What Research Says](https://drmilladmikhail.com/en/articles/does-therapy-work/): Does therapy really work? Research says its effect is large and lasting, often matching medication. Why it works, how long it takes, what if nothing changes.
 
 ## Film Analyses (Arabic — سينما على الشيزلونج)
 - [تحليل فيلم Shutter Island النفسي: لما العقل يهرب من وجع مش قادر يشيله (Shutter Island, 2010)](https://drmilladmikhail.com/cinema/shutter-island/): جزيرة معزولة، مستشفى غامض، ومريضة اختفت من غير أثر. تحليل نفسي لفيلم Shutter Island: إزاي العقل بيهرب من صدمة أكبر من طاقته، وإزاي الإنكار بيحصل معانا بشكل أبسط.
@@ -168,6 +175,7 @@ Key facts:
 - [The Science of Calm (English, Amazon)](https://www.amazon.com/dp/B0HXMTLXDY)
 - [The Science of Calm (English, Apple Books)](https://books.apple.com/us/book/the-science-of-calm/id6851871465)
 - [The Psychology of a Champion (English, Amazon, Kindle and paperback)](https://www.amazon.com/dp/B0HXXXDQZW)
+- [The Psychology of a Champion (English, Apple Books)](https://books.apple.com/us/book/the-psychology-of-a-champion/id6853363928)
 - [سيكولوجية البطل (Arabic, Amazon, Kindle)](https://www.amazon.com/dp/B0HTKDF3H4)
 - [Calm Mind: Coloring Book for Adults (Amazon)](https://www.amazon.com/dp/B0HVXD2SD6)
 - [Calm Mind 2: A Peaceful Day (Amazon)](https://www.amazon.com/dp/B0HW1MLRRJ)

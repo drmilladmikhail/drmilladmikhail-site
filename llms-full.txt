@@ -41,6 +41,8 @@ Key facts:
 - [Thanaweya Exam Anxiety Guide (دليل الثانوية العامة)](https://drmilladmikhail.com/paths/thanaweya-guide/): practical support for students and parents during exams
 - [Sensitive Questions (أسئلة محرجة)](https://drmilladmikhail.com/questions/): non-judgmental evidence-based answers
 - [Videos (فيديوهات جلسة شيزلونج)](https://drmilladmikhail.com/videos/): organized YouTube mental health videos
+- [Podcast (بودكاست إيه اللي جوانا؟)](https://drmilladmikhail.com/podcast/): Arabic psychology podcast by Dr. Millad Mikhail on relationships, attachment, and mental health
+- Podcast RSS Feed: https://anchor.fm/s/11c061d10/podcast/rss
 - [Myth vs Fact (خرافة أم حقيقة؟)](https://drmilladmikhail.com/myth-fact/): common mental health myths clarified scientifically
 - [RSS Feed (Arabic Articles)](https://drmilladmikhail.com/feed.xml)
 
@@ -54,6 +56,11 @@ Dr. Millad Mikhail (Ph.D. in Mental Health, Suez Canal University, 2022; APA mem
 - Master's (2018, Suez Canal University): "The Effectiveness of an Enriching Program Based on Neuro-Linguistic Programming to Develop Verbal Fluency for Teacher-Students" (فاعلية برنامج إثرائي قائم على البرمجة اللغوية العصبية لتنمية الطلاقة اللفظية لدى الطلاب المعلمين).
 
 ## Arabic Articles (Full Digest)
+### [براعي حد مريض ومتهدّ: إزاي آخد بالي من نفسي من غير ذنب؟](https://drmilladmikhail.com/articles/caregiver-burnout/)
+Published: 2026-12-29 | Category: المرونة النفسية والتعافي
+اللي بيراعي حد مريض بيتعب هو كمان، وكليفلاند كلينك بتقول إن دراسات لقت إن أكتر من 60% من مقدّمي الرعاية بيظهر عليهم علامات احتراق. الاهتمام بنفسك مش أنانية: اطلب مساعدة محددة، وخد بريك منتظم، وحط أهداف واقعية، وماتأجلش مواعيد دكتورك. ولو التعب بقى حزن أو قلق مستمر، كلّم متخصص.
+Sources: Cleveland Clinic: Caregiver Burnout: What It Is, Symptoms & Prevention (آخر تحديث 16 أغسطس 2023), Mayo Clinic: Caregiver stress: Tips for taking care of yourself (9 أغسطس 2023), مايو كلينك (بالعربي): الضغط النفسي الواقع على مقدم الرعاية: نصائح للعناية بنفسك, NHS: Carers' breaks and respite care (آخر مراجعة 1 مايو 2026)
+
 ### [الخجل ولا الانطوائية: إيه الفرق؟ وأعرف منين أنا أنهي واحد؟](https://drmilladmikhail.com/articles/shyness-vs-introversion/)
 Published: 2026-12-28 | Category: الشخصية والسلوك
 الانطوائية متعلقة بالطاقة: الانطوائي بيشحن نفسه من الهدوء ومن جوّاه، وبيفضّل القعدات الصغيرة. أما الخجل فمتعلق بالخوف من حكم الناس: الخجول غالبًا نفسه يتكلم ويقرّب، بس القلق بيوقفه. الاتنين مش عيب ولا مرض، والانطوائية مش محتاجة تتغيّر، أما الخجل فينفع تتعلم تتعامل معاه بخطوات صغيرة.
@@ -470,6 +477,26 @@ Published: 2026-12-16
 Cognitive behavioral therapy (CBT) is a talking therapy based on the idea that our thoughts, emotions, physical feelings and actions are connected, so changing an unhelpful thought or action changes the rest. It is structured, with a set number of sessions and exercises in between. Research supports it for depression, anxiety and many other problems, but it doesn't suit everyone, and a professional is the one to decide.
 Sources: NHS: Cognitive behavioural therapy (CBT), American Psychological Association: What is Cognitive Behavioral Therapy?, Royal College of Psychiatrists: Cognitive behavioural therapy (CBT) (Arabic translation)
 
+### [Stingy, or Just Limited Means? How to Tell the Difference](https://drmilladmikhail.com/en/articles/stingy-or-limited-means/)
+Published: 2026-12-29
+The engagement gold, the wedding and gifts alone aren't a measure of stinginess; they're decisions about occasions. Stinginess shows in the everyday pattern: spending on themselves but not on you, not being open about their situation, throwing things back at you, or refusing any compromise. Ask the person, not other people, talk about the numbers and the plan, and take your time before any formal step.
+Sources: Dew, Britt & Huston (2012). Examining the relationship between financial issues and divorce. Family Relations, Francis-Tan & Mialon. ‘A Diamond is Forever’ and Other Fairy Tales: Wedding Expenses and Marriage Duration (SSRN), NNEDV — About Financial Abuse
+
+### [Perfectionism: Why Is Nothing I Do Ever Good Enough?](https://drmilladmikhail.com/en/articles/perfectionism-never-good-enough/)
+Published: 2026-12-29
+Perfectionism is striving for everything to turn out without a single mistake. It's a common personality trait, not a medical diagnosis. It becomes a problem when your worth in your own eyes is tied to the result, so nothing ever feels like enough and you procrastinate and worry. It eases with small steps: realistic deadlines, trying “good enough” on purpose, and noticing that you've survived your mistakes before. If it's affecting your life, talk to a professional.
+Sources: Cleveland Clinic (2023) — 5 Signs That You Might Be a Perfectionist — and How To Find Balance, American Psychological Association (2018) — Perfectionism among young people significantly increased since 1980s, study finds (Curran & Hill, Psychological Bulletin)
+
+### [Social Anxiety: Why Do I Get So Nervous Around People?](https://drmilladmikhail.com/en/articles/social-anxiety-nervous-around-people/)
+Published: 2026-12-29
+Social anxiety is more than shyness: a strong, lasting fear of being judged or embarrassed in front of people, which starts before the situation, continues after it, and makes you avoid ordinary things in your day. It's common and it can be helped: small steps that face situations gradually, and cognitive behavioral therapy (CBT), which the NHS considers the best treatment for it.
+Sources: NHS — Social anxiety (social phobia), Mayo Clinic — اضطراب القلق الاجتماعي (الرهاب الاجتماعي): الأعراض والأسباب
+
+### [Does Therapy Actually Work, or Is It Just Talk? What Research Says](https://drmilladmikhail.com/en/articles/does-therapy-work/)
+Published: 2026-12-29
+Yes, research says psychotherapy works: its average effect is large, in many cases equal to or greater than that of medication for the same problem, and its results last longer. But it isn't magic or instant; it takes from weeks to a year or more depending on the problem, and it works best when you're comfortable with the therapist and you agree on clear goals.
+Sources: American Psychological Association (2012). Recognition of Psychotherapy Effectiveness — APA Resolution, American Psychological Association (2012). Research Shows Psychotherapy Is Effective But Underutilized (press release), Mayo Clinic (بالعربي): العلاج النفسي
+
 ## Psychological Film Analyses (سينما على الشيزلونج)
 ### [تحليل فيلم Shutter Island النفسي: لما العقل يهرب من وجع مش قادر يشيله](https://drmilladmikhail.com/cinema/shutter-island/)
 Film: Shutter Island (2010) — Dir. Martin Scorsese | Theme: آليات الدفاع النفسي وصدمة الفقد
@@ -606,6 +633,7 @@ Film: A Beautiful Mind (2001) — Dir. Ron Howard | Theme: الفصام والت
 - [The Science of Calm (English, Amazon)](https://www.amazon.com/dp/B0HXMTLXDY)
 - [The Science of Calm (English, Apple Books)](https://books.apple.com/us/book/the-science-of-calm/id6851871465)
 - [The Psychology of a Champion (English, Amazon, Kindle and paperback)](https://www.amazon.com/dp/B0HXXXDQZW)
+- [The Psychology of a Champion (English, Apple Books)](https://books.apple.com/us/book/the-psychology-of-a-champion/id6853363928)
 - [سيكولوجية البطل (Arabic, Amazon, Kindle)](https://www.amazon.com/dp/B0HTKDF3H4)
 - [Calm Mind: Coloring Book for Adults (Amazon)](https://www.amazon.com/dp/B0HVXD2SD6)
 - [Calm Mind 2: A Peaceful Day (Amazon)](https://www.amazon.com/dp/B0HW1MLRRJ)

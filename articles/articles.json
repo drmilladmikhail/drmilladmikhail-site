@@ -1,5 +1,35 @@
 [
   {
+    "slug": "caregiver-burnout",
+    "title": "براعي حد مريض ومتهدّ: إزاي آخد بالي من نفسي من غير ذنب؟",
+    "description": "بتراعي أبوك أو أمك أو حد مريض في البيت وحاسس إنك اتهدّيت؟ اعرف علامات إرهاق مقدّم الرعاية، وليه الذنب طبيعي، و7 خطوات تاخد بيها بالك من نفسك.",
+    "summary": "اللي بيراعي حد مريض بيتعب هو كمان، وكليفلاند كلينك بتقول إن دراسات لقت إن أكتر من 60% من مقدّمي الرعاية بيظهر عليهم علامات احتراق. الاهتمام بنفسك مش أنانية: اطلب مساعدة محددة، وخد بريك منتظم، وحط أهداف واقعية، وماتأجلش مواعيد دكتورك. ولو التعب بقى حزن أو قلق مستمر، كلّم متخصص.",
+    "refs": [
+      {
+        "title": "Cleveland Clinic: Caregiver Burnout: What It Is, Symptoms & Prevention (آخر تحديث 16 أغسطس 2023)",
+        "url": "https://my.clevelandclinic.org/health/diseases/9225-caregiver-burnout"
+      },
+      {
+        "title": "Mayo Clinic: Caregiver stress: Tips for taking care of yourself (9 أغسطس 2023)",
+        "url": "https://www.mayoclinic.org/healthy-lifestyle/stress-management/in-depth/caregiver-stress/art-20044784"
+      },
+      {
+        "title": "مايو كلينك (بالعربي): الضغط النفسي الواقع على مقدم الرعاية: نصائح للعناية بنفسك",
+        "url": "https://www.mayoclinic.org/ar/healthy-lifestyle/stress-management/in-depth/caregiver-stress/art-20044784"
+      },
+      {
+        "title": "NHS: Carers' breaks and respite care (آخر مراجعة 1 مايو 2026)",
+        "url": "https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/carer-breaks-and-respite-care"
+      }
+    ],
+    "reviewed_on": "2026-12-29",
+    "date": "2026-12-29",
+    "minutes": 5,
+    "category": "resilience-recovery",
+    "image": "art-caregiver-burnout",
+    "image_alt": "رسم لست تعبانة واقفة جنب أبوها الكبير القاعد على كرسي وماسكة له كوباية، وفوقها بطارية فاضية وساعة حيطة"
+  },
+  {
     "slug": "shyness-vs-introversion",
     "title": "الخجل ولا الانطوائية: إيه الفرق؟ وأعرف منين أنا أنهي واحد؟",
     "description": "خجول ولا انطوائي؟ اعرف الفرق بين الخجل والانطوائية بحسب علماء النفس، وإزاي تعرف إنت أنهي واحد، وخطوات بسيطة تتعامل بيها مع الخجل من غير ما تغيّر طبعك.",

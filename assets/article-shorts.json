@@ -120,6 +120,16 @@
       "verifiedAt": "2026-12-28T22:17:40Z",
       "privacyStatus": "public",
       "embeddable": true
+    },
+    "burnout-signs-recovery": {
+      "id": "_oxvf3dP8os",
+      "channelId": "UCTR2Y82KQ3743gUk6GgsIgA",
+      "title": "الإرهاق النفسي من الشغل",
+      "seconds": 53,
+      "notBefore": "2026-12-29T18:00:00Z",
+      "verifiedAt": "2026-12-29T22:08:40Z",
+      "privacyStatus": "public",
+      "embeddable": true
     }
   }
 }
