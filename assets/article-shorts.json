@@ -150,6 +150,16 @@
       "verifiedAt": "2026-12-31T22:10:02Z",
       "privacyStatus": "public",
       "embeddable": true
+    },
+    "self-criticism-harsh-inner-voice": {
+      "id": "iZZeO_EDcC8",
+      "channelId": "UCTR2Y82KQ3743gUk6GgsIgA",
+      "title": "صوت النقد القاسي",
+      "seconds": 64,
+      "notBefore": "2027-01-01T18:00:00Z",
+      "verifiedAt": "2027-01-01T21:54:08Z",
+      "privacyStatus": "public",
+      "embeddable": true
     }
   }
 }
