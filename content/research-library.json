@@ -2333,5 +2333,60 @@
       "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1940080/full"
     ],
     "added": "2026-12-31"
+  },
+  {
+    "doi": "10.1371/journal.pone.0365007",
+    "title": "Effects of exercise interventions on anxiety symptoms in adults: A bayesian three-level meta-analysis",
+    "title_ar": "آثار تدخلات التمارين البدنية على أعراض القلق لدى البالغين: تحليل تلوي بايزي ثلاثي المستويات",
+    "abstract": "Background: Exercise may reduce anxiety symptoms, but the evidence spans clinically and methodologically diverse populations, interventions, comparators, and instruments. We estimated the average association while examining whether dependence among multiple outcomes, effect-size construction, heterogeneity, and study-level characteristics limit interpretation.\n\nMethods: We searched PubMed, Embase, Web of Science, Scopus, CINAHL via EBSCOhost, and the Cochrane Library from inception to May 30, 2026. The primary analysis used 126 reconstructed change-score Hedges’ g estimates from 93 randomized controlled trials (RCTs). A Bayesian three-level random-effects model included study- and effect-level random intercepts. Sensitivity analyses examined alternative pre-post correlations, post-intervention scores, small studies, outliers, influence, one effect per study, cluster-robust inference, and assumed within-study sampling correlations.\n\nResults: The 93 RCTs contributed 126 effects and 6,558 distinct randomized participants. The posterior mean of the overall mean true effect was g = −0.97 (95% credible interval [CrI] −1.28 to −0.66). The 95% posterior predictive interval for a new latent true effect was −3.93 to 2.00. Frequentist change-score estimates varied with the assumed pre-post correlation: g = −0.84 at r = 0.25, −1.00 at r = 0.50, and −1.35 at r = 0.75. After seven residual outlier effects were excluded, the estimate attenuated to g = −0.79 (95% CI −1.00 to −0.57), and the study-level variance decreased from 2.20 to 1.01. Its 95% prediction interval for the true effect in a new study still crossed zero. Measurement scale family was associated with effect-size variation (QM = 15.52, df = 5, p = 0.0084). Exercise-category and baseline-severity comparisons remained ecological and imprecise for future settings.\n\nConclusions: Exercise was associated with lower anxiety scores on average, but the magnitude was sensitive to effect-size assumptions and the distribution of true effects was extremely heterogeneous. The evidence does not establish a universally transportable effect, a superior exercise category, an individual-level severity-response rule, or an optimal exercise dose. Overall certainty was very low.",
+    "abstract_ar": "الخلفية: قد تخفّف التمارين البدنية أعراض القلق، لكن الأدلة تشمل فئات سكانية وتدخلات ومجموعات أو شروط مقارنة وأدوات قياس متنوعة سريريًا ومنهجيًا. قدّرنا متوسط الارتباط وفحصنا ما إذا كان الاعتماد المتبادل بين النتائج المتعددة، وطريقة حساب حجم الأثر، وعدم التجانس، والخصائص على مستوى الدراسات تحدّ من تفسيره.\n\nالمنهجية: بحثنا في PubMed وEmbase وWeb of Science وScopus وCINAHL عبر EBSCOhost، وفي مكتبة كوكرين، منذ بدء فهرسة كل قاعدة وحتى 30 مايو 2026. استخدم التحليل الأساسي 126 تقديرًا مُعاد بناؤه لمعامل هيدجز (g) استنادًا إلى درجات التغيّر في 93 تجربة عشوائية مضبوطة. وتضمّن نموذج بايزي ثلاثي المستويات للتأثيرات العشوائية ثوابت عشوائية على مستويَي الدراسة وحجم الأثر. وفحصت تحليلات الحساسية افتراضات بديلة للارتباط بين القياسين القبلي والبعدي، ودرجات ما بعد التدخل، والدراسات الصغيرة، والقيم المتطرفة، ومدى تأثير التقديرات، واستخدام حجم أثر واحد لكل دراسة، والاستدلال المتين المراعي للتجمّع، والارتباطات العيّنية المفترضة داخل كل دراسة.\n\nالنتائج: أسهمت التجارب العشوائية المضبوطة الـ93 بـ126 حجم أثر و6,558 مشاركًا غير مكرّر وُزّعوا عشوائيًا. وكان المتوسط البَعدي للمتوسط الكلي للأثر الحقيقي g = −0.97 (الفاصل المصداقي 95%: من −1.28 إلى −0.66). وامتد فاصل التنبؤ البَعدي بنسبة 95% لأثر حقيقي كامن جديد من −3.93 إلى 2.00. وتباينت التقديرات التكرارية المستندة إلى درجات التغيّر باختلاف الارتباط المفترض بين القياسين القبلي والبعدي: بلغ g = −0.84 عند r = 0.25، و−1.00 عند r = 0.50، و−1.35 عند r = 0.75. وبعد استبعاد سبعة أحجام أثر ذات بواقٍ متطرفة، تقلّص التقدير إلى g = −0.79 (فاصل الثقة 95%: من −1.00 إلى −0.57)، وانخفض التباين على مستوى الدراسات من 2.20 إلى 1.01. وظل فاصل التنبؤ بنسبة 95% للأثر الحقيقي في دراسة جديدة يشمل الصفر. وارتبطت فئة مقياس القياس بتباين أحجام الأثر (QM = 15.52، درجات الحرية = 5، p = 0.0084). وظلّت المقارنات بحسب نوع التمارين وشدة الأعراض عند خط الأساس قائمة على بيانات مجمّعة على مستوى الدراسات وغير دقيقة للتطبيق في سياقات مستقبلية.\n\nالاستنتاجات: ارتبطت التمارين البدنية بانخفاض درجات القلق في المتوسط، لكن حجم الأثر كان حساسًا لافتراضات حسابه، وكان توزيع الآثار الحقيقية شديد التباين. ولا تثبت الأدلة أثرًا قابلًا للتعميم على جميع السياقات، أو تفوّق نوع من التمارين، أو قاعدة فردية تربط شدة الأعراض بالاستجابة، أو جرعة مثلى من التمارين. وكانت درجة اليقين الإجمالية منخفضة جدًا.",
+    "authors": [
+      "Chuncheng Li",
+      "Fuxin Hong",
+      "Zhen Wan",
+      "Daehee Kim",
+      "Long Wang"
+    ],
+    "journal": "PLOS ONE",
+    "journal_ar": "بلوس ون",
+    "volume": "21",
+    "issue": "12",
+    "issue_ar": "ديسمبر 2026",
+    "issue_en": "December 2026",
+    "pages": "e0365007",
+    "published": "2026-12-31",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "copyright": "© 2026 Li et al. This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+    "source_urls": [
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0365007"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "doi": "10.3389/fpsyg.2026.2014197",
+    "title": "Psychometric validation of the Arabic DASS-Y among Algerian children and adolescents: confirmatory factor analysis and a polytomous Rasch model",
+    "title_ar": "التحقق السيكومتري من النسخة العربية لمقياس الاكتئاب والقلق والضغط النفسي (DASS-Y) لدى أطفال ومراهقين جزائريين: تحليل عاملي توكيدي ونموذج راش متعدد الفئات",
+    "abstract": "Introduction: The Depression Anxiety Stress Scales for Youth (DASS-Y) assesses symptoms of depression, anxiety, and stress in children and adolescents; however, evidence of its psychometric properties in Arabic-speaking populations is limited. This study translated, culturally adapted, and evaluated the Arabic DASS-Y among Algerian school-attending children and adolescents.\n\nMethods: In this cross-sectional study, 732 children and adolescents aged 9–18 years (54.4% girls) were recruited from public schools in northeastern Algeria. Five factorial models were compared using confirmatory factor analysis (CFA) and exploratory structural equation modeling (ESEM): unidimensional, three-correlated-factor, bifactor CFA, three-factor ESEM, and bifactor ESEM models. Measurement invariance across sex and developmental stage and convergent validity with the Multidimensional Child and Adolescent Depression Scale (MCADS) were examined. Rasch analysis using the Partial Credit Model evaluated response-category functioning, item fit, local dependence, targeting, and differential item functioning.\n\nResults: The bifactor ESEM model showed the best fit (CFI = 0.991, TLI = 0.986, RMSEA = 0.031, SRMR = 0.028), supporting the predominance of a general emotional-distress factor (ECV = 0.687, PUC = 0.700, ωH = 0.858, relative ωH = 0.903). Ordinal alpha indicated good reliability for the total score (0.933) and the depression (0.868), anxiety (0.869), and stress (0.848) subscales. The total score correlated positively with all eight MCADS subscales (r = 0.43–0.61; all p < 0.001). Rasch analyses showed generally acceptable response-category functioning, excellent item reliability (0.98), and acceptable person reliability (0.78). Item 10 showed elevated outfit misfit (MNSQ = 1.96), although its infit was within the specified limits (MNSQ = 1.37); its removal did not meaningfully improve the results.\n\nConclusion: The Arabic DASS-Y total score provides a valid and reliable measure of general emotional distress among Algerian children and adolescents. Subscale scores should be interpreted cautiously, and Item 10 requires further evaluation. The scale supports research use and the assessment of emotional distress; however, its suitability for school-based screening requires further validation. It is not intended for psychological diagnosis.",
+    "abstract_ar": "المقدمة: يقيس مقياس الاكتئاب والقلق والضغط النفسي للأطفال والمراهقين (DASS-Y) أعراض الاكتئاب والقلق والضغط النفسي لديهم، لكن الأدلة على خصائصه السيكومترية لدى الناطقين بالعربية محدودة. ترجمت هذه الدراسة المقياس إلى العربية وكيّفته ثقافيًا وقيّمته لدى أطفال ومراهقين جزائريين ملتحقين بالمدارس.\n\nالمنهجية: استُقطب لهذه الدراسة المقطعية 732 طفلًا ومراهقًا من المدارس الحكومية في شمال شرقي الجزائر، تتراوح أعمارهم بين 9 و18 عامًا (54.4% منهم إناث). وقورنت خمسة نماذج عاملية باستخدام التحليل العاملي التوكيدي (CFA) والنمذجة الاستكشافية للمعادلات البنائية (ESEM): نموذج أحادي البُعد، ونموذج بثلاثة عوامل مترابطة، ونموذج ثنائي العامل بالتحليل العاملي التوكيدي، ونموذج بثلاثة عوامل بالنمذجة الاستكشافية، ونموذج ثنائي العامل بالنمذجة الاستكشافية. وفُحص ثبات القياس عبر الجنس والمرحلة النمائية، والصدق التقاربي مع مقياس اكتئاب الأطفال والمراهقين متعدد الأبعاد (MCADS). واستُخدم تحليل راش بنموذج الدرجات الجزئية لتقييم أداء فئات الاستجابة، ومطابقة البنود للنموذج، والاعتماد الموضعي، وملاءمة صعوبة البنود لمستويات المشاركين، والأداء التفاضلي للبنود.\n\nالنتائج: أظهر النموذج ثنائي العامل بالنمذجة الاستكشافية أفضل مطابقة (CFI = 0.991، TLI = 0.986، RMSEA = 0.031، SRMR = 0.028)، مما يدعم غلبة عامل عام للضيق الانفعالي (ECV = 0.687، PUC = 0.700، ωH = 0.858، وωH النسبي = 0.903). وأشار معامل ألفا الرتبي إلى ثبات جيد للدرجة الكلية (0.933) وللمقاييس الفرعية للاكتئاب (0.868) والقلق (0.869) والضغط النفسي (0.848). وارتبطت الدرجة الكلية إيجابيًا بجميع المقاييس الفرعية الثمانية لمقياس MCADS (r = 0.43–0.61؛ وقيمة p < 0.001 في جميع الارتباطات). وأظهرت تحليلات راش أداءً مقبولًا عمومًا لفئات الاستجابة، وثباتًا ممتازًا للبنود (0.98)، وثباتًا مقبولًا لقياس الأفراد (0.78). وأظهر البند العاشر سوء مطابقة مرتفعًا وفق مؤشر Outfit (MNSQ = 1.96)، رغم بقاء مؤشر Infit ضمن الحدود المحدّدة (MNSQ = 1.37)، ولم يُحسّن حذفه النتائج بصورة تُذكر.\n\nالاستنتاج: توفّر الدرجة الكلية للنسخة العربية من DASS-Y قياسًا صادقًا وثابتًا للضيق الانفعالي العام لدى الأطفال والمراهقين الجزائريين. وينبغي تفسير درجات المقاييس الفرعية بحذر، كما يحتاج البند العاشر إلى مزيد من التقييم. وتدعم النتائج استخدام المقياس في البحث وتقييم الضيق الانفعالي، لكن ملاءمته للتحرّي في المدارس تتطلب مزيدًا من التحقق. وهو غير مخصّص للتشخيص النفسي.",
+    "authors": [
+      "Rachid Ziad",
+      "Atika Khalaf"
+    ],
+    "journal": "Frontiers in Psychology",
+    "journal_ar": "فرونتيرز في علم النفس",
+    "volume": "17",
+    "issue": "",
+    "issue_ar": "ديسمبر 2026",
+    "issue_en": "December 2026",
+    "pages": "2014197",
+    "published": "2026-12-31",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "copyright": "© 2026 Ziad and Khalaf. This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY). The use, distribution or reproduction in other forums is permitted, provided the original author(s) and the copyright owner(s) are credited and that the original publication in this journal is cited, in accordance with accepted academic practice. No use, distribution or reproduction is permitted which does not comply with these terms.",
+    "source_urls": [
+      "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2014197/full"
+    ],
+    "added": "2027-01-01"
   }
 ]
