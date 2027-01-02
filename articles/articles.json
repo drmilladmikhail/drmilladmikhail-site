@@ -1,5 +1,39 @@
 [
   {
+    "slug": "study-proved-science-news",
+    "title": "«دراسة أثبتت»: إزاي أقرا خبر علمي من غير ما أتخدع؟",
+    "description": "«دراسة أثبتت» بتوصلك كل يوم؟ 8 أسئلة بسيطة تعرف بيها الخبر العلمي أو الصحي صادق ولا متضخّم: بشر ولا فيران، ارتباط ولا سبب، ومين موّل البحث.",
+    "summary": "مش كل «دراسة أثبتت» معناها إن العلم قال كلمته الأخيرة. الخبر بيتضخّم في الطريق من البحث للبيان الصحفي للبوست، فاسأل: فين الدراسة؟ اتعملت على بشر؟ ارتباط ولا سبب؟ كام واحد شارك ومين موّل؟ وقبل ما تغيّر أي حاجة في صحتك، ارجع للمتخصص.",
+    "refs": [
+      {
+        "title": "Sumner P, Vivian-Griffiths S, Boivin J, Williams A, et al. (2014). The association between exaggeration in health related science news and academic press releases: retrospective observational study. BMJ 349:g7015. DOI 10.1136/bmj.g7015",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4262123"
+      },
+      {
+        "title": "MedlinePlus (U.S. National Library of Medicine): Understanding Medical Research",
+        "url": "https://nlm.nih.gov/medlineplus/understandingmedicalresearch.html"
+      },
+      {
+        "title": "NCCIH (NIH): Know the Science — Checklist for Understanding Health News Stories",
+        "url": "https://files.nccih.nih.gov/kts-checklist-for-understanding-health-news-stories-01-508.pdf"
+      },
+      {
+        "title": "Harvard Health Publishing, Robert H. Shmerling: Careful! Health news headlines can be deceiving (12 نوفمبر 2021)",
+        "url": "https://www.health.harvard.edu/blog/careful-health-news-headlines-can-be-deceiving-202111122636"
+      },
+      {
+        "title": "BPS Research Digest, Christian Jarrett: Surprising or contradictory health news stories encourage readers to be sceptical about science (13 أغسطس 2015) — عن Chang (2015), Science Communication, DOI 10.1177/1075547015597914",
+        "url": "https://bps.org.uk/research-digest/surprising-or-contradictory-health-news-stories-encourage-readers-be-sceptical"
+      }
+    ],
+    "reviewed_on": "2027-01-02",
+    "date": "2027-01-02",
+    "minutes": 5,
+    "category": "research-education",
+    "image": "art-study-proved-science-news",
+    "image_alt": "رسم لست قاعدة على كنبة بتبص في موبايلها، وفوقها فقاعة دهبي فيها نجوم لامعة زي عنوان خبر مبهر، وجنبها فقاعة فيها علامة استفهام"
+  },
+  {
     "slug": "gratitude-does-it-work",
     "title": "الامتنان بيفرق فعلًا ولا كلام تنمية بشرية؟ الأبحاث بتقول إيه",
     "description": "الامتنان بيفرق فعلًا ولا كلام تنمية بشرية؟ الأبحاث بتقول إن تمارين الامتنان بتحسّن المزاج شوية بس مش علاج للاكتئاب. اعرف تجربه إزاي صح وامتى تكلم متخصص.",
