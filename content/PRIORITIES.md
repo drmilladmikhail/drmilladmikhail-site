@@ -6,68 +6,70 @@ this file before choosing a topic and prefer what ranks higher here — but only
 inside their own rules (articles still come from the book, tests only from
 validated scales in tests/ROADMAP.md, etc.).
 
-**Updated:** 2026-12-16
-**Data basis:** Cloudflare Web Analytics 2026-12-01 → 2026-12-16, compared with 2026-11-16 → 2026-12-01, + the Google Search Console emails of the last 16 days.
-**Caution:** traffic is small and sampled (Cloudflare rounds to tens). A page seen "a few times" is a hint, not proof.
+**Updated:** 2027-01-01
+**Data basis:** Cloudflare Web Analytics 2026-12-17 → 2027-01-01, compared with 2026-12-02 → 2026-12-17, + the Google Search Console emails of the last 16 days.
+**Caution:** traffic is small and sampled (Cloudflare rounds to tens). This period most visits came from US desktops with no referrer, which is probably partly our own checks and automated page tests, so read the rankings below as hints, not proof.
 
 ## What visitors do (rankings only)
 
-- Visits are **lower than the previous period**, but people who come now open **more pages per visit**.
-- The **researchers' library (/research/library/) is now the #1 page**, ahead of the home page. The whole site peaked on 3–4 December, right when the two Arabic PDF references (DSM-5-TR guide, depression treatment guide) went live there, so they are the probable reason (the statistics do not prove it). The likely audience is students and practitioners; downloads themselves are not measured.
-- After the library: home page, **worksheets hub**, **tests hub**, brain explorer, /partner/, /questions/, relationship map (new), articles hub.
-- **The audience is wider in the Arab world**: Algeria, Lebanon, Morocco, Iraq, Libya and Saudi Arabia now appear clearly next to Egypt and the US. Keep the Egyptian voice, but explain very local words and give non-Egyptian help lines through /help-now/.
-- Facebook (mobile app) and direct/WhatsApp-style visits are close to each other as sources; Google is small in Cloudflare, but Search Console reported a new 28-day click record on 2 December.
-- **Mobile is about three quarters of visits.** Check every new page on a phone first.
-- Single articles are read a little each: narcissistic partner, four attachment styles, life satisfaction. No article stands out this period.
-- Topic groups by interest: (1) professional / study references, (2) practical tools (worksheets, tests, maps), (3) relationships & attachment, (4) depression, (5) wellbeing.
+- Visits stayed **about the same** as the previous period; page views were **a little lower** (the library spike of early December faded).
+- **Facebook disappeared as a referrer** this period (it was the #1 or #2 source before). Almost all visits are now "direct". Sharing on Facebook/WhatsApp is the fastest way to bring real readers back.
+- **Bing now sends more visits than Google** (both still small). The English pages and clean sitemap may help here; keep titles and descriptions clear.
+- Top pages: home, **/questions/**, worksheets hub, **/about/**, **/book/**, researchers' library, tests hub, **/about/qualifications/**, **/podcast/** (new), relationship map.
+- **Trust pages rose**: about, qualifications, the therapist profile and /sessions/ all appear. People check *who is behind the site* before reading or booking. Keep bylines, credentials and "reviewed on" dates visible.
+- Most-read single articles: couples counseling, does therapy work, people-pleasing / saying no, intrusive thoughts vs OCD, anxiety during pregnancy; then self-confidence and perfectionism.
+- Topic groups by interest: (1) relationships & marriage, (2) starting therapy / trusting therapy, (3) anxiety (intrusive thoughts, pregnancy), (4) self-esteem & people-pleasing, (5) practical tools (worksheets, tests, questions).
+- Desktop was larger than mobile this period, unlike before (likely the automated visits). Still check every new page on a phone first: real Facebook/WhatsApp readers are on mobile.
+- The Arab-world audience is still there (Egypt, Algeria, Lebanon, Morocco, Saudi Arabia, Libya, Iraq).
 
 ## Next article topics (from the book «ليه بنحب اللي بيوجعنا؟»)
 
-Ch. 1, 2, 4, 5 and 6 already have articles. Next:
-1. **Ch. 3 — جذورك**: how the family home and first heartbreak shape who we choose (links to /partner/, the attachment test and the four attachment styles article).
-2. **Ch. 7 — اختيار صح**: green flags, and how to choose a secure partner (links to /relationship-map/).
-3. **Conclusion — عهد مع نفسي**: self-worth and a personal promise in love.
+Ch. 1, 2, 4, 5 and 6 already have articles; ch. 3 and 7 only appear as "inspired by" in the partner series. Relationships are the #1 interest this period, so the book articles come first again:
+1. **Ch. 3 — جذورك**: how the family home and first heartbreak shape who we choose (link /partner/, the attachment test, /articles/couples-counseling/).
+2. **Ch. 7 — اختيار صح**: green flags, and how to choose a secure partner (link /relationship-map/ and the red-green-flags worksheet).
+3. **Conclusion — عهد مع نفسي**: self-worth and a personal promise in love (link build-self-confidence and people-pleasing).
 4. **Ch. 6 follow-up — الفقد في الحب**: grieving a relationship that ended.
-5. **Ch. 2 follow-up** on attachment in daily life.
-In the general editorial calendar, prefer rows that fit the study/reference interest first: «الاختبارات النفسية على النت: نصدقها لحد فين؟», then «أول جلسة علاج نفسي: بيحصل فيها إيه؟» and «دراسة أثبتت: إزاي تقرا خبر علمي».
-Every new article should end with one practical next step (a worksheet or a test), because those hubs are what visitors open.
+5. **Ch. 5 follow-up**: people-pleasing inside a relationship (why I keep giving in) — joins the book with a top-read article.
+In the general editorial calendar, prefer rows about couples/marriage, starting therapy, and everyday anxiety (intrusive thoughts, health worry). Every new article should end with one practical next step (a worksheet, a test, or a /questions/ entry).
 
 ## Next self-tests
 
-The ROADMAP "Next" list is empty: RAS, Mini-SPIN and ASRS were skipped for licence reasons, so do not build them.
-1. First propose new public-domain / free-use candidates and verify the permission and exact items from the official source.
-2. Prefer, if a free-use scale can be verified: social support, then resilience, then relationship topics.
-3. Feature existing tests meanwhile: attachment-style, TIPI, WHO-5, life satisfaction, burnout.
+Resilience (BRS) is done. From tests/ROADMAP.md candidates, only after verifying free-use permission and exact items from the official source:
+1. **Couples Satisfaction Index CSI-4** — fits the #1 interest (relationships). Skip if Rogge lab permission cannot be confirmed.
+2. Perceived Stress Scale PSS-10 — only if the licence allows free web use.
+3. Meanwhile feature existing tests: attachment-style, PHQ-8 (opened this period), resilience-BRS, self-esteem, social support.
 
 ## Glossary terms (add only if not already in /glossary/)
 
-1. الارتباط الصادم (trauma bonding)
-2. القصف بالحب (love bombing)
-3. فقدان الاستمتاع (anhedonia) — supports the depression page, the most-opened term this period
-4. التشخيص التفريقي (differential diagnosis) — supports the DSM-5-TR guide readers
-5. التنشيط السلوكي (behavioral activation) — supports the depression guide readers
-6. التعزيز المتقطع (intermittent reinforcement)
+Intermittent reinforcement + trauma bonding are prepared and wait for publishing (see the pending note in the project). Then:
+1. القصف بالحب (love bombing)
+2. إرضاء الناس (people-pleasing) — supports a top-read article
+3. الوسواس القهري (OCD) / الأفكار الاقتحامية already exists — add التطمين القهري (reassurance seeking) instead
+4. فقدان الاستمتاع (anhedonia)
+5. التنشيط السلوكي (behavioral activation)
+6. التشخيص التفريقي (differential diagnosis)
 
 ## Worksheet topics
 
-Worksheets moved up to the top three pages, so this is worth keeping monthly.
-1. متابعة خطة الشفاء ٢١ يوم (21-day healing tracker, ch. 6)
-2. رسايل البيت عن الحب (family messages about love, ch. 3)
-3. رسالة لحد فقدته (a gentle grief-writing sheet)
+The worksheets hub stayed in the top three pages, so keep the monthly worksheet.
+1. رسايل البيت عن الحب (family messages about love, ch. 3) — pairs with the next book article
+2. متابعة خطة الشفاء ٢١ يوم (21-day healing tracker, ch. 6)
+3. أقول لأ إزاي (a small "saying no" practice sheet) — supports people-pleasing, a top-read article
+4. رسالة لحد فقدته (a gentle grief-writing sheet)
 
 ## English translations — order
 
-The 16 prepared adaptations were published on 2026-12-16. Check en/articles/articles.json first, then:
-1. emotionally-abusive-partner
-2. perfectionism-never-good-enough
-3. social-anxiety-nervous-around-people
-4. does-therapy-work
+Check en/articles/articles.json and the pending patch first (trauma-after-hard-event + first-year-of-marriage wait for approval). Then, by what Arabic readers opened:
+1. couples-counseling
+2. intrusive-thoughts-vs-ocd
+3. build-self-confidence
+4. first-therapy-session
+5. emotionally-abusive-partner (once it has reviewed_on)
 
 ## Videos on the home page
 
-No change: /videos/ gets very few direct visits, so the data does not support re-ordering `featured` in assets/videos.json.
+No change: /videos/ did not appear among the visited pages, so the data does not support re-ordering `featured` in assets/videos.json.
 
 ## Small site changes made from this report
 
-- The researchers' library now points visitors to the tests, the glossary and the worksheets under the two PDF guides.
-- /relationship-map/ was missing from sitemap.xml; added through tools/sitemap_policy.py so Google can find it.
+- /sessions/ now links, under the booking questions, to the first-therapy-session, does-therapy-work and couples-counseling articles (trust and relationship pages were read most this period).

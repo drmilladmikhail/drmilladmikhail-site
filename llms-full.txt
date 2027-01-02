@@ -56,6 +56,11 @@ Dr. Millad Mikhail (Ph.D. in Mental Health, Suez Canal University, 2022; APA mem
 - Master's (2018, Suez Canal University): "The Effectiveness of an Enriching Program Based on Neuro-Linguistic Programming to Develop Verbal Fluency for Teacher-Students" (فاعلية برنامج إثرائي قائم على البرمجة اللغوية العصبية لتنمية الطلاقة اللفظية لدى الطلاب المعلمين).
 
 ## Arabic Articles (Full Digest)
+### [«دراسة أثبتت»: إزاي أقرا خبر علمي من غير ما أتخدع؟](https://drmilladmikhail.com/articles/study-proved-science-news/)
+Published: 2027-01-02 | Category: الأبحاث والتعليم النفسي
+مش كل «دراسة أثبتت» معناها إن العلم قال كلمته الأخيرة. الخبر بيتضخّم في الطريق من البحث للبيان الصحفي للبوست، فاسأل: فين الدراسة؟ اتعملت على بشر؟ ارتباط ولا سبب؟ كام واحد شارك ومين موّل؟ وقبل ما تغيّر أي حاجة في صحتك، ارجع للمتخصص.
+Sources: Sumner P, Vivian-Griffiths S, Boivin J, Williams A, et al. (2014). The association between exaggeration in health related science news and academic press releases: retrospective observational study. BMJ 349:g7015. DOI 10.1136/bmj.g7015, MedlinePlus (U.S. National Library of Medicine): Understanding Medical Research, NCCIH (NIH): Know the Science — Checklist for Understanding Health News Stories, Harvard Health Publishing, Robert H. Shmerling: Careful! Health news headlines can be deceiving (12 نوفمبر 2021)
+
 ### [الامتنان بيفرق فعلًا ولا كلام تنمية بشرية؟ الأبحاث بتقول إيه](https://drmilladmikhail.com/articles/gratitude-does-it-work/)
 Published: 2027-01-01 | Category: المرونة النفسية والتعافي
 الأبحاث بتقول إن تمارين الامتنان، زي إنك تكتب حاجات ممتن ليها أو تبعت رسالة شكر، ممكن تحسّن المزاج والرضا عن الحياة شوية. لكن أثرها على الاكتئاب والقلق صغير، والباحثين بيعتبروها مكمّل مش علاج. جرّبها بطريقة بسيطة ومحددة، ومن غير ما تكتم وجعك، ولو الحزن أو القلق مكمّل كلّم متخصص.
@@ -511,6 +516,16 @@ Sources: NHS — Social anxiety (social phobia), Mayo Clinic — اضطراب ا
 Published: 2026-12-29
 Yes, research says psychotherapy works: its average effect is large, in many cases equal to or greater than that of medication for the same problem, and its results last longer. But it isn't magic or instant; it takes from weeks to a year or more depending on the problem, and it works best when you're comfortable with the therapist and you agree on clear goals.
 Sources: American Psychological Association (2012). Recognition of Psychotherapy Effectiveness — APA Resolution, American Psychological Association (2012). Research Shows Psychotherapy Is Effective But Underutilized (press release), Mayo Clinic (بالعربي): العلاج النفسي
+
+### [After an Accident or a Hard Event: When Is It Psychological Trauma?](https://drmilladmikhail.com/en/articles/trauma-after-hard-event/)
+Published: 2027-01-02
+After any accident or traumatic event it's normal to have nightmares, memories that come back against your will, tension and poor sleep, and most people get better with time and support. But if the symptoms are still severe and haven't improved at all after a month, or they've lasted more than three months and are affecting your life, it may be post-traumatic stress disorder, and then you should talk to a professional, because there is treatment that helps.
+Sources: NHS — PTSD (post-traumatic stress disorder), Royal College of Psychiatrists — التأقلم بعد حدث صادم (Coping after a traumatic event, Arabic), Mayo Clinic — اضطراب الكرب التالي للصدمة: الأعراض والأسباب
+
+### [First-Year Marriage Problems: Normal or a Warning Sign?](https://drmilladmikhail.com/en/articles/first-year-of-marriage/)
+Published: 2027-01-02
+Disagreements in the first year of marriage are normal and expected, because you're building a shared daily life for the first time. Research found that problems in the early years usually don't grow, but satisfaction and showing love decline on average; so the answer isn't to wait for things to sort themselves out, but to talk regularly and calmly, keep up the affection, and talk to a professional if the same disagreement stays unresolved.
+Sources: Lavner, Karney & Bradbury (2014). Relationship problems over the early years of marriage: Stability or change? Journal of Family Psychology, UGA Today (2014): Marital problems remain stable, even as satisfaction declines, Lavner, J. A. (2014). Mechanisms of Stability and Change in Newlywed Marriage. UCLA dissertation, eScholarship, Utah State University Extension — Newlywed Tips (Tasha Howard)
 
 ## Psychological Film Analyses (سينما على الشيزلونج)
 ### [تحليل فيلم Shutter Island النفسي: لما العقل يهرب من وجع مش قادر يشيله](https://drmilladmikhail.com/cinema/shutter-island/)
