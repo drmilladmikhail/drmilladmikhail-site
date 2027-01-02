@@ -2388,5 +2388,67 @@
       "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2014197/full"
     ],
     "added": "2027-01-01"
+  },
+  {
+    "pmid": "43262474",
+    "doi": "10.1371/journal.pone.0365024",
+    "title": "Behavioral engagement with flow-associated activities and burnout among undergraduate students",
+    "title_ar": "المشاركة في الأنشطة المرتبطة بالتدفّق النفسي والاحتراق لدى طلاب الجامعة",
+    "abstract": "Introduction: Burnout in students is a widely recognized phenomenon that has attracted growing concern in recent years. Engaging in recreational activities associated with the “flow state” has been proposed as a potential buffer against burnout, yet this relationship remains underexplored in undergraduate populations. Prior work has primarily focused on the intensity and quality of flow experiences rather than behavioral engagement in activities considered flow-associated. Examining such engagement may provide complementary insight into how recreational flow-associated activities relate to undergraduate burnout.\n\nMethods: In a cross-sectional study of 289 undergraduate students, we measured (1) the weekly number of flow-associated activities engaged in, (2) the weekly time spent on flow-associated activities, and (3) burnout symptoms using the Maslach Burnout Inventory–General Survey for Students. We then fitted linear regression models incorporating theoretically relevant covariates and conducted exploratory quadratic analyses to assess potential nonlinear associations. The Benjamini–Hochberg procedure was applied to control the false discovery rate across related tests.\n\nResults: Within the models examined, we did not find statistically significant linear associations between behavioral engagement measures and burnout symptoms after correcting for multiple comparisons (all pBH > .05). Several quadratic patterns emerged in unadjusted exploratory analyses, but none remained statistically significant after correction. Burnout dimensions also differed significantly by gender, neurodivergence, and professional mentorship after correction for multiple comparisons.\n\nConclusions: Taken together, these findings did not establish statistically robust linear or quadratic associations between undergraduate burnout symptoms and behavioral engagement in flow-associated activities. The frequency and duration of engagement may not necessarily capture the occurrence, quality, or intensity of flow experiences. Associations between several student characteristics and burnout further suggest the importance of individual and contextual differences in future flow-burnout research.",
+    "abstract_ar": "المقدمة: الاحتراق لدى الطلاب ظاهرة معروفة على نطاق واسع وأثارت قلقًا متزايدًا في السنوات الأخيرة. واقتُرحت المشاركة في الأنشطة الترفيهية المرتبطة بـ«حالة التدفّق النفسي» بوصفها عاملًا محتمَلًا للتخفيف من الاحتراق، لكن هذه العلاقة لم تُدرس بما يكفي لدى طلاب الجامعة. وقد ركّزت الدراسات السابقة أساسًا على شدة تجارب التدفّق وجودتها، لا على المشاركة الفعلية في الأنشطة المرتبطة به. وقد يقدّم فحص هذه المشاركة فهمًا مكمّلًا لطبيعة العلاقة بين الأنشطة الترفيهية المرتبطة بالتدفّق والاحتراق لدى طلاب الجامعة.\n\nالمنهجية: في دراسة مقطعية شملت 289 طالبًا جامعيًا، قِسنا: (1) عدد الأنشطة المرتبطة بالتدفّق التي شاركوا فيها أسبوعيًا، و(2) الوقت الذي أمضوه أسبوعيًا في هذه الأنشطة، و(3) أعراض الاحتراق باستخدام مقياس ماسلاش للاحتراق، الصيغة العامة للطلاب. ثم قدّرنا نماذج انحدار خطي تضمّنت متغيرات مصاحبة ذات صلة من الناحية النظرية، وأجرينا تحليلات استكشافية من الدرجة الثانية لفحص الارتباطات غير الخطية المحتمَلة. وطُبّق إجراء بنجاميني وهوخبرغ لضبط معدل الاكتشافات الكاذبة عبر الاختبارات ذات الصلة.\n\nالنتائج: في النماذج المدروسة، لم نجد ارتباطات خطية دالّة إحصائيًا بين مؤشرات المشاركة الفعلية وأعراض الاحتراق بعد تصحيح المقارنات المتعددة (جميع قيم p المصحّحة بطريقة بنجاميني وهوخبرغ > 0.05). وظهرت عدة أنماط من الدرجة الثانية في التحليلات الاستكشافية غير المصحّحة، لكن لم يحتفظ أيٌّ منها بدلالته الإحصائية بعد التصحيح. كما اختلفت أبعاد الاحتراق بدلالة إحصائية بحسب النوع الاجتماعي والتباين العصبي وتلقّي الإرشاد المهني، بعد تصحيح المقارنات المتعددة.\n\nالاستنتاجات: لم تُثبت هذه النتائج مجتمعةً وجود ارتباطات خطية أو من الدرجة الثانية متينة إحصائيًا بين أعراض الاحتراق والمشاركة الفعلية في أنشطة مرتبطة بالتدفّق لدى طلاب الجامعة. فقد لا يعكس تواتر المشاركة ومدّتها بالضرورة حدوث التدفّق نفسه أو جودة تجربته أو شدّتها. وتشير الارتباطات بين عدة خصائص لدى الطلاب والاحتراق أيضًا إلى أهمية مراعاة الفروق الفردية والسياقية في الأبحاث المستقبلية عن التدفّق والاحتراق.",
+    "authors": [
+      "Matthew P. Cheah",
+      "Viviana Schroeder",
+      "Aaryan Midha",
+      "Clarissa Cabrera",
+      "Aneri Narayan",
+      "Jonathan Cheah",
+      "Patricia George",
+      "Hao-Hua Wu",
+      "with the Undergraduate Burnout Study Group"
+    ],
+    "journal": "PLOS ONE",
+    "journal_ar": "بلوس ون",
+    "volume": "21",
+    "issue": "12",
+    "issue_ar": "ديسمبر 2026",
+    "issue_en": "December 2026",
+    "pages": "e0365024",
+    "published": "2026-12-31",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "copyright": "© 2026 Cheah et al. This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+    "source_urls": [
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0365024",
+      "https://pubmed.ncbi.nlm.nih.gov/43262474/"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "doi": "10.3389/fpsyg.2026.2044651",
+    "title": "Associations between self-compassion and negative psychological outcomes in athletes: a systematic review and three-level meta-analysis",
+    "title_ar": "الارتباطات بين التعاطف مع الذات والنتائج النفسية السلبية لدى الرياضيين: مراجعة منهجية وتحليل تلوي ثلاثي المستويات",
+    "abstract": "Background: Self-compassion has attracted increasing attention as a potential psychological resource for athletes; however, its associations with negative psychological outcomes have not been comprehensively quantified. Existing sport reviews have neither estimated an athlete-specific pooled association, nor accounted for dependence among multiple estimates from the same samples, nor determined whether associations differ across theoretically distinct outcome domains. To address these gaps, we conducted a systematic review and a three-level meta-analysis that retained eligible dependent correlations, modeled heterogeneity within and between analytic clusters, and applied report-clustered robust inference.\n\nMethods: APA PsycINFO, SPORTDiscus, PubMed, Web of Science Core Collection, Scopus, and the China National Knowledge Infrastructure (CNKI) were searched from inception through 4 September 2026, with supplementary searches limited to self-compassion and athlete/sport terms conducted on 19 October 2026. Peer-reviewed studies published in Chinese or English were eligible. Zero-order Pearson correlations were synthesized using a restricted maximum-likelihood, three-level random-effects model with inference clustered by report using the bias-reduced cluster-robust variance estimator (CR2). Post-hoc meta-regression compared four theory-informed outcome domains; sensitivity, influence, and cluster-balanced analyses evaluated robustness, and certainty was assessed using an adapted Grading of Recommendations Assessment, Development and Evaluation (GRADE) framework. The review was registered with PROSPERO (CRD420261500993).\n\nResults: The systematic review included 29 reports comprising 30 study units. The meta-analysis synthesized 67 effect sizes from 19 reports (20 independent samples, 21 analytic clusters, N = 4,814). Across outcomes and temporal structures, higher global self-compassion was, on average, associated with lower scores on negative psychological outcomes (r = −0.450, CR2-adjusted 95% confidence interval [CI] [−0.504, −0.392]). Heterogeneity was substantial (I2 = 83.8%); the approximate model-based 95% prediction interval was [−0.666, −0.163]. All four domain-specific estimates were inverse (r = −0.473 to −0.367); however, the omnibus test was nonsignificant, F(3, 5.52) = 1.16, p = 0.405. Excluding 24 effect sizes for outcomes judged to have substantial potential for content overlap produced a nearly identical estimate (r = −0.446, CR2-adjusted 95% CI [−0.506, −0.381]). Other sensitivity and influence analyses yielded substantively similar estimates.\n\nConclusion: Moderate-certainty evidence supports the inverse direction of the review-defined average across outcomes and temporal structures, but does not establish a uniform magnitude or a specifically concurrent or prospective relationship. Predominantly cross-sectional evidence precludes causal inference.\n\nSystematic review registration: https://www.crd.york.ac.uk/PROSPERO, Identifier CRD420261500993.",
+    "abstract_ar": "الخلفية: يتزايد الاهتمام بالتعاطف مع الذات بوصفه موردًا نفسيًا محتمَلًا للرياضيين، غير أن الارتباطات بينه وبين النتائج النفسية السلبية لم تُقدَّر كمّيًا بصورة شاملة. فالمراجعات السابقة في المجال الرياضي لم تقدّر ارتباطًا مجمّعًا خاصًا بالرياضيين، ولم تراعِ الاعتماد المتبادل بين التقديرات المتعددة المستمدّة من العينات نفسها، ولم تحدّد ما إذا كانت الارتباطات تختلف بين مجالات نتائج متمايزة نظريًا. ولسدّ هذه الفجوات، أجرينا مراجعة منهجية وتحليلًا تلويًا ثلاثي المستويات أبقى معاملات الارتباط غير المستقلة التي استوفت شروط الإدراج، ونمذج عدم التجانس داخل المجموعات التحليلية وفيما بينها، وطبّق استدلالًا إحصائيًا متينًا يراعي تجمّع التقديرات بحسب التقرير.\n\nالمنهجية: بحثنا في APA PsycINFO وSPORTDiscus وPubMed وWeb of Science Core Collection وScopus والبنية التحتية الوطنية للمعرفة في الصين (CNKI)، منذ بدء فهرسة كل قاعدة وحتى 4 سبتمبر 2026. كما أُجريت في 19 أكتوبر 2026 عمليات بحث تكميلية اقتصرت على مصطلحات التعاطف مع الذات والرياضيين أو الرياضة. وأُتيح إدراج الدراسات المحكّمة المنشورة بالصينية أو الإنجليزية. وجُمّعت معاملات ارتباط بيرسون البسيطة باستخدام نموذج للتأثيرات العشوائية ثلاثي المستويات قُدِّر بطريقة الإمكان الأعظم المقيَّد، مع استدلال يراعي التجمّع بحسب التقرير باستخدام مقدّر التباين المتين للتجمّعات والمخفَّض التحيّز (CR2). وقارن انحدار تلوي لاحق أربعة مجالات للنتائج مستندة إلى النظرية. واختُبرت متانة النتائج بتحليلات الحساسية والتأثير وتحليلات توازن بين المجموعات، وقُيّمت درجة اليقين بإطار مُكيَّف لتصنيف التوصيات وتقديرها وتطويرها وتقييمها (GRADE). وسُجّلت المراجعة في PROSPERO بالمعرّف CRD420261500993.\n\nالنتائج: شملت المراجعة المنهجية 29 تقريرًا تضمّنت 30 وحدة دراسية. وجمّع التحليل التلوي 67 حجم أثر من 19 تقريرًا (20 عينة مستقلة و21 مجموعة تحليلية، بإجمالي 4,814 مشاركًا). وعبر النتائج والتصاميم الزمنية المختلفة، ارتبط ارتفاع الدرجة الكلية للتعاطف مع الذات، في المتوسط، بدرجات أقل على مؤشرات النتائج النفسية السلبية (r = −0.450؛ فاصل الثقة 95% المصحّح بطريقة CR2: [−0.504، −0.392]). وكان عدم التجانس كبيرًا (I² = 83.8%)، وبلغ فاصل التنبؤ التقريبي بنسبة 95%، المستند إلى النموذج، [−0.666، −0.163]. وكانت تقديرات المجالات الأربعة كلها عكسية (r من −0.473 إلى −0.367)، إلا أن الاختبار الإجمالي لم يكن دالًا إحصائيًا (F(3, 5.52) = 1.16، p = 0.405). وأدّى استبعاد 24 حجم أثر لنتائج عُدَّ التداخل في محتواها محتملًا بدرجة كبيرة إلى تقدير شبه مطابق (r = −0.446؛ فاصل الثقة 95% المصحّح بطريقة CR2: [−0.506، −0.381]). وأعطت تحليلات الحساسية والتأثير الأخرى تقديرات مماثلة في جوهرها.\n\nالاستنتاج: تدعم أدلة متوسطة اليقين الاتجاه العكسي لمتوسط الارتباط الذي حددته المراجعة عبر النتائج والتصاميم الزمنية، لكنها لا تثبت مقدارًا موحّدًا للارتباط، ولا أنه ارتباط متزامن أو استباقي على وجه التحديد. وغلبة الدراسات المقطعية تحول دون الاستدلال على السببية.\n\nتسجيل المراجعة المنهجية: https://www.crd.york.ac.uk/PROSPERO، المعرّف CRD420261500993.",
+    "authors": [
+      "Yingqi Xing",
+      "Xinchun Wang",
+      "Minmin Du"
+    ],
+    "journal": "Frontiers in Psychology",
+    "journal_ar": "فرونتيرز في علم النفس",
+    "volume": "17",
+    "issue": "",
+    "issue_ar": "ديسمبر 2026",
+    "issue_en": "December 2026",
+    "pages": "2044651",
+    "published": "2026-12-31",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "copyright": "© 2026 Xing, Wang and Du. This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY). The use, distribution or reproduction in other forums is permitted, provided the original author(s) and the copyright owner(s) are credited and that the original publication in this journal is cited, in accordance with accepted academic practice. No use, distribution or reproduction is permitted which does not comply with these terms.",
+    "source_urls": [
+      "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2044651/full"
+    ],
+    "added": "2027-01-02"
   }
 ]
